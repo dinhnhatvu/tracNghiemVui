@@ -162,8 +162,8 @@
                 const params = new URLSearchParams(window.location.search);
                 const examId = params.get('id');
 
-                const examsRes = await fetch('../data/exams.json');
-                if (!examsRes.ok) throw new Error(`Không tải được ../data/exams.json (${examsRes.status})`);
+                const examsRes = await fetch('data/exams.json');
+                if (!examsRes.ok) throw new Error(`Không tải được data/exams.json (${examsRes.status})`);
                 const exams = await examsRes.json();
                 const exam = exams.find(item => item.id === examId) || exams[0];
 

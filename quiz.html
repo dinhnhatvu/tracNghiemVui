@@ -146,9 +146,8 @@
         let isSubmitted = false;
 
         async function fetchJsonWithPrefix(path, prefix) {
-            const resolvedPath = path.startsWith('../') ? path : `../${path}`;
-            const res = await fetch(resolvedPath);
-            if (!res.ok) throw new Error(`Không tải được ${resolvedPath} (${res.status})`);
+            const res = await fetch(path);
+            if (!res.ok) throw new Error(`Không tải được ${path} (${res.status})`);
             const list = await res.json();
             // Nếu chưa đổi id sang dạng chuỗi duy nhất, tự ghép tiền tố để chống trùng
             return list.map(q => ({
@@ -198,7 +197,7 @@
             } catch (error) {
                 console.error('Lỗi tải đề:', error);
                 document.getElementById('questions-container').innerHTML =
-                    '<p class="text-red-500">Lỗi: Không thể tải dữ liệu câu hỏi.</p>';
+                    `<p class="text-red-500">Lỗi: ${error.message}</p>`;
             }
         }
 

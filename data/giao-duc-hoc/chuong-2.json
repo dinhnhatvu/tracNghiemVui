@@ -1,0 +1,302 @@
+[
+  {
+    "id": "gdh-c2-001",
+    "question": "Bản chất của giáo dục được xác định là gì?",
+    "options": [
+      "A. Quá trình truyền đạt một chiều mọi thông tin từ giáo viên đến học sinh trong lớp học",
+      "B. Hoạt động chỉ diễn ra ở tuổi đi học nhằm cấp bằng cấp cho người học",
+      "C. Sự truyền thụ và lĩnh hội kinh nghiệm lịch sử - xã hội giữa các thế hệ nhằm hình thành và phát triển nhân cách con người, chuẩn bị cho thế hệ trẻ tham gia đời sống xã hội",
+      "D. Quá trình ghi nhớ máy móc toàn bộ tập quán cũ mà không cần chọn lọc hay sáng tạo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bản chất của giáo dục là sự truyền thụ và lĩnh hội kinh nghiệm lịch sử - xã hội giữa các thế hệ để hình thành, phát triển nhân cách và chuẩn bị cho thế hệ trẻ tham gia đời sống xã hội."
+  },
+  {
+    "id": "gdh-c2-002",
+    "question": "Khi phân tích hai mặt 'truyền thụ' và 'lĩnh hội' trong bản chất giáo dục, nhận định nào sau đây là đúng?",
+    "options": [
+      "A. Truyền thụ không phải áp đặt; nếu không có sự lĩnh hội của người học thì không có giáo dục",
+      "B. Chỉ cần thế hệ trước truyền thụ đầy đủ là tự khắc hoàn thành giáo dục, không cần người học lĩnh hội",
+      "C. Người học chỉ tiếp nhận thụ động nguyên vẹn kinh nghiệm cũ mà không được chuyển hóa hay sáng tạo",
+      "D. Hai mặt truyền thụ và lĩnh hội tồn tại độc lập, không có sự gắn bó với nhau"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giáo dục gồm hai mặt gắn bó là truyền thụ và lĩnh hội; truyền thụ không phải áp đặt và không có sự lĩnh hội của người học thì không có giáo dục."
+  },
+  {
+    "id": "gdh-c2-003",
+    "question": "Trong tiến trình xã hội hóa của giáo dục, việc 'trẻ học qua quan sát, bắt chước, tham gia lao động và sinh hoạt cộng đồng' thuộc giai đoạn nào?",
+    "options": [
+      "A. Giáo dục tự giác",
+      "B. Giáo dục tự phát",
+      "C. Giáo dục có tổ chức chuyên biệt",
+      "D. Giáo dục trong xã hội hiện đại"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ở giai đoạn giáo dục tự phát, trẻ học qua quan sát, bắt chước, tham gia lao động và sinh hoạt cộng đồng để duy trì kinh nghiệm sống còn."
+  },
+  {
+    "id": "gdh-c2-004",
+    "question": "Đặc điểm 'xã hội chủ động xác định điều cần truyền lại; dạy học có mục đích, nội dung' đánh dấu giai đoạn nào?",
+    "options": [
+      "A. Giáo dục tự phát",
+      "B. Giáo dục sơ khai hoàn toàn bản năng",
+      "C. Giáo dục trong xã hội hiện đại",
+      "D. Giáo dục tự giác"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ở giai đoạn giáo dục tự giác, xã hội chủ động xác định điều cần truyền lại với hoạt động dạy học có mục đích và nội dung."
+  },
+  {
+    "id": "gdh-c2-005",
+    "question": "Sự xuất hiện của 'nhà trường, chương trình, đội ngũ nhà giáo, hệ thống quản lý' là mốc đặc trưng của giai đoạn nào và có ý nghĩa gì?",
+    "options": [
+      "A. Giai đoạn có tổ chức chuyên biệt – giáo dục chuyên môn hóa và cơ sở Giáo dục học ra đời",
+      "B. Giai đoạn giáo dục tự phát – giúp duy trì bản năng sinh tồn",
+      "C. Giai đoạn giáo dục tự giác – chưa có tổ chức chuyên môn hóa",
+      "D. Giai đoạn xã hội hiện đại – xóa bỏ hoàn toàn vai trò của nhà trường"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giai đoạn có tổ chức chuyên biệt xuất hiện nhà trường, chương trình, đội ngũ nhà giáo, hệ thống quản lý; đánh dấu giáo dục chuyên môn hóa và sự ra đời của Giáo dục học."
+  },
+  {
+    "id": "gdh-c2-006",
+    "question": "Đặc điểm nổi bật của giai đoạn giáo dục trong 'xã hội hiện đại' là gì?",
+    "options": [
+      "A. Chỉ học tập trung trong một môi trường duy nhất là gia đình",
+      "B. Chỉ tập trung duy trì kinh nghiệm săn bắt và lao động thủ công",
+      "C. Nhiều môi trường, phương tiện, hình thức; nhấn mạnh năng lực, sáng tạo và học tập suốt đời",
+      "D. Tách rời hoàn toàn khỏi di sản văn hóa để chỉ học kỹ thuật mới"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Xã hội hiện đại có nhiều môi trường, phương tiện, hình thức giáo dục; nhấn mạnh năng lực, sáng tạo và học tập suốt đời."
+  },
+  {
+    "id": "gdh-c2-007",
+    "question": "Nội dung nào dưới đây KHÔNG thuộc 5 dấu hiệu nhận diện hoạt động giáo dục?",
+    "options": [
+      "A. Có mục đích tương đối rõ ràng về điều cần hình thành ở người học",
+      "B. Bắt buộc phải tổ chức thi tuyển đại trà với cùng một đề thi",
+      "C. Có chủ thể tổ chức (nhà giáo, tập thể sư phạm, gia đình, tổ chức xã hội)",
+      "D. Có phương thức tác động và có định hướng giá trị"
+    ],
+    "correctAnswer": 1,
+    "explanation": "5 dấu hiệu nhận diện hoạt động giáo dục gồm: có mục đích, có chủ thể tổ chức, có nội dung được chọn, có phương thức tác động và có định hướng giá trị."
+  },
+  {
+    "id": "gdh-c2-008",
+    "question": "Mô tả 'tri thức, giá trị, chuẩn mực được lựa chọn từ văn hóa xã hội' ứng với dấu hiệu nhận diện nào của hoạt động giáo dục?",
+    "options": [
+      "A. Có mục đích",
+      "B. Có chủ thể tổ chức",
+      "C. Có phương thức tác động",
+      "D. Có nội dung được chọn"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Dấu hiệu 'có nội dung được chọn' thể hiện ở việc lựa chọn tri thức, giá trị, chuẩn mực từ văn hóa xã hội."
+  },
+  {
+    "id": "gdh-c2-009",
+    "question": "Tính chất nào khẳng định 'mọi xã hội, mọi thời đều cần giáo dục để kế thừa và phát triển' và nhắc ta tránh quan niệm giáo dục chỉ diễn ra ở tuổi đi học, chỉ trong trường?",
+    "options": [
+      "A. Tính phổ biến, vĩnh hằng",
+      "B. Tính nhân văn",
+      "C. Tính xã hội – lịch sử",
+      "D. Tính giai cấp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tính phổ biến, vĩnh hằng chỉ ra giáo dục có ở mọi xã hội, mọi thời đại, không giới hạn trong tuổi đi học hay trong nhà trường."
+  },
+  {
+    "id": "gdh-c2-010",
+    "question": "Theo ví dụ trong đề cương, tinh thần 'học suốt đời' là biểu hiện cụ thể của tính chất nào?",
+    "options": [
+      "A. Tính giai cấp",
+      "B. Tính nhân văn",
+      "C. Tính phổ biến – vĩnh hằng",
+      "D. Tính bắt buộc hành chính"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Học suốt đời' là biểu hiện điển hình của tính phổ biến – vĩnh hằng."
+  },
+  {
+    "id": "gdh-c2-011",
+    "question": "Điều CẦN TRÁNH (cấm kị) để bảo đảm tính nhân văn của giáo dục là gì?",
+    "options": [
+      "A. Quan tâm đến quyền tự do, phẩm giá và khả năng hoàn thiện của học sinh",
+      "B. Áp đặt, bạo lực, xúc phạm, coi người học là phương tiện đạt thành tích",
+      "C. Giúp cá nhân hướng tới cái hay, cái tốt chứ không chỉ cái có 'ích'",
+      "D. Tổ chức học tập tại cả gia đình, cộng đồng và nơi làm việc"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tính nhân văn cấm kị việc áp đặt, bạo lực, xúc phạm và biến học sinh thành công cụ thành tích."
+  },
+  {
+    "id": "gdh-c2-012",
+    "question": "Quy định 'cấm phạt đòn, nhục mạ học sinh trong các trường học hiện đại' là yêu cầu trực tiếp của tính chất nào?",
+    "options": [
+      "A. Tính giai cấp",
+      "B. Tính xã hội – lịch sử",
+      "C. Tính phổ biến – vĩnh hằng",
+      "D. Tính nhân văn"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Giáo dục mà làm tổn thương phẩm giá đã tự phủ nhận mình — quy định cấm phạt đòn, nhục mạ học sinh thể hiện tính nhân văn."
+  },
+  {
+    "id": "gdh-c2-013",
+    "question": "Tính chất nào chỉ ra rằng 'giáo dục biến đổi theo yêu cầu của từng thời kỳ, nền văn hóa' và nhắc ta tránh sao chép mô hình ngoài bối cảnh hoặc bảo thủ với cái lỗi thời?",
+    "options": [
+      "A. Tính xã hội – lịch sử",
+      "B. Tính phổ biến, vĩnh hằng",
+      "C. Tính nhân văn",
+      "D. Tính giai cấp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tính xã hội – lịch sử nhấn mạnh giáo dục chịu quy định của từng thời kỳ và không có mô hình 'đúng mãi mãi'."
+  },
+  {
+    "id": "gdh-c2-014",
+    "question": "Việc Chương trình 2018 đưa 'giáo dục về biến đổi khí hậu', 'kỹ năng sống', 'giáo dục tài chính' vào nhà trường là minh họa rõ nhất cho tính chất nào?",
+    "options": [
+      "A. Tính phổ biến – vĩnh hằng",
+      "B. Tính nhân văn",
+      "C. Tính xã hội – lịch sử",
+      "D. Tính bất biến"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Việc bổ sung các nội dung mới phù hợp bối cảnh thời đại trong Chương trình 2018 minh họa cho tính xã hội – lịch sử."
+  },
+  {
+    "id": "gdh-c2-015",
+    "question": "Tính chất nào cho thấy trong xã hội có giai cấp, giáo dục chịu ảnh hưởng của hệ tư tưởng, định hướng chính trị của lực lượng cầm quyền và tham gia hình thành thế giới quan, lý tưởng xã hội?",
+    "options": [
+      "A. Tính phổ biến – vĩnh hằng",
+      "B. Tính giai cấp",
+      "C. Tính nhân văn",
+      "D. Tính tự phát"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Đó là nội dung cốt lõi của tính giai cấp trong giáo dục."
+  },
+  {
+    "id": "gdh-c2-016",
+    "question": "Quan niệm cho rằng mục tiêu và chương trình giáo dục là sự lựa chọn hoàn toàn 'phi giá trị' là điều cần tránh thuộc tính chất nào?",
+    "options": [
+      "A. Tính phổ biến – vĩnh hằng",
+      "B. Tính nhân văn",
+      "C. Tính xã hội – lịch sử",
+      "D. Tính giai cấp"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Với tính giai cấp, cần tránh xem mục tiêu và chương trình giáo dục là lựa chọn 'phi giá trị', bởi mỗi quốc gia đều lựa chọn hình mẫu công dân và định hướng giá trị riêng."
+  },
+  {
+    "id": "gdh-c2-017",
+    "question": "Theo quan hệ biện chứng giữa giáo dục và xã hội, khẳng định nào sau đây là đúng nhất?",
+    "options": [
+      "A. Xã hội chỉ là sản phẩm của giáo dục, hoàn toàn không có tác động ngược lại",
+      "B. Giáo dục và xã hội tồn tại độc lập, không ảnh hưởng qua lại lẫn nhau",
+      "C. Xã hội quy định giáo dục, đồng thời giáo dục cũng là động lực thúc đẩy xã hội",
+      "D. Giáo dục luôn bất biến dù điều kiện kinh tế, chính trị xã hội thay đổi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quan hệ biện chứng thể hiện ở hai chiều: xã hội quy định giáo dục và giáo dục thúc đẩy xã hội phát triển."
+  },
+  {
+    "id": "gdh-c2-018",
+    "question": "Phát biểu nào sau đây thể hiện đúng chiều tác động 'Xã hội quy định giáo dục'?",
+    "options": [
+      "A. Điều kiện kinh tế, chính trị, văn hóa, khoa học quy định nhu cầu, mục tiêu, nguồn lực của giáo dục",
+      "B. Giáo dục thông qua việc hình thành tri thức, năng lực, phẩm chất sẽ làm thay đổi kinh tế và văn hóa",
+      "C. Giáo dục tự quyết định nguồn ngân sách đầu tư mà không phụ thuộc trình độ phát triển kinh tế",
+      "D. Mọi nền giáo dục đều có thể sao chép nguyên xi nhau bất kể bối cảnh xã hội"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Xã hội quy định nhu cầu, mục tiêu, nguồn lực của giáo dục; mỗi nền giáo dục đều là 'sản phẩm' của một xã hội cụ thể."
+  },
+  {
+    "id": "gdh-c2-019",
+    "question": "Chiều tác động 'Giáo dục thúc đẩy xã hội' được thực hiện thông qua cơ chế nào?",
+    "options": [
+      "A. Tách người học khỏi mọi hoạt động kinh tế, chính trị và văn hóa của xã hội",
+      "B. Hình thành tri thức, năng lực, phẩm chất cho con người để từ đó thay đổi kinh tế, chính trị, văn hóa",
+      "C. Loại bỏ nhu cầu của xã hội khi thiết kế chương trình giáo dục",
+      "D. Chỉ duy trì nguyên trạng các chuẩn mực cũ mà không tạo ra đổi mới"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giáo dục không chỉ là kết quả mà còn là động lực phát triển xã hội thông qua việc hình thành tri thức, năng lực, phẩm chất cho người học."
+  },
+  {
+    "id": "gdh-c2-020",
+    "question": "Nội dung 'tái sản xuất sức lao động trình độ ngày càng cao, nâng cao năng suất lao động và chất lượng sản phẩm' thuộc chức năng xã hội nào của giáo dục?",
+    "options": [
+      "A. Chức năng văn hóa – xã hội",
+      "B. Chức năng chính trị – tư tưởng",
+      "C. Chức năng bảo tồn di sản nghệ thuật",
+      "D. Chức năng kinh tế – sản xuất"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Đào tạo mới, bồi dưỡng, tái sản xuất sức lao động trình độ cao và phát triển nguồn nhân lực chất lượng cao thuộc chức năng kinh tế – sản xuất."
+  },
+  {
+    "id": "gdh-c2-021",
+    "question": "Việc một tỉnh đầu tư đào tạo công nhân kỹ thuật cao để thu hút nhà máy công nghệ là ví dụ tiêu biểu cho chức năng nào của giáo dục?",
+    "options": [
+      "A. Chức năng kinh tế – sản xuất",
+      "B. Chức năng chính trị – tư tưởng",
+      "C. Chức năng văn hóa – xã hội",
+      "D. Chức năng giải trí cộng đồng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong nền kinh tế tri thức, tri thức và nguồn nhân lực là vốn sản xuất quan trọng; ví dụ trên thể hiện chức năng kinh tế – sản xuất."
+  },
+  {
+    "id": "gdh-c2-022",
+    "question": "Việc 'truyền bá, củng cố hệ giá trị, lý tưởng, quan điểm chính trị và chuẩn mực của xã hội để tạo đồng thuận, ổn định xã hội' là cơ chế tác động của chức năng nào?",
+    "options": [
+      "A. Chức năng kinh tế – sản xuất",
+      "B. Chức năng văn hóa – xã hội",
+      "C. Chức năng chính trị – tư tưởng",
+      "D. Chức năng tái sản xuất sức lao động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đó là cơ chế tác động của chức năng chính trị – tư tưởng qua nội dung giáo dục, văn hóa nhà trường và các quan hệ trong nhà trường."
+  },
+  {
+    "id": "gdh-c2-023",
+    "question": "Mặt tiến bộ cần nhấn mạnh của chức năng chính trị – tư tưởng trong giáo dục là gì?",
+    "options": [
+      "A. Nhồi nhét quan điểm một chiều để người học chấp nhận hoàn toàn không thắc mắc",
+      "B. Giúp người học có năng lực suy nghĩ độc lập, phản biện, trở thành công dân có trách nhiệm và biết đóng góp cải tiến xã hội",
+      "C. Chỉ dạy kỹ năng lao động kỹ thuật và bỏ qua ý thức tuân thủ pháp luật",
+      "D. Cấm học sinh tranh luận về các vấn đề pháp luật và xã hội"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giáo dục tiến bộ không nhồi nhét quan điểm mà hình thành tư duy độc lập, phản biện, có phán đoán và tinh thần công dân có trách nhiệm."
+  },
+  {
+    "id": "gdh-c2-024",
+    "question": "Hoạt động trải nghiệm – hướng nghiệp cho học sinh đóng vai phiên tòa giả định và tranh luận về một dự luật là ví dụ thực tế của chức năng nào?",
+    "options": [
+      "A. Chức năng kinh tế – sản xuất",
+      "B. Chức năng bảo tồn bản sắc văn hóa",
+      "C. Chức năng nâng cao thể lực học đường",
+      "D. Chức năng chính trị – tư tưởng ở dạng tiến bộ"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phiên tòa giả định và tranh luận dự luật giúp học pháp luật, rèn tư duy dân chủ và tư duy độc lập — thể hiện chức năng chính trị – tư tưởng ở dạng tiến bộ."
+  },
+  {
+    "id": "gdh-c2-025",
+    "question": "Việc truyền thụ ngôn ngữ, tri thức, nghệ thuật, đạo đức qua các thế hệ, nâng cao dân trí và mở rộng cơ hội học tập nhằm thu hẹp khoảng cách giàu – nghèo, vùng miền thuộc chức năng nào?",
+    "options": [
+      "A. Chức năng văn hóa – xã hội",
+      "B. Chức năng kinh tế – sản xuất",
+      "C. Chức năng chính trị – tư tưởng",
+      "D. Chức năng quản lý hành chính"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bảo tồn – truyền bá – phát triển bản sắc văn hóa kết hợp nâng dân trí và tạo đòn bẩy công bằng xã hội thuộc chức năng văn hóa – xã hội."
+  }
+]

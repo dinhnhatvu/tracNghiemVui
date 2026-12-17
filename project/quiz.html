@@ -62,7 +62,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z">
                             </path>
-                        </svg> Tâm lý học lứa tuổi và tâm lý học sư phạm
+                        </svg> Chương 1
                     </span>
                 </div>
             </div>
@@ -145,24 +145,58 @@
         let timeLeft = 35 * 60; // 35 phút (đổi ra giây)
         let isSubmitted = false;
 
+        async function fetchJsonWithPrefix(path, prefix) {
+            const resolvedPath = path.startsWith('../') ? path : `../${path}`;
+            const res = await fetch(resolvedPath);
+            if (!res.ok) throw new Error(`Không tải được ${resolvedPath} (${res.status})`);
+            const list = await res.json();
+            // Nếu chưa đổi id sang dạng chuỗi duy nhất, tự ghép tiền tố để chống trùng
+            return list.map(q => ({
+                ...q,
+                id: typeof q.id === 'string' && q.id.includes('-') ? q.id : `${prefix}-${q.id}`
+            }));
+        }
+
         async function loadQuestions() {
             try {
-                const response = await fetch('questions.json');
-                if (!response.ok) {
-                    throw new Error(`HTTP error! status: ${response.status}`);
-                }
-                quizData = await response.json();
+                const params = new URLSearchParams(window.location.search);
+                const examId = params.get('id');
 
-                // --- THÊM DÒNG NÀY ĐỂ TRỘN CÂU HỎI MỖI KHI TẢI TRANG ---
-                shuffleArray(quizData);
+                const examsRes = await fetch('../data/exams.json');
+                if (!examsRes.ok) throw new Error(`Không tải được ../data/exams.json (${examsRes.status})`);
+                const exams = await examsRes.json();
+                const exam = exams.find(item => item.id === examId) || exams[0];
+
+                // Đồng bộ tiêu đề và thời gian làm bài
+                document.title = exam.title;
+                document.querySelector('h1').textContent = exam.title;
+                timeLeft = (exam.duration || 35) * 60;
+
+                if (exam.mode === 'single') {
+                    quizData = await fetchJsonWithPrefix(exam.file, exam.id);
+                } else if (exam.mode === 'random') {
+                    const chunks = await Promise.all(
+                        exam.sources.map(async (src, idx) => {
+                            const items = await fetchJsonWithPrefix(src.file, `s${idx}`);
+                            shuffleArray(items);
+                            return src.count ? items.slice(0, src.count) : items;
+                        })
+                    );
+                    quizData = chunks.flat();
+                    shuffleArray(quizData);
+                } else if (exam.mode === 'selected') {
+                    const allGroups = await Promise.all(
+                        exam.files.map((file, idx) => fetchJsonWithPrefix(file, `f${idx}`))
+                    );
+                    const bankMap = new Map(allGroups.flat().map(q => [q.id, q]));
+                    quizData = exam.questionIds.map(id => bankMap.get(id)).filter(Boolean);
+                }
 
                 renderQuestions();
                 renderSidebar();
-
-                // Gọi hàm đếm ngược thời gian ngay sau khi tải xong câu hỏi
                 startTimer();
             } catch (error) {
-                console.error("Không thể tải file câu hỏi:", error);
+                console.error('Lỗi tải đề:', error);
                 document.getElementById('questions-container').innerHTML =
                     '<p class="text-red-500">Lỗi: Không thể tải dữ liệu câu hỏi.</p>';
             }
@@ -215,7 +249,7 @@
                             <div class="relative flex items-center pt-0.5">
                                 <input type="radio" name="question_${q.id}" value="${optIndex}" 
                                        class="w-4 h-4 text-green-600 bg-gray-100 border-gray-300 focus:outline-none focus:ring-0 cursor-pointer mt-0.5"
-                                       onchange="handleAnswerSelection(${q.id}, ${optIndex})">
+                                       onchange="handleAnswerSelection('${q.id}', ${optIndex})">
                             </div>
                             <!-- Thêm ID vào thẻ span để dễ dàng đổi màu text sau khi nộp -->
                             <span id="opt-text-${q.id}-${optIndex}" class="text-gray-700 leading-relaxed group-hover:text-gray-900 transition-colors">
@@ -226,7 +260,7 @@
                 });
 
                 htmlContent += `
-                    <div id="q-${q.id}" class="scroll-mt-28 p-4 rounded-lg border border-transparent transition-colors" id="box-q-${q.id}">
+                    <div id="q-${q.id}" class="scroll-mt-28 p-4 rounded-lg border border-transparent transition-colors">
                         <h3 class="text-base font-bold text-gray-900 mb-3 leading-relaxed">
                             Câu ${questionNumber}: <span class="font-normal text-gray-800">${q.questionText || q.question}</span>
                         </h3>
@@ -251,7 +285,7 @@
                 const questionNumber = index + 1;
                 htmlContent += `
                     <button id="nav-btn-${q.id}" 
-                            onclick="scrollToQuestion(${q.id})" 
+                            onclick="scrollToQuestion('${q.id}')" 
                             class="w-full aspect-square rounded border border-gray-300 flex items-center justify-center text-sm font-medium text-gray-600 hover:bg-gray-100 hover:border-gray-400 transition-all focus:outline-none">
                         ${questionNumber}
                     </button>
@@ -396,7 +430,7 @@
             <!-- Logo BaiTapTracNghiem -->
             <!-- Giảm margin bottom từ mb-8 xuống mb-4 -->
             <span class="font-bold text-[28px] tracking-tight text-white block mb-4">
-                BaiTap<span class="text-[#22c55e]">Vui</span>
+                TracNghiem<span class="text-[#22c55e]">Vui</span>
             </span>
 
             <!-- Dòng chữ Bản quyền -->

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "gdh-c4-001",
+    "question": "Trong vị trí – chức năng của giáo viên chủ nhiệm, nhiệm vụ 'tư vấn về các hoạt động tự quản cho các nhóm học sinh' thuộc chức năng nào?",
+    "options": [
+      "A. Quản lý học sinh toàn diện",
+      "B. Cố vấn tự quản",
+      "C. Cầu nối với các lực lượng giáo dục",
+      "D. Phối hợp với lực lượng bên ngoài"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chức năng cố vấn tự quản là việc GVCN tư vấn về các hoạt động tự quản cho các nhóm học sinh."
+  },
+  {
+    "id": "gdh-c4-002",
+    "question": "Chức năng 'Cầu nối với các lực lượng giáo dục' của giáo viên chủ nhiệm thể hiện qua việc nào sau đây?",
+    "options": [
+      "A. Quản lý học sinh một cách toàn diện trong một lớp",
+      "B. Tổ chức phối hợp với các lực lượng giáo dục bên ngoài nhà trường",
+      "C. Kết nối học sinh với các lực lượng giáo dục trong nhà trường",
+      "D. Tư vấn về các hoạt động tự quản cho các nhóm học sinh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng cầu nối với các lực lượng giáo dục là kết nối học sinh với các lực lượng giáo dục trong nhà trường."
+  },
+  {
+    "id": "gdh-c4-003",
+    "question": "Trong các bước tìm hiểu học sinh, phương pháp 'nghiên cứu sản phẩm' có mục đích gì?",
+    "options": [
+      "A. Nghiên cứu công việc của học sinh để đánh giá sự tiến bộ",
+      "B. Thu thập thông tin từ học sinh thông qua các cuộc khảo sát",
+      "C. Giao tiếp với gia đình học sinh để có thêm thông tin chi tiết",
+      "D. Quan sát hành vi và thái độ của học sinh trong lớp hàng ngày"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nghiên cứu sản phẩm là nghiên cứu công việc của học sinh nhằm đánh giá sự tiến bộ."
+  },
+  {
+    "id": "gdh-c4-004",
+    "question": "Kế hoạch chủ nhiệm lớp (KHCN) được định nghĩa đúng là gì?",
+    "options": [
+      "A. Bảng tổng hợp điểm kiểm tra từng môn do giáo viên bộ môn gửi cuối kỳ",
+      "B. Biên bản ghi nhận ý kiến đóng góp của phụ huynh trong buổi họp đầu năm",
+      "C. Quy định xử lý vi phạm hành chính dành riêng cho đội ngũ ban cán sự lớp",
+      "D. Bản thiết kế cụ thể toàn bộ nội dung công tác chủ nhiệm lớp, là chương trình hành động thực thi của lớp trong một giai đoạn cụ thể nhằm thực hiện mục tiêu giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "KHCN lớp là bản thiết kế cụ thể toàn bộ nội dung công tác chủ nhiệm, là chương trình hành động thực thi của lớp trong một giai đoạn cụ thể nhằm bảo đảm thực hiện mục tiêu giáo dục."
+  },
+  {
+    "id": "gdh-c4-005",
+    "question": "Nội dung nào dưới đây KHÔNG thuộc 3 căn cứ xây dựng kế hoạch chủ nhiệm được nêu trong đề cương?",
+    "options": [
+      "A. Mục tiêu, chương trình hành động của ngành/cấp học",
+      "B. Mục tiêu, kế hoạch công tác của các tổ chức đoàn thể trong trường",
+      "C. Dự báo của giáo viên chủ nhiệm về khả năng phát triển",
+      "D. Kết quả đánh giá, xếp loại cá nhân học sinh do Ban đại diện cha mẹ học sinh thực hiện"
+    ],
+    "correctAnswer": 3,
+    "explanation": "3 căn cứ xây dựng KHCN gồm: mục tiêu/chương trình hành động của ngành hoặc cấp học; mục tiêu/kế hoạch công tác của các tổ chức đoàn thể trong trường; dự báo của GVCN về khả năng phát triển."
+  },
+  {
+    "id": "gdh-c4-006",
+    "question": "Ba yêu cầu cơ bản của kế hoạch chủ nhiệm lớp gồm những yêu cầu nào?",
+    "options": [
+      "A. Tính ngẫu nhiên, tính tự phát và tính độc lập",
+      "B. Tính cụ thể, tính trọng tâm và tính toàn diện",
+      "C. Tính tối giản, tính ngắn hạn và tính hình thức",
+      "D. Tính đồng loạt, tính bất biến và tính tách biệt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch chủ nhiệm cần bảo đảm 3 yêu cầu: tính cụ thể, tính trọng tâm và tính toàn diện."
+  },
+  {
+    "id": "gdh-c4-007",
+    "question": "Trong các bước lập kế hoạch chủ nhiệm, việc 'đặt mục tiêu cụ thể và có thể đo lường' thuộc bước nào?",
+    "options": [
+      "A. Xác định mục tiêu",
+      "B. Phân tích tình hình",
+      "C. Phân công trách nhiệm",
+      "D. Chọn phương pháp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Xác định mục tiêu là đặt mục tiêu cụ thể và có thể đo lường."
+  },
+  {
+    "id": "gdh-c4-008",
+    "question": "Biểu hiện nào thể hiện vai trò 'Phương tiện giáo dục' của tập thể học sinh?",
+    "options": [
+      "A. Giáo viên tác động, uốn nắn, xây dựng tập thể và bồi dưỡng cán bộ",
+      "B. Dư luận, truyền thông và kỷ luật tự tác động ngược lại điều chỉnh hành vi từng thành viên",
+      "C. GVCN giáo dục cá nhân thông qua tập thể: giao việc cho tổ chức – nhóm, dùng dư luận, tổ chức giúp đỡ lẫn nhau",
+      "D. Tập thể học sinh tự thay thế hoàn toàn chức năng quản lý của nhà trường"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Với vai trò phương tiện giáo dục, GVCN giáo dục cá nhân thông qua tập thể bằng cách giao việc cho tổ chức – nhóm, dùng dư luận và tổ chức giúp đỡ lẫn nhau."
+  },
+  {
+    "id": "gdh-c4-009",
+    "question": "Mô tả 'cán bộ lớp do tập thể bầu chọn, có chức năng tổ chức, điều chỉnh và đại diện cho tập thể' thuộc đặc trưng nào của tập thể học sinh?",
+    "options": [
+      "A. Mục đích chung",
+      "B. Đội ngũ tự quản",
+      "C. Hoạt động chung",
+      "D. Hệ thống quan hệ phức tạp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Đây là biểu hiện của đặc trưng 'đội ngũ tự quản' trong tập thể học sinh."
+  },
+  {
+    "id": "gdh-c4-010",
+    "question": "Cơ chế chuyển hóa chuẩn mực trong vai trò giáo dục của tập thể học sinh diễn ra theo trình tự đúng nào?",
+    "options": [
+      "A. Chuẩn mực xã hội → Chuyển hóa trong tập thể → Yêu cầu nội bộ → Phẩm chất bền vững",
+      "B. Yêu cầu nội bộ → Chuẩn mực xã hội → Chuyển hóa trong tập thể → Phẩm chất bền vững",
+      "C. Phẩm chất bền vững → Yêu cầu nội bộ → Chuyển hóa trong tập thể → Chuẩn mực xã hội",
+      "D. Chuẩn mực xã hội → Phẩm chất bền vững → Chuyển hóa trong tập thể → Yêu cầu nội bộ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Qua dư luận – truyền thông – kỷ luật của tập thể, chuẩn mực xã hội chuyển hóa thành yêu cầu nội bộ và dần hình thành phẩm chất bền vững."
+  },
+  {
+    "id": "gdh-c4-011",
+    "question": "Dấu hiệu 'xuất hiện nhóm tích cực làm nòng cốt, nhóm thụ động và nhóm chậm tiến/cá biệt; quan hệ, hoạt động chung đã hình thành nhưng kỷ luật còn yếu' thuộc giai đoạn nào của tập thể lớp?",
+    "options": [
+      "A. Giai đoạn Hình thành",
+      "B. Giai đoạn Vững mạnh",
+      "C. Giai đoạn Tự động hóa",
+      "D. Giai đoạn Phát triển"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sự phân hóa thành nhóm tích cực, nhóm thụ động và nhóm chậm tiến/cá biệt cùng với kỷ luật còn yếu là đặc điểm của giai đoạn Phát triển."
+  },
+  {
+    "id": "gdh-c4-012",
+    "question": "Lưu ý quan trọng nào sau đây là đúng khi xem xét các giai đoạn phát triển của tập thể lớp?",
+    "options": [
+      "A. Các giai đoạn là cố định và sang năm học mới lớp sẽ tự động trở nên vững mạnh",
+      "B. Các giai đoạn không cố định và không tự động; lớp có thể tiến bộ, chững lại hoặc lùi bước tùy hoạt động và cách tổ chức của GVCN",
+      "C. Khi tập thể đã đạt giai đoạn vững mạnh thì chắc chắn không thể chững lại hay lùi bước",
+      "D. Tốc độ chuyển giai đoạn chỉ phụ thuộc vào số lượng học sinh giỏi của lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Các giai đoạn phát triển không cố định và không tự động, mà phụ thuộc vào hoạt động và cách tổ chức của GVCN."
+  },
+  {
+    "id": "gdh-c4-013",
+    "question": "Ở giai đoạn 'Vững mạnh', nhiệm vụ trọng tâm của giáo viên chủ nhiệm được thực hiện như thế nào?",
+    "options": [
+      "A. Định hướng và làm thay trực tiếp hầu hết hoạt động của ban cán sự lớp",
+      "B. Chỉ giúp học sinh làm quen và dựng lại cơ cấu tổ chức lớp từ đầu",
+      "C. Là cố vấn, người đồng hành; chuyển yêu cầu từ giáo viên thành yêu cầu của tập thể, tăng quyền tự quản và tự đánh giá",
+      "D. Rút lui hoàn toàn khỏi việc theo dõi lớp để học sinh tự xử lý mọi vấn đề"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ở giai đoạn vững mạnh, GVCN đóng vai trò cố vấn, người đồng hành; chuyển yêu cầu của giáo viên thành yêu cầu của tập thể và tăng quyền tự quản, tự đánh giá."
+  },
+  {
+    "id": "gdh-c4-014",
+    "question": "Biện pháp 'giáo dục kỷ luật tích cực' trong xây dựng tập thể lớp nhấn mạnh nguyên tắc nào?",
+    "options": [
+      "A. Kỷ luật từ ý thức tự giác, không cưỡng bức: hiểu quy tắc – chịu trách nhiệm – sửa sai",
+      "B. Áp dụng hình thức cưỡng bức nghiêm khắc để học sinh sợ hãi và tuân thủ ngay",
+      "C. Công khai bêu tên học sinh mắc lỗi trước lớp để tạo sức ép dư luận",
+      "D. Loại bỏ hoàn toàn quy tắc lớp học để đảm bảo tự do cá nhân tuyệt đối"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giáo dục kỷ luật tích cực xuất phát từ ý thức tự giác, không cưỡng bức, giúp học sinh hiểu quy tắc – chịu trách nhiệm – sửa sai."
+  },
+  {
+    "id": "gdh-c4-015",
+    "question": "Khi tổ chức học hợp tác trong lớp chủ nhiệm, cách làm nào giúp tránh tình trạng 'một người làm, cả nhóm hưởng'?",
+    "options": [
+      "A. Chỉ quan tâm và giao việc chính cho nhóm học sinh thường xuyên phát biểu",
+      "B. Chỉ chấm điểm chung cho sản phẩm nhóm, không xem xét đóng góp cá nhân",
+      "C. Tách hoạt động học hợp tác khỏi việc rèn kỹ năng lắng nghe và tổ chức nhóm",
+      "D. Phân vai trò rõ trong nhóm và xây dựng tiêu chí đánh giá cả đóng góp cá nhân lẫn sản phẩm chung"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Học hợp tác cần phân vai trò rõ trong nhóm, có tiêu chí đánh giá cả đóng góp cá nhân lẫn sản phẩm chung để tránh 'một người làm, cả nhóm hưởng'."
+  },
+  {
+    "id": "gdh-c4-016",
+    "question": "Góc nhìn thực tế nào sau đây là đúng khi xây dựng môi trường vật chất của lớp học?",
+    "options": [
+      "A. Môi trường vật chất tốt bắt buộc phải đầu tư tốn kém và trang trí cầu kỳ",
+      "B. Ưu tiên an toàn, thuận tiện, sự tham gia của học sinh và tận dụng nguồn lực hiện có – tránh trang trí hình thức",
+      "C. Đồ dùng học tập nên cất khóa kín, không để học sinh tự lấy hoặc tự bảo quản",
+      "D. Bố trí lớp học phải cố định từ đầu đến cuối năm, không thay đổi theo chủ đề"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Môi trường vật chất tốt không đồng nghĩa tốn kém mà ưu tiên an toàn, thuận tiện, sự tham gia của học sinh và tận dụng nguồn lực hiện có."
+  },
+  {
+    "id": "gdh-c4-017",
+    "question": "Nội dung nào thể hiện đúng 'quy tắc bảo vệ' khi xây dựng môi trường tâm lý – xã hội an toàn, thân thiện?",
+    "options": [
+      "A. Công khai xếp hạng và bêu tên học sinh vi phạm để tạo động lực sửa sai",
+      "B. Khuyến khích học sinh tự giải quyết mâu thuẫn bạo lực mà không cần báo giáo viên",
+      "C. Bảo vệ phẩm giá, quyền riêng tư và sự khác biệt; không dùng việc công khai xếp hạng hoặc bêu tên để kiểm soát",
+      "D. Chỉ tiếp nhận phản ánh về bắt nạt khi có bằng chứng hình ảnh từ bên ngoài"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quy tắc lớp cần bảo vệ phẩm giá, quyền riêng tư và sự khác biệt, không dùng công khai xếp hạng hoặc bêu tên để kiểm soát."
+  },
+  {
+    "id": "gdh-c4-018",
+    "question": "Khi phối hợp với tổ chức Đoàn – Hội trong trường, vai trò của GVCN là gì?",
+    "options": [
+      "A. Làm thay kế hoạch của Đoàn – Hội để đảm bảo tiến độ nhanh chóng",
+      "B. Tách rời hoàn toàn hoạt động lớp khỏi phong trào của các tổ chức Đoàn – Hội",
+      "C. Chỉ đạo tuyệt đối và áp đặt mọi nội dung hoạt động cho cán bộ Đoàn – Hội",
+      "D. Tôn trọng tính độc lập, tự quản; hỗ trợ nhưng không áp đặt hoặc tách rời hoạt động lớp với tổ chức"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Với Đoàn – Hội, GVCN tôn trọng tính độc lập, tự quản; hỗ trợ nhưng không áp đặt hoặc tách rời hoạt động lớp với tổ chức."
+  },
+  {
+    "id": "gdh-c4-019",
+    "question": "Trong mối quan hệ phối hợp với giáo viên bộ môn, GVCN giữ vai trò nào?",
+    "options": [
+      "A. Là hạt nhân tập hợp, tiếp nhận thông tin khách quan, chủ động trao đổi và huy động hỗ trợ",
+      "B. Không can thiệp vào việc theo dõi kết quả học tập từng môn của học sinh",
+      "C. Giảng dạy lại toàn bộ kiến thức các môn mà học sinh còn yếu",
+      "D. Tự quyết định việc thay đổi chương trình và điểm kiểm tra của các bộ môn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Khi phối hợp với giáo viên bộ môn, GVCN là hạt nhân tập hợp, tiếp nhận thông tin khách quan, chủ động trao đổi và huy động hỗ trợ."
+  },
+  {
+    "id": "gdh-c4-020",
+    "question": "Giới hạn cần nhớ khi phối hợp với Ban đại diện cha mẹ học sinh (CMHS) là gì?",
+    "options": [
+      "A. Ban đại diện CMHS được phép thay thế giáo viên xử lý các vấn đề chuyên môn sư phạm",
+      "B. Ban đại diện CMHS không thay thế chức năng chuyên môn của nhà trường và không can thiệp trái quy định, đặc biệt không tham gia đánh giá, xếp loại cá nhân học sinh",
+      "C. Ban đại diện CMHS trực tiếp xét duyệt xếp loại hạnh kiểm cho từng học sinh trong lớp",
+      "D. Ban đại diện CMHS không được phản ánh tâm tư, nguyện vọng của phụ huynh với nhà trường"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ban đại diện CMHS không thay thế chức năng chuyên môn của nhà trường và không can thiệp trái quy định, đặc biệt không tham gia đánh giá, xếp loại cá nhân học sinh."
+  },
+  {
+    "id": "gdh-c4-021",
+    "question": "Khi tổ chức hoạt động trải nghiệm, hai cực đoan nào mà giáo viên cần tránh?",
+    "options": [
+      "A. Xác định rõ mục tiêu và hướng dẫn học sinh trong quá trình thực hiện",
+      "B. Thiết kế nhiệm vụ thực tế và đánh giá theo phẩm chất, năng lực",
+      "C. Giáo viên làm thay học sinh – hoặc giao việc rồi buông lỏng",
+      "D. Để học sinh trực tiếp tham gia tương tác và chịu trách nhiệm phần việc"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong hoạt động trải nghiệm, giáo viên định hướng và hỗ trợ chứ cần tránh hai cực đoan: làm thay học sinh hoặc giao việc rồi buông lỏng."
+  },
+  {
+    "id": "gdh-c4-022",
+    "question": "Nội dung nào sau đây KHÔNG phải là dấu hiệu của hoạt động trải nghiệm?",
+    "options": [
+      "A. Giáo viên trực tiếp làm thay toàn bộ nhiệm vụ để đảm bảo kết quả luôn hoàn hảo",
+      "B. Có định hướng của nhà giáo dục và học sinh làm chủ thể trực tiếp",
+      "C. Huy động kinh nghiệm sẵn có, thực hành và thử nghiệm",
+      "D. Có suy ngẫm, đúc kết và hướng tới hoàn thiện nhân cách"
+    ],
+    "correctAnswer": 0,
+    "explanation": "5 dấu hiệu của hoạt động trải nghiệm gồm: có định hướng của nhà giáo dục (không làm thay); học sinh làm chủ thể trực tiếp; huy động kinh nghiệm sẵn có; có suy ngẫm và đúc kết; hướng tới hoàn thiện nhân cách."
+  },
+  {
+    "id": "gdh-c4-023",
+    "question": "Chu trình chuyển hóa kinh nghiệm trong hoạt động trải nghiệm diễn ra theo trình tự đúng nào?",
+    "options": [
+      "A. Thực hành thử nghiệm → Huy động kinh nghiệm cũ → Tiếp xúc tương tác → Đúc kết → Suy ngẫm chiêm nghiệm",
+      "B. Huy động kinh nghiệm cũ → Thực hành thử nghiệm → Đúc kết kinh nghiệm mới → Suy ngẫm chiêm nghiệm → Tiếp xúc tương tác",
+      "C. Tiếp xúc tương tác → Đúc kết kinh nghiệm mới → Huy động kinh nghiệm cũ → Thực hành thử nghiệm → Suy ngẫm chiêm nghiệm",
+      "D. Huy động kinh nghiệm cũ → Tiếp xúc tương tác → Thực hành thử nghiệm → Suy ngẫm chiêm nghiệm → Đúc kết kinh nghiệm mới"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chu trình gồm 5 bước theo đúng thứ tự: huy động kinh nghiệm cũ → tiếp xúc tương tác → thực hành thử nghiệm → suy ngẫm chiêm nghiệm → đúc kết kinh nghiệm mới."
+  },
+  {
+    "id": "gdh-c4-024",
+    "question": "Trong ví dụ dự án 'Rác nhựa quanh em', việc học sinh 'viết nhật ký, đối chiếu trước/sau' tương ứng với bước nào của chu trình chuyển hóa?",
+    "options": [
+      "A. Bước 1 – Huy động kinh nghiệm cũ",
+      "B. Bước 4 – Suy ngẫm chiêm nghiệm",
+      "C. Bước 2 – Tiếp xúc tương tác",
+      "D. Bước 3 – Thực hành thử nghiệm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong dự án 'Rác nhựa quanh em', viết nhật ký và đối chiếu trước/sau là bước 4 – suy ngẫm chiêm nghiệm."
+  },
+  {
+    "id": "gdh-c4-025",
+    "question": "Lỗi thường gặp khi tổ chức hoạt động trải nghiệm theo chu trình 5 bước là gì?",
+    "options": [
+      "A. Liên hệ điều học sinh đã biết với nhiệm vụ mới trước khi đi khảo sát",
+      "B. Xác định rõ câu hỏi phản tư sau giai đoạn thực hành",
+      "C. Dừng lại ở bước 3 – 'làm việc thật' rồi thôi, không chỉ rõ thời điểm suy ngẫm, câu hỏi phản tư và cách đúc kết kinh nghiệm mới",
+      "D. Khuyến khích học sinh cam kết hành vi mới ở bước đúc kết"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lỗi thường gặp là chỉ dừng ở bước 3 ('làm việc thật') mà bỏ quên bước suy ngẫm, câu hỏi phản tư và cách đúc kết kinh nghiệm mới."
+  },
+  {
+    "id": "gdh-c4-026",
+    "question": "Trọng tâm phát triển của hoạt động trải nghiệm ở cấp Tiểu học là gì?",
+    "options": [
+      "A. Thói quen tích cực, nền nếp ban đầu, ứng xử phù hợp",
+      "B. Thích ứng, tự tổ chức cuộc sống và ra quyết định lựa chọn nghề nghiệp",
+      "C. Tập trung chuyên sâu vào định hướng ngành nghề và lập kế hoạch sự nghiệp",
+      "D. Tách riêng hoàn toàn khỏi giáo dục trách nhiệm ở nhà trường và địa phương"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cấp Tiểu học nhấn mạnh bản thân – xã hội với trọng tâm là thói quen tích cực, nền nếp ban đầu và ứng xử phù hợp."
+  },
+  {
+    "id": "gdh-c4-027",
+    "question": "Đặc điểm nào nêu đúng trọng tâm của hoạt động trải nghiệm ở cấp THCS?",
+    "options": [
+      "A. Chỉ tập trung hình thành nền nếp sinh hoạt ban đầu trong gia đình",
+      "B. Yêu cầu học sinh chốt cố định quyết định nghề nghiệp dài hạn ngay từ đầu cấp",
+      "C. Giảm hẳn các nội dung xã hội và tự nhiên để chỉ học lý thuyết nghề",
+      "D. Trách nhiệm cá nhân, tổ chức công việc, nhận thức ban đầu về nghề; tăng mạch xã hội, tự nhiên và hướng nghiệp"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cấp THCS có trọng tâm là trách nhiệm cá nhân, tổ chức công việc, nhận thức ban đầu về nghề và tăng cường xã hội, tự nhiên, hướng nghiệp."
+  },
+  {
+    "id": "gdh-c4-028",
+    "question": "Nhóm 'năng lực đặc thù' trong kết quả phát triển của hoạt động trải nghiệm gồm những thành phần nào?",
+    "options": [
+      "A. Tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề sáng tạo",
+      "B. Thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp",
+      "C. Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm",
+      "D. Tự quản lớp học, viết báo cáo học thuật và ứng dụng ngoại ngữ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ba năng lực đặc thù của hoạt động trải nghiệm gồm: thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c4-029",
+    "question": "Bốn mạch nội dung của hoạt động trải nghiệm bao gồm những mạch nào?",
+    "options": [
+      "A. Hướng vào bản thân; hướng đến xã hội; hướng đến tự nhiên; hướng nghiệp",
+      "B. Học tập trên lớp; sinh hoạt ngoại khóa; nghiên cứu khoa học; thể dục thể thao",
+      "C. Tự rèn luyện ở nhà; hoạt động gia đình; du lịch dã ngoại; truyền thông học đường",
+      "D. Hướng đến văn hóa; hướng đến kinh tế; hướng đến pháp luật; hướng đến công nghệ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nội dung hoạt động trải nghiệm gồm 4 mạch: hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên và hướng nghiệp."
+  },
+  {
+    "id": "gdh-c4-030",
+    "question": "Theo nguyên tắc chọn mạch cho một chủ đề trải nghiệm tích hợp nhiều mạch (như ví dụ 'Trường học xanh'), 'mạch chính' được xác định dựa vào đâu?",
+    "options": [
+      "A. Phải xếp cứng mỗi chủ đề chỉ thuộc một mạch duy nhất và không dùng mạch bổ trợ",
+      "B. Chọn ngẫu nhiên mạch có ít hoạt động nhất để tiết kiệm thời gian chuẩn bị",
+      "C. Xác định từ mục tiêu trọng tâm và kết quả phát triển ưu tiên; các mạch còn lại là mạch hỗ trợ",
+      "D. Dàn trải đều cho cả 4 mạch mà không cần xác định kết quả ưu tiên"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Một chủ đề có thể tích hợp nhiều mạch; mạch chính được xác định dựa trên mục tiêu trọng tâm và kết quả phát triển ưu tiên, còn các mạch khác đóng vai trò bổ trợ."
+  }
+]

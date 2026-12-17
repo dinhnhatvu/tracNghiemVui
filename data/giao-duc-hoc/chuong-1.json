@@ -1,0 +1,302 @@
+[
+  {
+    "id": "gdh-c1-001",
+    "question": "Theo nội dung về khái niệm nhân cách giáo viên, nhà giáo là người làm nhiệm vụ gì và cần đáp ứng điều kiện nào?",
+    "options": [
+      "A. Chỉ thực hiện quản lý hành chính tại các cơ quan giáo dục và có thâm niên công tác",
+      "B. Làm nhiệm vụ giảng dạy, giáo dục trong nhà trường, cơ sở giáo dục khác và phải có những tiêu chuẩn",
+      "C. Chỉ tham gia giảng dạy kiến thức chuyên môn ở bậc phổ thông mà không cần làm công tác giáo dục",
+      "D. Thực hiện tư vấn tâm lý ngoài nhà trường và không chịu ràng buộc bởi các tiêu chuẩn nghề nghiệp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhà giáo là người làm nhiệm vụ giảng dạy, giáo dục trong nhà trường, cơ sở giáo dục khác và phải có những tiêu chuẩn."
+  },
+  {
+    "id": "gdh-c1-002",
+    "question": "Khi xem xét nhân cách giáo viên, mặt 'Phẩm chất' giúp trả lời cho câu hỏi cốt lõi nào?",
+    "options": [
+      "A. Giáo viên hướng tới điều gì và chọn cách ứng xử nào?",
+      "B. Giáo viên có thể làm gì và giải quyết đến mức nào?",
+      "C. Giáo viên dùng năng lực vì mục đích nào và bằng cách nào?",
+      "D. Giáo viên sở hữu bao nhiêu bằng cấp và chứng chỉ chuyên môn?"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phẩm chất trả lời câu hỏi giáo viên hướng tới điều gì và chọn cách ứng xử nào."
+  },
+  {
+    "id": "gdh-c1-003",
+    "question": "Trong cấu trúc nhân cách giáo viên, 'Năng lực' phản ánh khía cạnh nào sau đây?",
+    "options": [
+      "A. Lập trường chính trị và ý thức tuân thủ pháp luật của nhà giáo",
+      "B. Giáo viên hướng tới điều gì trong hoạt động sư phạm",
+      "C. Giá trị đạo đức chi phối cách lựa chọn mục đích sử dụng kỹ năng",
+      "D. Giáo viên có thể làm gì và giải quyết đến mức nào"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Năng lực trả lời câu hỏi giáo viên có thể làm gì và giải quyết đến mức nào."
+  },
+  {
+    "id": "gdh-c1-004",
+    "question": "Sự thống nhất giữa phẩm chất và năng lực trong nhân cách giáo viên được thể hiện qua câu hỏi nào?",
+    "options": [
+      "A. Giáo viên có thể đạt điểm số bao nhiêu trong kỳ đánh giá viên chức?",
+      "B. Giáo viên đã hoàn thành bao nhiêu tiết dạy trong một học kỳ?",
+      "C. Giáo viên dùng năng lực vì mục đích nào, bằng cách nào?",
+      "D. Giáo viên cần ưu tiên rèn luyện năng lực hay bỏ qua phẩm chất?"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sự thống nhất giữa phẩm chất và năng lực cho thấy giáo viên dùng năng lực vì mục đích nào và bằng cách nào."
+  },
+  {
+    "id": "gdh-c1-005",
+    "question": "Các biểu hiện 'lập trường, ý thức pháp luật, thống nhất lý tưởng và hành vi' thuộc nhóm phẩm chất nghề nghiệp nào của giáo viên?",
+    "options": [
+      "A. Tác phong, lối sống",
+      "B. Tư tưởng, chính trị",
+      "C. Đạo đức nghề nghiệp",
+      "D. Phát triển phẩm chất nghề nghiệp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhóm phẩm chất tư tưởng, chính trị gồm lập trường, ý thức pháp luật và sự thống nhất giữa lý tưởng với hành vi."
+  },
+  {
+    "id": "gdh-c1-006",
+    "question": "Yêu cầu 'trung thực, công bằng, nhân ái, không lợi dụng vị trí nghề nghiệp' là nội dung cốt lõi của phẩm chất nào?",
+    "options": [
+      "A. Đạo đức nghề nghiệp",
+      "B. Tư tưởng, chính trị",
+      "C. Tác phong, lối sống",
+      "D. Năng lực hoạt động xã hội"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Đạo đức nghề nghiệp đòi hỏi giáo viên trung thực, công bằng, nhân ái và không lợi dụng vị trí nghề nghiệp."
+  },
+  {
+    "id": "gdh-c1-007",
+    "question": "Nội dung nào sau đây thể hiện đúng nhóm phẩm chất 'Tác phong, lối sống' của giáo viên?",
+    "options": [
+      "A. Trung thực trong kiểm tra đánh giá và không vụ lợi từ nghề dạy học",
+      "B. Thống nhất lý tưởng nghề nghiệp với ý thức thượng tôn pháp luật",
+      "C. Phát hiện vấn đề sư phạm, thử nghiệm giải pháp và chia sẻ cải tiến",
+      "D. Tận tâm, kiên trì, đồng cảm – nhưng không nuông chiều"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tác phong, lối sống của giáo viên thể hiện qua sự tận tâm, kiên trì, đồng cảm nhưng không nuông chiều người học."
+  },
+  {
+    "id": "gdh-c1-008",
+    "question": "Việc giáo viên 'chuẩn bị nghiêm túc, chịu trách nhiệm với quyết định sư phạm' thuộc nhóm nào trong phẩm chất nghề nghiệp?",
+    "options": [
+      "A. Tư tưởng, chính trị",
+      "B. Đạo đức nghề nghiệp",
+      "C. Phát triển phẩm chất nghề nghiệp",
+      "D. Năng lực nghiên cứu khoa học sư phạm ứng dụng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phát triển phẩm chất nghề nghiệp nhấn mạnh thái độ chuẩn bị nghiêm túc và chịu trách nhiệm đối với quyết định sư phạm."
+  },
+  {
+    "id": "gdh-c1-009",
+    "question": "Tìm hiểu 'tâm lý, trình độ, nhu cầu, hoàn cảnh' của học sinh để lựa chọn tác động phù hợp thuộc năng lực nào của giáo viên?",
+    "options": [
+      "A. Năng lực hiểu biết học sinh",
+      "B. Năng lực tổ chức dạy học và giáo dục",
+      "C. Năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "D. Năng lực tự học, bồi dưỡng, phát triển bản thân"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Năng lực hiểu biết học sinh bao gồm nắm bắt tâm lý, trình độ, nhu cầu và hoàn cảnh để chọn tác động sư phạm phù hợp."
+  },
+  {
+    "id": "gdh-c1-010",
+    "question": "Các công việc như 'thiết kế, tổ chức hoạt động, quản lý lớp, kiểm tra đánh giá' phản ánh trực tiếp năng lực nào?",
+    "options": [
+      "A. Năng lực hiểu biết học sinh",
+      "B. Năng lực tổ chức dạy học và giáo dục",
+      "C. Năng lực hoạt động xã hội và phối hợp",
+      "D. Năng lực tự học và thích ứng đổi mới"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Năng lực tổ chức dạy học và giáo dục thể hiện qua việc thiết kế, tổ chức hoạt động, quản lý lớp và kiểm tra đánh giá."
+  },
+  {
+    "id": "gdh-c1-011",
+    "question": "Một giáo viên nhận thấy học sinh thường nhầm lẫn một khái niệm khó nên đã thử nghiệm phương pháp dạy mới và chia sẻ kết quả cải tiến với tổ chuyên môn. Việc này thể hiện năng lực nào?",
+    "options": [
+      "A. Năng lực hoạt động xã hội và phối hợp",
+      "B. Năng lực hiểu biết học sinh",
+      "C. Năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "D. Phẩm chất tư tưởng, chính trị"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Năng lực nghiên cứu khoa học sư phạm ứng dụng gồm phát hiện vấn đề, thử nghiệm giải pháp và chia sẻ cải tiến."
+  },
+  {
+    "id": "gdh-c1-012",
+    "question": "Năng lực 'giao tiếp, tư vấn, hợp tác với đồng nghiệp – phụ huynh – cộng đồng' thuộc nhóm năng lực nào?",
+    "options": [
+      "A. Năng lực tự học, bồi dưỡng, phát triển bản thân",
+      "B. Năng lực tổ chức dạy học và giáo dục",
+      "C. Năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "D. Năng lực hoạt động xã hội và phối hợp"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Năng lực hoạt động xã hội và phối hợp bao gồm giao tiếp, tư vấn và hợp tác với đồng nghiệp, phụ huynh, cộng đồng."
+  },
+  {
+    "id": "gdh-c1-013",
+    "question": "Hành vi 'tự đánh giá, lập kế hoạch, học suốt đời, thích ứng đổi mới' thuộc nhóm năng lực nào của giáo viên?",
+    "options": [
+      "A. Năng lực hiểu biết học sinh",
+      "B. Năng lực tự học, bồi dưỡng, phát triển bản thân",
+      "C. Năng lực hoạt động xã hội và phối hợp",
+      "D. Năng lực quản lý lớp và kiểm tra đánh giá"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Năng lực tự học, bồi dưỡng, phát triển bản thân gồm tự đánh giá, lập kế hoạch, học suốt đời và thích ứng đổi mới."
+  },
+  {
+    "id": "gdh-c1-014",
+    "question": "Theo đề cương môn học, Chuẩn nghề nghiệp của giáo viên cơ sở giáo dục phổ thông được ban hành theo văn bản nào?",
+    "options": [
+      "A. Thông tư 20/2018/TT-BGDĐT ngày 22/08/2018",
+      "B. Thông tư 32/2020/TT-BGDĐT ngày 15/09/2020",
+      "C. Thông tư 30/2026/TT-BGDĐT ngày 14/04/2026",
+      "D. Thông tư 14/2026/TT-BGDĐT ngày 30/04/2026"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo đề cương, Chuẩn nghề nghiệp của giáo viên cơ sở GDPT được ban hành theo Thông tư 30/2026/TT-BGDĐT ngày 14/04/2026."
+  },
+  {
+    "id": "gdh-c1-015",
+    "question": "Đối với NHÀ TRƯỜNG, Chuẩn nghề nghiệp giáo viên cơ sở GDPT giữ vai trò nào sau đây?",
+    "options": [
+      "A. Căn cứ để tổ chức bồi dưỡng, sử dụng, đánh giá và hỗ trợ đội ngũ",
+      "B. Căn cứ duy nhất để sinh viên sư phạm chọn đề tài khóa luận tốt nghiệp",
+      "C. Căn cứ trực tiếp để xếp hạng học lực và hạnh kiểm của học sinh",
+      "D. Công cụ thay thế toàn bộ kế hoạch tài chính hằng năm của trường"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Với nhà trường, Chuẩn nghề nghiệp là căn cứ để tổ chức bồi dưỡng, sử dụng, đánh giá và hỗ trợ đội ngũ."
+  },
+  {
+    "id": "gdh-c1-016",
+    "question": "Chuẩn nghề nghiệp giáo viên cơ sở GDPT gồm bao nhiêu tiêu chuẩn và bao nhiêu tiêu chí?",
+    "options": [
+      "A. 3 tiêu chuẩn, 12 tiêu chí",
+      "B. 4 tiêu chuẩn, 12 tiêu chí",
+      "C. 5 tiêu chuẩn, 20 tiêu chí",
+      "D. 5 tiêu chuẩn, 15 tiêu chí"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cấu trúc Chuẩn nghề nghiệp gồm 5 tiêu chuẩn và 15 tiêu chí."
+  },
+  {
+    "id": "gdh-c1-017",
+    "question": "Tiêu chuẩn 1 (Phẩm chất nhà giáo) trong Chuẩn nghề nghiệp bao gồm những nội dung nào?",
+    "options": [
+      "A. Xây dựng kế hoạch dạy học và phương pháp kiểm tra đánh giá",
+      "B. Đạo đức nhà giáo; phong cách nhà giáo",
+      "C. Sử dụng ngoại ngữ hoặc tiếng dân tộc và ứng dụng CNTT",
+      "D. Hợp tác với cha mẹ học sinh và người giám hộ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tiêu chuẩn 1 – Phẩm chất nhà giáo gồm đạo đức nhà giáo và phong cách nhà giáo."
+  },
+  {
+    "id": "gdh-c1-018",
+    "question": "Các nội dung 'văn hóa nhà trường; quyền dân chủ trong nhà trường; xây dựng nhà trường an toàn; phòng chống bạo lực học đường' thuộc tiêu chuẩn nào?",
+    "options": [
+      "A. Tiêu chuẩn 1 – Phẩm chất nhà giáo",
+      "B. Tiêu chuẩn 2 – Phát triển chuyên môn nghiệp vụ",
+      "C. Tiêu chuẩn 3 – Xây dựng môi trường giáo dục",
+      "D. Tiêu chuẩn 4 – Phát triển quan hệ nhà trường – gia đình – xã hội"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đây là các nội dung thuộc Tiêu chuẩn 3 – Xây dựng môi trường giáo dục."
+  },
+  {
+    "id": "gdh-c1-019",
+    "question": "Nội dung 'sử dụng ngoại ngữ/tiếng dân tộc và ứng dụng công nghệ thông tin' thuộc tiêu chuẩn nào của Chuẩn nghề nghiệp giáo viên?",
+    "options": [
+      "A. Tiêu chuẩn 5 – Ngoại ngữ, tiếng dân tộc và CNTT",
+      "B. Tiêu chuẩn 2 – Phát triển chuyên môn nghiệp vụ",
+      "C. Tiêu chuẩn 3 – Xây dựng môi trường giáo dục",
+      "D. Tiêu chuẩn 4 – Phát triển quan hệ nhà trường – gia đình – xã hội"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sử dụng ngoại ngữ/tiếng dân tộc và ứng dụng CNTT thuộc Tiêu chuẩn 5."
+  },
+  {
+    "id": "gdh-c1-020",
+    "question": "Nguyên tắc 'không dừng ở việc đã tham gia – phải xem thay đổi thực tiễn' phản ánh nguyên tắc phát triển nghề nghiệp nào?",
+    "options": [
+      "A. Liên tục, lâu dài",
+      "B. Xuất phát từ nhu cầu",
+      "C. Gắn với thực hành",
+      "D. Có minh chứng, đánh giá tác động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nguyên tắc có minh chứng, đánh giá tác động đòi hỏi không chỉ ghi nhận 'đã tham gia' mà phải xem sự thay đổi thực tiễn."
+  },
+  {
+    "id": "gdh-c1-021",
+    "question": "Chu trình phát triển nghề nghiệp giáo viên phổ thông diễn ra theo trình tự đúng nào dưới đây?",
+    "options": [
+      "A. Học tập → Tự đánh giá → Đặt mục tiêu → Phản tư → Vận dụng → Thu thập minh chứng → Lặp lại",
+      "B. Tự đánh giá → Đặt mục tiêu → Học tập → Vận dụng → Thu thập minh chứng → Phản tư → Lặp lại",
+      "C. Đặt mục tiêu → Thu thập minh chứng → Tự đánh giá → Học tập → Vận dụng → Phản tư → Lặp lại",
+      "D. Phản tư → Tự đánh giá → Vận dụng → Học tập → Đặt mục tiêu → Thu thập minh chứng → Lặp lại"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chu trình đúng gồm: tự đánh giá → đặt mục tiêu → học tập → vận dụng → thu thập minh chứng → phản tư → lặp lại."
+  },
+  {
+    "id": "gdh-c1-022",
+    "question": "Trong 4 thành phần động cơ nghề nghiệp, mong muốn 'đóng góp cho thế hệ trẻ và xã hội' thuộc thành phần nào?",
+    "options": [
+      "A. Động cơ thành tựu",
+      "B. Động cơ phát triển",
+      "C. Động cơ xã hội nhân văn",
+      "D. Động cơ nghề nghiệp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Động cơ xã hội nhân văn hướng tới đóng góp cho thế hệ trẻ và xã hội."
+  },
+  {
+    "id": "gdh-c1-023",
+    "question": "Biểu hiện nào dưới đây là dấu hiệu của một động cơ nghề nghiệp bền vững ở sinh viên sư phạm?",
+    "options": [
+      "A. Học vì muốn trở thành giáo viên giỏi và kiên trì khi môn khó, khi bị phê bình hoặc chưa ai công nhận",
+      "B. Chỉ tập trung học đối phó để đủ điểm qua môn và nhận bằng đúng hạn",
+      "C. Dừng rèn luyện ngay khi gặp bài học khó hoặc nhận được góp ý từ giảng viên",
+      "D. Chỉ nỗ lực chuẩn bị bài giảng khi có người kiểm tra hoặc chấm điểm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Động cơ bền vững vượt lên trên điểm số và bằng cấp: học để trở thành giáo viên giỏi, kiên trì khi khó khăn, khi bị phê bình và khi chưa ai công nhận."
+  },
+  {
+    "id": "gdh-c1-024",
+    "question": "Trong nguyên tắc đặt mục tiêu SMART, yếu tố 'M – Measurable (Đo được)' yêu cầu điều gì?",
+    "options": [
+      "A. Nêu rõ tuần, tháng kết thúc và các mốc giữa kỳ",
+      "B. Gắn chặt với chuẩn nghề nghiệp và nhu cầu của bản thân",
+      "C. Vừa sức với điều kiện và thời gian hiện có",
+      "D. Có con số, mức độ, minh chứng cụ thể để kiểm tra"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Measurable (Đo được) yêu cầu mục tiêu có con số, mức độ và minh chứng để kiểm tra tiến độ/kết quả."
+  },
+  {
+    "id": "gdh-c1-025",
+    "question": "Mỗi minh chứng trong hồ sơ phản tư quá trình rèn luyện cần trả lời được bốn câu hỏi nào?",
+    "options": [
+      "A. Chi phí bao nhiêu – ai trả tiền – thực hiện ở đâu – kéo dài mấy giờ?",
+      "B. Việc gì đã làm – kết quả ra sao – học được gì – tiếp theo làm gì?",
+      "C. Học môn nào – điểm số mấy – thầy cô nào dạy – bạn nào cùng làm?",
+      "D. Hồ sơ dày bao nhiêu trang – đóng bìa gì – nộp khi nào – lưu ở đâu?"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hồ sơ minh chứng không cần dày mà cần có mạch; mỗi minh chứng trả lời được: việc gì đã làm – kết quả ra sao – học được gì – tiếp theo làm gì."
+  }
+]

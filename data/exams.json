@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gdh-c1",
+    "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #1",
+    "subject": "Giáo dục học",
+    "tag": "Chương 1",
+    "duration": 35,
+    "mode": "single",
+    "file": "data/giao-duc-hoc/chuong-1.json"
+  },
+  {
+    "id": "gdh-c2",
+    "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #2",
+    "subject": "Giáo dục học",
+    "tag": "Chương 2",
+    "duration": 35,
+    "mode": "single",
+    "file": "data/giao-duc-hoc/chuong-2.json"
+  },
+  {
+    "id": "gdh-c3",
+    "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #3",
+    "subject": "Giáo dục học",
+    "tag": "Chương 3",
+    "duration": 35,
+    "mode": "single",
+    "file": "data/giao-duc-hoc/chuong-3.json"
+  },
+  {
+    "id": "gdh-random",
+    "title": "Đề thi tổng hợp - Trộn ngẫu nhiên 3 chương",
+    "subject": "Giáo dục học",
+    "tag": "Tổng hợp ngẫu nhiên",
+    "duration": 45,
+    "mode": "random",
+    "sources": [
+      { "file": "data/giao-duc-hoc/chuong-1.json", "count": 10 },
+      { "file": "data/giao-duc-hoc/chuong-2.json", "count": 10 },
+      { "file": "data/giao-duc-hoc/chuong-3.json", "count": 10 }
+    ]
+  }
+]

@@ -27,16 +27,43 @@
     "file": "data/giao-duc-hoc/chuong-3.json"
   },
   {
+    "id": "gdh-de-1",
+    "title": "Đề ôn tập tổng hợp Giáo dục học - Đề số 1",
+    "subject": "Giáo dục học",
+    "tag": "Đề 1",
+    "duration": 50,
+    "mode": "single",
+    "file": "data/giao-duc-hoc/exams/de-1.json"
+  },
+  {
+    "id": "gdh-de-2",
+    "title": "Đề ôn tập tổng hợp Giáo dục học - Đề số 2",
+    "subject": "Giáo dục học",
+    "tag": "Đề 2",
+    "duration": 50,
+    "mode": "single",
+    "file": "data/giao-duc-hoc/exams/de-2.json"
+  },
+  {
+    "id": "gdh-de-3",
+    "title": "Đề ôn tập tổng hợp Giáo dục học - Đề số 3",
+    "subject": "Giáo dục học",
+    "tag": "Đề 3",
+    "duration": 50,
+    "mode": "single",
+    "file": "data/giao-duc-hoc/exams/de-3.json"
+  },
+  {
     "id": "gdh-random",
     "title": "Đề thi tổng hợp - Trộn ngẫu nhiên 3 chương",
     "subject": "Giáo dục học",
     "tag": "Tổng hợp ngẫu nhiên",
-    "duration": 45,
+    "duration": 50,
     "mode": "random",
     "sources": [
-      { "file": "data/giao-duc-hoc/chuong-1.json", "count": 10 },
-      { "file": "data/giao-duc-hoc/chuong-2.json", "count": 10 },
-      { "file": "data/giao-duc-hoc/chuong-3.json", "count": 10 }
+      { "file": "data/giao-duc-hoc/exams/de-1.json", "count": 20 },
+      { "file": "data/giao-duc-hoc/exams/de-2.json", "count": 20 },
+      { "file": "data/giao-duc-hoc/exams/de-3.json", "count": 10 }
     ]
   }
 ]

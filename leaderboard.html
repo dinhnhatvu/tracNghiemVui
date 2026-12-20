@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng xếp hạng - BaiTapVui</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+</head>
+
+<body class="text-gray-800 flex flex-col min-h-screen">
+
+    <nav class="bg-slate-800 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-6">
+                    <a href="index.html">
+                        <span class="font-bold text-xl tracking-tight text-white">TracNghiem<span
+                                class="text-green-400">Vui</span></span>
+                    </a>
+                    <div class="hidden md:flex space-x-4 text-sm font-medium">
+                        <a href="index.html" class="hover:text-green-400 transition">Trang chủ</a>
+                        <a href="leaderboard.html" class="text-green-400 transition">Bảng xếp hạng</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Đổi giao diện sáng/tối"></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+        <div class="flex flex-wrap items-end justify-between gap-3 mb-6">
+            <div>
+                <h1 class="text-2xl sm:text-3xl font-bold text-gray-900">🏆 Bảng xếp hạng</h1>
+                <p class="text-gray-500 text-sm mt-1">Xếp theo số câu đã làm. Điểm được cập nhật mỗi khi bạn nộp bài.
+                </p>
+            </div>
+            <button onclick="load()"
+                class="text-sm bg-white border border-gray-300 hover:bg-gray-50 text-gray-700 font-semibold px-4 py-2 rounded-lg transition">↻
+                Làm mới</button>
+        </div>
+
+        <div class="inline-flex rounded-lg bg-gray-100 p-1 text-sm font-semibold mb-4">
+            <button class="mode-tab active" data-tab="all">Tổng</button>
+            <button class="mode-tab" data-tab="study">📖 Học</button>
+            <button class="mode-tab" data-tab="exam">📝 Thi</button>
+        </div>
+
+        <!-- Top 3 -->
+        <div id="podium" class="podium hidden mb-8"></div>
+
+        <!-- Từ hạng 4 trở đi -->
+        <div id="lb-list" class="space-y-2"></div>
+        <p id="lb-status" class="text-center text-gray-500 py-8">Đang tải...</p>
+    </main>
+
+    <footer class="bg-[#1e293b] text-center pt-8 pb-6 mt-12 border-t border-slate-700">
+        <div class="max-w-4xl mx-auto px-4 flex flex-col items-center">
+            <span class="font-bold text-[28px] tracking-tight text-white block mb-4">
+                TracNghiem<span class="text-[#22c55e]">Vui</span>
+            </span>
+            <div class="w-full max-w-xl h-px bg-slate-600/60 mb-4"></div>
+            <p class="text-[15px] text-gray-400 font-normal">Chúc mọi người thi tốt. Chúc Vux thi tốt!</p>
+        </div>
+    </footer>
+
+    <script>
+        let rows = [];
+        let tab = 'all';
+
+        const SORT = {
+            all: r => r.studyAnswered + r.examAnswered,
+            study: r => r.studyAnswered,
+            exam: r => r.examCorrect
+        };
+
+        function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+        function render() {
+            const $ = id => document.getElementById(id);
+            const status = $('lb-status'), podium = $('podium'), listEl = $('lb-list');
+            const me = Common.getName();
+
+            const shown = rows.slice()
+                .sort((a, b) => SORT[tab](b) - SORT[tab](a) || (b.examCorrect + b.studyCorrect) - (a.examCorrect + a.studyCorrect))
+                .filter(r => SORT[tab](r) > 0)
+                .slice(0, 100);
+
+            if (!shown.length) {
+                podium.classList.add('hidden'); podium.innerHTML = ''; listEl.innerHTML = '';
+                status.textContent = 'Chưa có ai trong bảng xếp hạng.';
+                status.classList.remove('hidden');
+                return;
+            }
+            status.classList.add('hidden');
+
+            const youTag = r => r.name === me ? ' <span class="text-xs text-green-600">(bạn)</span>' : '';
+            const medal = ['🥇', '🥈', '🥉'];
+            const top = shown.slice(0, 3), rest = shown.slice(3);
+
+            // Bục: hạng 2 - hạng 1 - hạng 3
+            podium.innerHTML = [1, 0, 2].filter(i => top[i]).map(i => {
+                const r = top[i];
+                return `
+                <div class="pod pod-${i + 1}">
+                    <div class="pod-card ${r.name === me ? 'lb-me' : ''}">
+                        <div class="text-3xl">${medal[i]}</div>
+                        <div class="pod-name">${esc(r.name)}${youTag(r)}</div>
+                        <div class="pod-total">${r.studyCorrect + r.examCorrect}</div>
+                        <div class="pod-sub">📖 ${r.studyCorrect} + 📝 ${r.examCorrect}</div>
+                    </div>
+                    <div class="pod-step">${i + 1}</div>
+                </div>`;
+            }).join('');
+            podium.classList.remove('hidden');
+
+            // Bảng từ hạng 4: chỉ số câu làm đúng của Học và Thi
+            listEl.innerHTML = rest.length ? `
+                <div class="lb-grid px-4 text-xs font-semibold text-gray-500">
+                    <span>Hạng</span><span>Tên</span><span class="text-right">📖 Học đúng</span><span class="text-right">📝 Thi đúng</span>
+                </div>` + rest.map((r, i) => `
+                <div class="lb-grid px-4 py-3 rounded-xl border border-gray-200 text-sm ${r.name === me ? 'lb-me' : 'bg-white'}">
+                    <span class="font-bold">${i + 4}</span>
+                    <span class="font-semibold text-gray-900 truncate">${esc(r.name)}${youTag(r)}</span>
+                    <span class="text-right">${r.studyCorrect}</span>
+                    <span class="text-right">${r.examCorrect}</span>
+                </div>`).join('') : '';
+        }
+
+        async function load() {
+            const status = document.getElementById('lb-status');
+            status.textContent = 'Đang tải...';
+            status.classList.remove('hidden');
+            try {
+                rows = await Common.fetchLeaderboard();
+                render();
+            } catch (err) {
+                document.getElementById('lb-body').innerHTML = '';
+                status.textContent = Common.isLeaderboardEnabled()
+                    ? 'Lỗi: ' + err.message
+                    : 'Bảng xếp hạng chưa được bật. Hãy dán link Apps Script vào LEADERBOARD_URL trong config.js.';
+            }
+        }
+
+        document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => {
+            tab = btn.dataset.tab;
+            document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('active', b === btn));
+            render();
+        }));
+
+        load();
+    </script>
+</body>
+
+</html>

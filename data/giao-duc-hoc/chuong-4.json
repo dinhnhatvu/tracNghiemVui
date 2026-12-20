@@ -1,362 +1,2410 @@
 [
   {
     "id": "gdh-c4-001",
-    "question": "Trong vị trí – chức năng của giáo viên chủ nhiệm, nhiệm vụ 'tư vấn về các hoạt động tự quản cho các nhóm học sinh' thuộc chức năng nào?",
+    "type": "ly-thuyet",
+    "question": "Đối với cán bộ lớp, GVCN cần:",
     "options": [
-      "A. Quản lý học sinh toàn diện",
-      "B. Cố vấn tự quản",
-      "C. Cầu nối với các lực lượng giáo dục",
-      "D. Phối hợp với lực lượng bên ngoài"
+      "A. Làm thay công việc",
+      "B. Mạnh dạn giao việc, tin tưởng; xây dựng, củng cố và bảo vệ uy tín của cán bộ lớp trước tập thể",
+      "C. Ít tin tưởng",
+      "D. Thay đổi liên tục"
     ],
     "correctAnswer": 1,
-    "explanation": "Chức năng cố vấn tự quản là việc GVCN tư vấn về các hoạt động tự quản cho các nhóm học sinh."
+    "explanation": "Thực hiện đúng vai trò cố vấn, GVCN cần mạnh dạn giao việc, tin tưởng, thường xuyên kiểm tra, đánh giá, động viên kịp thời, đồng thời xây dựng, củng cố và bảo vệ uy tín của cán bộ lớp trước tập thể.",
+    "ref": "Mục 4.2.3"
   },
   {
     "id": "gdh-c4-002",
-    "question": "Chức năng 'Cầu nối với các lực lượng giáo dục' của giáo viên chủ nhiệm thể hiện qua việc nào sau đây?",
+    "type": "ly-thuyet",
+    "question": "Giai đoạn tập thể hình thành thường xảy ra ở đâu?",
     "options": [
-      "A. Quản lý học sinh một cách toàn diện trong một lớp",
-      "B. Tổ chức phối hợp với các lực lượng giáo dục bên ngoài nhà trường",
-      "C. Kết nối học sinh với các lực lượng giáo dục trong nhà trường",
-      "D. Tư vấn về các hoạt động tự quản cho các nhóm học sinh"
+      "A. Các lớp đầu cấp, thời gian ngắn sau khi tập hợp",
+      "B. Lớp có GVCN mới",
+      "C. Lớp chuyên",
+      "D. Các lớp cuối cấp"
     ],
-    "correctAnswer": 2,
-    "explanation": "Chức năng cầu nối với các lực lượng giáo dục là kết nối học sinh với các lực lượng giáo dục trong nhà trường."
+    "correctAnswer": 0,
+    "explanation": "Giai đoạn tập thể hình thành đặc trưng bởi tính tổ chức, kỉ luật rời rạc, HS chưa hiểu biết nhau, thường xảy ra ở các lớp đầu cấp một thời gian ngắn sau khi bắt đầu tập hợp.",
+    "ref": "Mục 4.2.3"
   },
   {
     "id": "gdh-c4-003",
-    "question": "Trong các bước tìm hiểu học sinh, phương pháp 'nghiên cứu sản phẩm' có mục đích gì?",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN chỉ khuyến khích vài em hay phát biểu, còn đa số HS im lặng trong giờ học. Theo giáo trình, GV cần:",
     "options": [
-      "A. Nghiên cứu công việc của học sinh để đánh giá sự tiến bộ",
-      "B. Thu thập thông tin từ học sinh thông qua các cuộc khảo sát",
-      "C. Giao tiếp với gia đình học sinh để có thêm thông tin chi tiết",
-      "D. Quan sát hành vi và thái độ của học sinh trong lớp hàng ngày"
+      "A. Chỉ dạy cho HS giỏi",
+      "B. Làm cho tất cả HS ở mọi trình độ thực hiện nhiệm vụ học tập bằng nhiều hình thức: nghĩ, nói, viết",
+      "C. Tiếp tục gọi các em giỏi",
+      "D. Không cần quan tâm HS im lặng"
     ],
-    "correctAnswer": 0,
-    "explanation": "Nghiên cứu sản phẩm là nghiên cứu công việc của học sinh nhằm đánh giá sự tiến bộ."
+    "correctAnswer": 1,
+    "explanation": "Thuộc biện pháp đổi mới phương pháp dạy học (tổ chức hoạt động học tập): GV không chỉ bằng lòng với một vài HS tích cực mà phải làm cho tất cả HS ở các trình độ khác nhau đều thực hiện nhiệm vụ học tập qua nghĩ, nói, viết.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-004",
-    "question": "Kế hoạch chủ nhiệm lớp (KHCN) được định nghĩa đúng là gì?",
+    "type": "ly-thuyet",
+    "question": "Nghiên cứu lí lịch, học bạ, sổ liên lạc là cách tìm hiểu học sinh bằng:",
     "options": [
-      "A. Bảng tổng hợp điểm kiểm tra từng môn do giáo viên bộ môn gửi cuối kỳ",
-      "B. Biên bản ghi nhận ý kiến đóng góp của phụ huynh trong buổi họp đầu năm",
-      "C. Quy định xử lý vi phạm hành chính dành riêng cho đội ngũ ban cán sự lớp",
-      "D. Bản thiết kế cụ thể toàn bộ nội dung công tác chủ nhiệm lớp, là chương trình hành động thực thi của lớp trong một giai đoạn cụ thể nhằm thực hiện mục tiêu giáo dục"
+      "A. Trò chuyện",
+      "B. Quan sát",
+      "C. Nghiên cứu sản phẩm",
+      "D. Nghiên cứu hồ sơ học sinh"
     ],
     "correctAnswer": 3,
-    "explanation": "KHCN lớp là bản thiết kế cụ thể toàn bộ nội dung công tác chủ nhiệm, là chương trình hành động thực thi của lớp trong một giai đoạn cụ thể nhằm bảo đảm thực hiện mục tiêu giáo dục."
+    "explanation": "Nghiên cứu hồ sơ học sinh (lí lịch, học bạ, sổ liên lạc...) là một trong 5 cách thức cơ bản để GVCN tìm hiểu, nắm vững đặc điểm học sinh lớp chủ nhiệm.",
+    "ref": "Mục 4.2.1"
   },
   {
     "id": "gdh-c4-005",
-    "question": "Nội dung nào dưới đây KHÔNG thuộc 3 căn cứ xây dựng kế hoạch chủ nhiệm được nêu trong đề cương?",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu của lớp chủ nhiệm gồm:",
     "options": [
-      "A. Mục tiêu, chương trình hành động của ngành/cấp học",
-      "B. Mục tiêu, kế hoạch công tác của các tổ chức đoàn thể trong trường",
-      "C. Dự báo của giáo viên chủ nhiệm về khả năng phát triển",
-      "D. Kết quả đánh giá, xếp loại cá nhân học sinh do Ban đại diện cha mẹ học sinh thực hiện"
+      "A. Chỉ mục tiêu học tập",
+      "B. Mục tiêu chung (trọng tâm) và mục tiêu cụ thể về xây dựng tập thể, giáo dục toàn diện, phong trào",
+      "C. Chỉ mục tiêu thi đua",
+      "D. Chỉ mục tiêu hạnh kiểm"
     ],
-    "correctAnswer": 3,
-    "explanation": "3 căn cứ xây dựng KHCN gồm: mục tiêu/chương trình hành động của ngành hoặc cấp học; mục tiêu/kế hoạch công tác của các tổ chức đoàn thể trong trường; dự báo của GVCN về khả năng phát triển."
+    "correctAnswer": 1,
+    "explanation": "Ở Bước (2) của quy trình xây dựng kế hoạch giáo dục lớp chủ nhiệm, GVCN xác định các mục tiêu chung (trọng tâm) và mục tiêu cụ thể về xây dựng tập thể, giáo dục toàn diện, phong trào...",
+    "ref": "Mục 4.2.2"
   },
   {
     "id": "gdh-c4-006",
-    "question": "Ba yêu cầu cơ bản của kế hoạch chủ nhiệm lớp gồm những yêu cầu nào?",
+    "type": "ly-thuyet",
+    "question": "Năng lực sư phạm nổi bật mà giáo viên chủ nhiệm cần có KHÔNG gồm:",
     "options": [
-      "A. Tính ngẫu nhiên, tính tự phát và tính độc lập",
-      "B. Tính cụ thể, tính trọng tâm và tính toàn diện",
-      "C. Tính tối giản, tính ngắn hạn và tính hình thức",
-      "D. Tính đồng loạt, tính bất biến và tính tách biệt"
+      "A. Năng lực quản lí tài chính của lớp",
+      "B. Giải quyết các tình huống sư phạm",
+      "C. Cảm hoá, thuyết phục, xây dựng uy tín",
+      "D. Giao tiếp"
     ],
-    "correctAnswer": 1,
-    "explanation": "Kế hoạch chủ nhiệm cần bảo đảm 3 yêu cầu: tính cụ thể, tính trọng tâm và tính toàn diện."
+    "correctAnswer": 0,
+    "explanation": "Các năng lực sư phạm nổi bật của GVCN gồm giao tiếp sư phạm, cảm hoá – thuyết phục – xây dựng uy tín, giải quyết tình huống sư phạm, sáng tạo trong dạy học và giáo dục; không phải năng lực quản lí tài chính của lớp.",
+    "ref": "Mục 4.3"
   },
   {
     "id": "gdh-c4-007",
-    "question": "Trong các bước lập kế hoạch chủ nhiệm, việc 'đặt mục tiêu cụ thể và có thể đo lường' thuộc bước nào?",
+    "type": "xu-ly-tinh-huong",
+    "question": "Kế hoạch chủ nhiệm của một GV chỉ có nội dung về học tập, không có lao động, văn nghệ, thể thao, kĩ năng sống. Kế hoạch này thiếu tính:",
     "options": [
-      "A. Xác định mục tiêu",
-      "B. Phân tích tình hình",
-      "C. Phân công trách nhiệm",
-      "D. Chọn phương pháp"
+      "A. Khả thi",
+      "B. Toàn diện",
+      "C. Trọng tâm",
+      "D. Cụ thể"
     ],
-    "correctAnswer": 0,
-    "explanation": "Xác định mục tiêu là đặt mục tiêu cụ thể và có thể đo lường."
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch giáo dục lớp chủ nhiệm phải đảm bảo tính toàn diện, cụ thể và trọng tâm; tính toàn diện đòi hỏi đề cập đầy đủ tất cả các nội dung giáo dục toàn diện cho HS, không xem nhẹ nội dung nào.",
+    "ref": "Mục 4.2.2"
   },
   {
     "id": "gdh-c4-008",
-    "question": "Biểu hiện nào thể hiện vai trò 'Phương tiện giáo dục' của tập thể học sinh?",
+    "type": "xu-ly-tinh-huong",
+    "question": "Trong kế hoạch, GVCN ghi rõ: “Lớp phó phong trào phụ trách, bắt đầu 01/11, kết thúc 18/11”. Đây là bước nào trong quy trình xây dựng kế hoạch?",
     "options": [
-      "A. Giáo viên tác động, uốn nắn, xây dựng tập thể và bồi dưỡng cán bộ",
-      "B. Dư luận, truyền thông và kỷ luật tự tác động ngược lại điều chỉnh hành vi từng thành viên",
-      "C. GVCN giáo dục cá nhân thông qua tập thể: giao việc cho tổ chức – nhóm, dùng dư luận, tổ chức giúp đỡ lẫn nhau",
-      "D. Tập thể học sinh tự thay thế hoàn toàn chức năng quản lý của nhà trường"
+      "A. Phân công lực lượng tham gia, thể hiện tiến độ",
+      "B. Phân tích tình hình",
+      "C. Xác định mục tiêu",
+      "D. Định hướng kiểm tra, đánh giá"
     ],
-    "correctAnswer": 2,
-    "explanation": "Với vai trò phương tiện giáo dục, GVCN giáo dục cá nhân thông qua tập thể bằng cách giao việc cho tổ chức – nhóm, dùng dư luận và tổ chức giúp đỡ lẫn nhau."
+    "correctAnswer": 0,
+    "explanation": "Quy định người phụ trách, đối tượng tham gia và thời gian bắt đầu – kết thúc công việc thuộc Bước (5): Phân công lực lượng tham gia, thể hiện tiến độ thực hiện.",
+    "ref": "Mục 4.2.2"
   },
   {
     "id": "gdh-c4-009",
-    "question": "Mô tả 'cán bộ lớp do tập thể bầu chọn, có chức năng tổ chức, điều chỉnh và đại diện cho tập thể' thuộc đặc trưng nào của tập thể học sinh?",
+    "type": "ly-thuyet",
+    "question": "GVCN thay mặt hiệu trưởng thực hiện vai trò nào sau đây?",
     "options": [
-      "A. Mục đích chung",
-      "B. Đội ngũ tự quản",
-      "C. Hoạt động chung",
-      "D. Hệ thống quan hệ phức tạp"
+      "A. Phê duyệt kế hoạch năm học",
+      "B. Quản lí tài chính nhà trường",
+      "C. Tuyển dụng giáo viên",
+      "D. Quản lí, giáo dục toàn diện HS một lớp, cố vấn tự quản, tổ chức phối hợp các lực lượng giáo dục"
     ],
-    "correctAnswer": 1,
-    "explanation": "Đây là biểu hiện của đặc trưng 'đội ngũ tự quản' trong tập thể học sinh."
+    "correctAnswer": 3,
+    "explanation": "GVCN có vị trí đặc biệt quan trọng trong hệ thống tổ chức nhà trường: thay mặt hiệu trưởng quản lí, giáo dục toàn diện HS một lớp học, làm cố vấn tự quản và tổ chức phối hợp các lực lượng giáo dục trong và ngoài trường.",
+    "ref": "Mục 4.1.1"
   },
   {
     "id": "gdh-c4-010",
-    "question": "Cơ chế chuyển hóa chuẩn mực trong vai trò giáo dục của tập thể học sinh diễn ra theo trình tự đúng nào?",
+    "type": "ly-thuyet",
+    "question": "Chức năng quản lí – giáo dục toàn diện đòi hỏi GVCN phải:",
     "options": [
-      "A. Chuẩn mực xã hội → Chuyển hóa trong tập thể → Yêu cầu nội bộ → Phẩm chất bền vững",
-      "B. Yêu cầu nội bộ → Chuẩn mực xã hội → Chuyển hóa trong tập thể → Phẩm chất bền vững",
-      "C. Phẩm chất bền vững → Yêu cầu nội bộ → Chuyển hóa trong tập thể → Chuẩn mực xã hội",
-      "D. Chuẩn mực xã hội → Phẩm chất bền vững → Chuyển hóa trong tập thể → Yêu cầu nội bộ"
+      "A. Chỉ ghi sổ điểm",
+      "B. Xây dựng kế hoạch phát triển tập thể; tổ chức, chỉ đạo hoạt động; kiểm tra, đánh giá kết quả",
+      "C. Chỉ họp phụ huynh",
+      "D. Chỉ dạy tốt môn mình"
     ],
-    "correctAnswer": 0,
-    "explanation": "Qua dư luận – truyền thông – kỷ luật của tập thể, chuẩn mực xã hội chuyển hóa thành yêu cầu nội bộ và dần hình thành phẩm chất bền vững."
+    "correctAnswer": 1,
+    "explanation": "Chức năng quản lí – giáo dục toàn diện đòi hỏi GVCN: xây dựng kế hoạch phát triển tập thể HS; tổ chức, chỉ đạo các hoạt động giáo dục toàn diện; và kiểm tra, đánh giá kết quả học tập, rèn luyện của cá nhân và tập thể.",
+    "ref": "Mục 4.1.1"
   },
   {
     "id": "gdh-c4-011",
-    "question": "Dấu hiệu 'xuất hiện nhóm tích cực làm nòng cốt, nhóm thụ động và nhóm chậm tiến/cá biệt; quan hệ, hoạt động chung đã hình thành nhưng kỷ luật còn yếu' thuộc giai đoạn nào của tập thể lớp?",
+    "type": "xu-ly-tinh-huong",
+    "question": "Đầu năm, cô GVCN lớp 10 mới nhận lớp và ngay buổi đầu tự chỉ định em điểm thi vào 10 cao nhất làm lớp trưởng. Theo giáo trình, cách làm phù hợp hơn là:",
     "options": [
-      "A. Giai đoạn Hình thành",
-      "B. Giai đoạn Vững mạnh",
-      "C. Giai đoạn Tự động hóa",
-      "D. Giai đoạn Phát triển"
+      "A. Để HS tự xếp không cần GVCN",
+      "B. Tham khảo kết quả rèn luyện trước đó, thông tin từ GVCN cũ, kết hợp bầu chọn hoặc khuyến khích HS tự ứng cử",
+      "C. Giữ nguyên vì HS giỏi sẽ làm tốt",
+      "D. Bốc thăm ngẫu nhiên"
     ],
-    "correctAnswer": 3,
-    "explanation": "Sự phân hóa thành nhóm tích cực, nhóm thụ động và nhóm chậm tiến/cá biệt cùng với kỷ luật còn yếu là đặc điểm của giai đoạn Phát triển."
+    "correctAnswer": 1,
+    "explanation": "Việc lựa chọn và phân công cán bộ lớp nên dựa trên nhiều nguồn thông tin: tham khảo kết quả học tập – rèn luyện trước đó, trao đổi với GVCN năm học trước, bầu chọn của tập thể HS hoặc khuyến khích HS tự nhận nhiệm vụ.",
+    "ref": "Mục 4.2.3"
   },
   {
     "id": "gdh-c4-012",
-    "question": "Lưu ý quan trọng nào sau đây là đúng khi xem xét các giai đoạn phát triển của tập thể lớp?",
+    "type": "ly-thuyet",
+    "question": "Nội dung nào thuộc việc tìm hiểu TẬP THỂ học sinh?",
     "options": [
-      "A. Các giai đoạn là cố định và sang năm học mới lớp sẽ tự động trở nên vững mạnh",
-      "B. Các giai đoạn không cố định và không tự động; lớp có thể tiến bộ, chững lại hoặc lùi bước tùy hoạt động và cách tổ chức của GVCN",
-      "C. Khi tập thể đã đạt giai đoạn vững mạnh thì chắc chắn không thể chững lại hay lùi bước",
-      "D. Tốc độ chuyển giai đoạn chỉ phụ thuộc vào số lượng học sinh giỏi của lớp"
+      "A. Sức khoẻ của từng em",
+      "B. Hoàn cảnh gia đình từng em",
+      "C. Sự phân hoá các nhóm tự phát, các thủ lĩnh tự phát, bầu không khí",
+      "D. Năng khiếu của từng em"
     ],
-    "correctAnswer": 1,
-    "explanation": "Các giai đoạn phát triển không cố định và không tự động, mà phụ thuộc vào hoạt động và cách tổ chức của GVCN."
+    "correctAnswer": 2,
+    "explanation": "Tìm hiểu tập thể HS gồm: trình độ phát triển, truyền thống tập thể, bầu không khí, các mối quan hệ, sự phân hoá các nhóm tự phát, thủ lĩnh tự phát, xu hướng chung, mặt mạnh – yếu; ba phương án còn lại thuộc tìm hiểu cá nhân HS.",
+    "ref": "Mục 4.2.1"
   },
   {
     "id": "gdh-c4-013",
-    "question": "Ở giai đoạn 'Vững mạnh', nhiệm vụ trọng tâm của giáo viên chủ nhiệm được thực hiện như thế nào?",
+    "type": "ly-thuyet",
+    "question": "Nếu HS khá giỏi hoàn thành nhiệm vụ mà không được giao thêm bài tập thì:",
     "options": [
-      "A. Định hướng và làm thay trực tiếp hầu hết hoạt động của ban cán sự lớp",
-      "B. Chỉ giúp học sinh làm quen và dựng lại cơ cấu tổ chức lớp từ đầu",
-      "C. Là cố vấn, người đồng hành; chuyển yêu cầu từ giáo viên thành yêu cầu của tập thể, tăng quyền tự quản và tự đánh giá",
-      "D. Rút lui hoàn toàn khỏi việc theo dõi lớp để học sinh tự xử lý mọi vấn đề"
+      "A. Sẽ gây mất trật tự và ảnh hưởng đến học sinh khác",
+      "B. Không ảnh hưởng gì",
+      "C. HS sẽ giúp GV",
+      "D. HS sẽ tự học thêm"
     ],
-    "correctAnswer": 2,
-    "explanation": "Ở giai đoạn vững mạnh, GVCN đóng vai trò cố vấn, người đồng hành; chuyển yêu cầu của giáo viên thành yêu cầu của tập thể và tăng quyền tự quản, tự đánh giá."
+    "correctAnswer": 0,
+    "explanation": "Theo Mục 4.2.4, nếu HS khá giỏi hoàn thành xong nhiệm vụ mà không được giao thêm bài tập sẽ dễ gây mất trật tự và ảnh hưởng đến bạn khác; ngược lại, giao nhiệm vụ quá khó khiến HS sao nhãng và vi phạm kỉ luật.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-014",
-    "question": "Biện pháp 'giáo dục kỷ luật tích cực' trong xây dựng tập thể lớp nhấn mạnh nguyên tắc nào?",
+    "type": "xu-ly-tinh-huong",
+    "question": "Thầy G dạy Toán lớp 12A4 thường vắng tiết vì chuyện gia đình, học sinh lo lắng khi kì thi sắp đến. Cô H (GVCN) chủ động gặp thầy G hỏi nguyên nhân, động viên và cùng thầy hỗ trợ lớp ôn thi. Việc làm của cô H thể hiện rõ nhất chức năng nào?",
     "options": [
-      "A. Kỷ luật từ ý thức tự giác, không cưỡng bức: hiểu quy tắc – chịu trách nhiệm – sửa sai",
-      "B. Áp dụng hình thức cưỡng bức nghiêm khắc để học sinh sợ hãi và tuân thủ ngay",
-      "C. Công khai bêu tên học sinh mắc lỗi trước lớp để tạo sức ép dư luận",
-      "D. Loại bỏ hoàn toàn quy tắc lớp học để đảm bảo tự do cá nhân tuyệt đối"
+      "A. Cầu nối, phối hợp với các lực lượng giáo dục trong nhà trường (GV bộ môn)",
+      "B. Phối hợp với lực lượng ngoài nhà trường",
+      "C. Quản lí hồ sơ học sinh",
+      "D. Cố vấn cho hoạt động tự quản"
     ],
     "correctAnswer": 0,
-    "explanation": "Giáo dục kỷ luật tích cực xuất phát từ ý thức tự giác, không cưỡng bức, giúp học sinh hiểu quy tắc – chịu trách nhiệm – sửa sai."
+    "explanation": "GVCN làm “cầu nối” giữa tập thể HS với các lực lượng trong trường, trong đó giữ vai trò hạt nhân phối hợp với GV bộ môn để kịp thời nắm bắt, chia sẻ khó khăn và bảo đảm quyền lợi học tập của HS.",
+    "ref": "Mục 4.1.1"
   },
   {
     "id": "gdh-c4-015",
-    "question": "Khi tổ chức học hợp tác trong lớp chủ nhiệm, cách làm nào giúp tránh tình trạng 'một người làm, cả nhóm hưởng'?",
+    "type": "ly-thuyet",
+    "question": "Khi thực hiện chức năng cố vấn cho hoạt động tự quản, GVCN KHÔNG nên:",
     "options": [
-      "A. Chỉ quan tâm và giao việc chính cho nhóm học sinh thường xuyên phát biểu",
-      "B. Chỉ chấm điểm chung cho sản phẩm nhóm, không xem xét đóng góp cá nhân",
-      "C. Tách hoạt động học hợp tác khỏi việc rèn kỹ năng lắng nghe và tổ chức nhóm",
-      "D. Phân vai trò rõ trong nhóm và xây dựng tiêu chí đánh giá cả đóng góp cá nhân lẫn sản phẩm chung"
+      "A. Định hướng xây dựng kế hoạch của lớp",
+      "B. Trực tiếp điều hành, làm thay học sinh hoặc “khoán trắng”",
+      "C. Tư vấn giúp đỡ giải quyết khó khăn",
+      "D. Bồi dưỡng đội ngũ cán bộ lớp"
     ],
-    "correctAnswer": 3,
-    "explanation": "Học hợp tác cần phân vai trò rõ trong nhóm, có tiêu chí đánh giá cả đóng góp cá nhân lẫn sản phẩm chung để tránh 'một người làm, cả nhóm hưởng'."
+    "correctAnswer": 1,
+    "explanation": "Với chức năng cố vấn tự quản, GVCN định hướng, hướng dẫn, hỗ trợ HS tự quản nhưng không trực tiếp điều hành, không làm thay HS, đồng thời cũng không “khoán trắng” hay thả lỏng.",
+    "ref": "Mục 4.1.1"
   },
   {
     "id": "gdh-c4-016",
-    "question": "Góc nhìn thực tế nào sau đây là đúng khi xây dựng môi trường vật chất của lớp học?",
+    "type": "ly-thuyet",
+    "question": "Phong trào thi đua “Xây dựng trường học thân thiện, học sinh tích cực” do Bộ GD&ĐT phát động giai đoạn:",
     "options": [
-      "A. Môi trường vật chất tốt bắt buộc phải đầu tư tốn kém và trang trí cầu kỳ",
-      "B. Ưu tiên an toàn, thuận tiện, sự tham gia của học sinh và tận dụng nguồn lực hiện có – tránh trang trí hình thức",
-      "C. Đồ dùng học tập nên cất khóa kín, không để học sinh tự lấy hoặc tự bảo quản",
-      "D. Bố trí lớp học phải cố định từ đầu đến cuối năm, không thay đổi theo chủ đề"
+      "A. 2008–2013",
+      "B. 2000–2005",
+      "C. 2015–2020",
+      "D. 2018–2023"
     ],
-    "correctAnswer": 1,
-    "explanation": "Môi trường vật chất tốt không đồng nghĩa tốn kém mà ưu tiên an toàn, thuận tiện, sự tham gia của học sinh và tận dụng nguồn lực hiện có."
+    "correctAnswer": 0,
+    "explanation": "Giáo trình Mục 4.2.4 dẫn phong trào thi đua “Xây dựng trường học thân thiện, học sinh tích cực” giai đoạn 2008–2013 do Bộ GD&ĐT phát động với nội dung “Dạy và học có hiệu quả, phù hợp đặc điểm lứa tuổi...”.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-017",
-    "question": "Nội dung nào thể hiện đúng 'quy tắc bảo vệ' khi xây dựng môi trường tâm lý – xã hội an toàn, thân thiện?",
+    "type": "ly-thuyet",
+    "question": "Người phụ trách chính tiết Sinh hoạt lớp theo Chương trình HĐTN là:",
     "options": [
-      "A. Công khai xếp hạng và bêu tên học sinh vi phạm để tạo động lực sửa sai",
-      "B. Khuyến khích học sinh tự giải quyết mâu thuẫn bạo lực mà không cần báo giáo viên",
-      "C. Bảo vệ phẩm giá, quyền riêng tư và sự khác biệt; không dùng việc công khai xếp hạng hoặc bêu tên để kiểm soát",
-      "D. Chỉ tiếp nhận phản ánh về bắt nạt khi có bằng chứng hình ảnh từ bên ngoài"
+      "A. Giáo viên chủ nhiệm",
+      "B. Phó hiệu trưởng",
+      "C. Lớp trưởng",
+      "D. Tổng phụ trách Đội"
     ],
-    "correctAnswer": 2,
-    "explanation": "Quy tắc lớp cần bảo vệ phẩm giá, quyền riêng tư và sự khác biệt, không dùng công khai xếp hạng hoặc bêu tên để kiểm soát."
+    "correctAnswer": 0,
+    "explanation": "GVCN có nhiệm vụ thiết kế, tổ chức các hoạt động trải nghiệm theo các loại hình (Sinh hoạt dưới cờ, HĐGD theo chủ đề, Sinh hoạt lớp), trong đó GVCN là người phụ trách chính tiết Sinh hoạt lớp.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-018",
-    "question": "Khi phối hợp với tổ chức Đoàn – Hội trong trường, vai trò của GVCN là gì?",
+    "type": "ly-thuyet",
+    "question": "Khi xây dựng nội quy học tập, GV nên tham khảo ý kiến học sinh vì:",
     "options": [
-      "A. Làm thay kế hoạch của Đoàn – Hội để đảm bảo tiến độ nhanh chóng",
-      "B. Tách rời hoàn toàn hoạt động lớp khỏi phong trào của các tổ chức Đoàn – Hội",
-      "C. Chỉ đạo tuyệt đối và áp đặt mọi nội dung hoạt động cho cán bộ Đoàn – Hội",
-      "D. Tôn trọng tính độc lập, tự quản; hỗ trợ nhưng không áp đặt hoặc tách rời hoạt động lớp với tổ chức"
+      "A. Để HS tự quyết định tất cả",
+      "B. Để giảm việc cho GV",
+      "C. Nội quy có sự thống nhất giữa GV và HS sẽ có “hiệu quả kép”",
+      "D. Do luật bắt buộc"
     ],
-    "correctAnswer": 3,
-    "explanation": "Với Đoàn – Hội, GVCN tôn trọng tính độc lập, tự quản; hỗ trợ nhưng không áp đặt hoặc tách rời hoạt động lớp với tổ chức."
+    "correctAnswer": 2,
+    "explanation": "Một nội quy có sự thống nhất giữa GV và HS sẽ có “hiệu quả kép”: mỗi HS khi được đóng góp ý kiến sẽ khắc ghi những nội quy ấy và tuân thủ chúng một cách nghiêm túc.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-019",
-    "question": "Trong mối quan hệ phối hợp với giáo viên bộ môn, GVCN giữ vai trò nào?",
+    "type": "ly-thuyet",
+    "question": "Khi đưa ra yêu cầu cho học sinh, GVCN cần tránh điều gì?",
     "options": [
-      "A. Là hạt nhân tập hợp, tiếp nhận thông tin khách quan, chủ động trao đổi và huy động hỗ trợ",
-      "B. Không can thiệp vào việc theo dõi kết quả học tập từng môn của học sinh",
-      "C. Giảng dạy lại toàn bộ kiến thức các môn mà học sinh còn yếu",
-      "D. Tự quyết định việc thay đổi chương trình và điểm kiểm tra của các bộ môn"
+      "A. Thái độ kiên quyết, tự tin",
+      "B. Giải thích ý nghĩa của yêu cầu",
+      "C. Theo dõi, kiểm tra thường xuyên",
+      "D. Đặt yêu cầu theo kiểu “chiếu lệ”, đứt đoạn giữa chừng"
     ],
-    "correctAnswer": 0,
-    "explanation": "Khi phối hợp với giáo viên bộ môn, GVCN là hạt nhân tập hợp, tiếp nhận thông tin khách quan, chủ động trao đổi và huy động hỗ trợ."
+    "correctAnswer": 3,
+    "explanation": "Khi đưa ra yêu cầu cho tập thể HS, GVCN phải kiên quyết, giải thích rõ ý nghĩa, thường xuyên theo dõi hỗ trợ và tránh đặt yêu cầu kiểu “chiếu lệ”, đứt đoạn giữa chừng làm giảm tác dụng các yêu cầu sau đó.",
+    "ref": "Mục 4.2.3"
   },
   {
     "id": "gdh-c4-020",
-    "question": "Giới hạn cần nhớ khi phối hợp với Ban đại diện cha mẹ học sinh (CMHS) là gì?",
+    "type": "ly-thuyet",
+    "question": "Nội dung tìm hiểu cá nhân học sinh gồm:",
     "options": [
-      "A. Ban đại diện CMHS được phép thay thế giáo viên xử lý các vấn đề chuyên môn sư phạm",
-      "B. Ban đại diện CMHS không thay thế chức năng chuyên môn của nhà trường và không can thiệp trái quy định, đặc biệt không tham gia đánh giá, xếp loại cá nhân học sinh",
-      "C. Ban đại diện CMHS trực tiếp xét duyệt xếp loại hạnh kiểm cho từng học sinh trong lớp",
-      "D. Ban đại diện CMHS không được phản ánh tâm tư, nguyện vọng của phụ huynh với nhà trường"
+      "A. Chỉ hoàn cảnh kinh tế",
+      "B. Chỉ kết quả học tập",
+      "C. Tâm sinh lí, tính cách, năng lực, sức khoẻ, sở thích, nguyện vọng, phẩm chất đạo đức, hoàn cảnh sống, quan hệ với tập thể",
+      "D. Chỉ hạnh kiểm"
     ],
-    "correctAnswer": 1,
-    "explanation": "Ban đại diện CMHS không thay thế chức năng chuyên môn của nhà trường và không can thiệp trái quy định, đặc biệt không tham gia đánh giá, xếp loại cá nhân học sinh."
+    "correctAnswer": 2,
+    "explanation": "Tìm hiểu cá nhân HS bao gồm đặc điểm tâm sinh lí, tính cách, năng lực, sức khoẻ, trí tuệ, sở thích, nguyện vọng, xu hướng, năng khiếu, phẩm chất đạo đức, hoàn cảnh sống và quan hệ với tập thể, bè bạn.",
+    "ref": "Mục 4.2.1"
   },
   {
     "id": "gdh-c4-021",
-    "question": "Khi tổ chức hoạt động trải nghiệm, hai cực đoan nào mà giáo viên cần tránh?",
+    "type": "ly-thuyet",
+    "question": "Kỉ luật tập thể biểu hiện qua:",
     "options": [
-      "A. Xác định rõ mục tiêu và hướng dẫn học sinh trong quá trình thực hiện",
-      "B. Thiết kế nhiệm vụ thực tế và đánh giá theo phẩm chất, năng lực",
-      "C. Giáo viên làm thay học sinh – hoặc giao việc rồi buông lỏng",
-      "D. Để học sinh trực tiếp tham gia tương tác và chịu trách nhiệm phần việc"
+      "A. Điểm số của lớp",
+      "B. Số lần bị phạt",
+      "C. Số học sinh giỏi",
+      "D. Việc chấp hành những quy định chung, thói quen quan tâm, tôn trọng các vấn đề tập thể"
     ],
-    "correctAnswer": 2,
-    "explanation": "Trong hoạt động trải nghiệm, giáo viên định hướng và hỗ trợ chứ cần tránh hai cực đoan: làm thay học sinh hoặc giao việc rồi buông lỏng."
+    "correctAnswer": 3,
+    "explanation": "Kỉ luật tập thể biểu hiện qua việc chấp hành những quy định chung, là thói quen quan tâm và tôn trọng của các thành viên đối với các vấn đề tập thể.",
+    "ref": "Mục 4.2.3"
   },
   {
     "id": "gdh-c4-022",
-    "question": "Nội dung nào sau đây KHÔNG phải là dấu hiệu của hoạt động trải nghiệm?",
+    "type": "ly-thuyet",
+    "question": "Các lực lượng giáo dục NGOÀI nhà trường mà GVCN tổ chức phối hợp gồm:",
     "options": [
-      "A. Giáo viên trực tiếp làm thay toàn bộ nhiệm vụ để đảm bảo kết quả luôn hoàn hảo",
-      "B. Có định hướng của nhà giáo dục và học sinh làm chủ thể trực tiếp",
-      "C. Huy động kinh nghiệm sẵn có, thực hành và thử nghiệm",
-      "D. Có suy ngẫm, đúc kết và hướng tới hoàn thiện nhân cách"
+      "A. Ban giám hiệu, GV bộ môn",
+      "B. Gia đình, các đoàn thể xã hội, cộng đồng dân cư",
+      "C. Giám thị, thư viện, y tế",
+      "D. Đoàn, Đội trong trường"
     ],
-    "correctAnswer": 0,
-    "explanation": "5 dấu hiệu của hoạt động trải nghiệm gồm: có định hướng của nhà giáo dục (không làm thay); học sinh làm chủ thể trực tiếp; huy động kinh nghiệm sẵn có; có suy ngẫm và đúc kết; hướng tới hoàn thiện nhân cách."
+    "correctAnswer": 1,
+    "explanation": "Theo chức năng thứ 4 của GVCN, các lực lượng giáo dục ngoài nhà trường gồm gia đình (cha mẹ HS, ban đại diện CMHS), các đoàn thể xã hội và cộng đồng dân cư tại địa phương.",
+    "ref": "Mục 4.1.1"
   },
   {
     "id": "gdh-c4-023",
-    "question": "Chu trình chuyển hóa kinh nghiệm trong hoạt động trải nghiệm diễn ra theo trình tự đúng nào?",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu ngắn hạn trong xây dựng tập thể KHÔNG nhằm:",
     "options": [
-      "A. Thực hành thử nghiệm → Huy động kinh nghiệm cũ → Tiếp xúc tương tác → Đúc kết → Suy ngẫm chiêm nghiệm",
-      "B. Huy động kinh nghiệm cũ → Thực hành thử nghiệm → Đúc kết kinh nghiệm mới → Suy ngẫm chiêm nghiệm → Tiếp xúc tương tác",
-      "C. Tiếp xúc tương tác → Đúc kết kinh nghiệm mới → Huy động kinh nghiệm cũ → Thực hành thử nghiệm → Suy ngẫm chiêm nghiệm",
-      "D. Huy động kinh nghiệm cũ → Tiếp xúc tương tác → Thực hành thử nghiệm → Suy ngẫm chiêm nghiệm → Đúc kết kinh nghiệm mới"
+      "A. Thúc đẩy tập thể cùng hành động",
+      "B. Tạo trạng thái mong đợi, hứng thú cho tập thể",
+      "C. Giúp tập thể sớm thấy thành quả",
+      "D. Thay thế hoàn toàn mục tiêu dài hạn"
     ],
     "correctAnswer": 3,
-    "explanation": "Chu trình gồm 5 bước theo đúng thứ tự: huy động kinh nghiệm cũ → tiếp xúc tương tác → thực hành thử nghiệm → suy ngẫm chiêm nghiệm → đúc kết kinh nghiệm mới."
+    "explanation": "Hệ thống mục tiêu phát triển tập thể gồm mục tiêu ngắn hạn (viễn cảnh gần) và mục tiêu dài hạn (viễn cảnh xa) bổ sung, nối tiếp cho nhau; mục tiêu ngắn hạn không thay thế mục tiêu dài hạn.",
+    "ref": "Mục 4.2.3"
   },
   {
     "id": "gdh-c4-024",
-    "question": "Trong ví dụ dự án 'Rác nhựa quanh em', việc học sinh 'viết nhật ký, đối chiếu trước/sau' tương ứng với bước nào của chu trình chuyển hóa?",
+    "type": "ly-thuyet",
+    "question": "Tiêu chí đánh giá lớp học an toàn gồm:",
     "options": [
-      "A. Bước 1 – Huy động kinh nghiệm cũ",
-      "B. Bước 4 – Suy ngẫm chiêm nghiệm",
-      "C. Bước 2 – Tiếp xúc tương tác",
-      "D. Bước 3 – Thực hành thử nghiệm"
+      "A. Cơ sở vật chất, diện tích; thiết bị, học liệu; phân chia khu vực/góc học tập; bố trí đồ dùng theo khu vực hoạt động",
+      "B. Chỉ sĩ số lớp",
+      "C. Chỉ số giấy khen",
+      "D. Chỉ điểm thi"
     ],
-    "correctAnswer": 1,
-    "explanation": "Trong dự án 'Rác nhựa quanh em', viết nhật ký và đối chiếu trước/sau là bước 4 – suy ngẫm chiêm nghiệm."
+    "correctAnswer": 0,
+    "explanation": "Mục 4.2.5 xác lập các tiêu chí đánh giá lớp học an toàn gồm: cơ sở vật chất, diện tích không gian lớp học; trang thiết bị, đồ dùng, học liệu; phân chia khu vực/góc học tập; bố trí đồ dùng theo khu vực; điều kiện trường, khả năng thiết kế của GV và nội dung hoạt động.",
+    "ref": "Mục 4.2.5"
   },
   {
     "id": "gdh-c4-025",
-    "question": "Lỗi thường gặp khi tổ chức hoạt động trải nghiệm theo chu trình 5 bước là gì?",
+    "type": "ly-thuyet",
+    "question": "“Tính trọng tâm” của kế hoạch giáo dục lớp chủ nhiệm có nghĩa là:",
     "options": [
-      "A. Liên hệ điều học sinh đã biết với nhiệm vụ mới trước khi đi khảo sát",
-      "B. Xác định rõ câu hỏi phản tư sau giai đoạn thực hành",
-      "C. Dừng lại ở bước 3 – 'làm việc thật' rồi thôi, không chỉ rõ thời điểm suy ngẫm, câu hỏi phản tư và cách đúc kết kinh nghiệm mới",
-      "D. Khuyến khích học sinh cam kết hành vi mới ở bước đúc kết"
+      "A. Tuỳ từng thời gian, từng lớp mà nhấn mạnh hoạt động trọng tâm",
+      "B. Chỉ lập kế hoạch cho học sinh cá biệt",
+      "C. Chỉ tập trung vào học tập",
+      "D. Đề cập tất cả nội dung như nhau"
     ],
-    "correctAnswer": 2,
-    "explanation": "Lỗi thường gặp là chỉ dừng ở bước 3 ('làm việc thật') mà bỏ quên bước suy ngẫm, câu hỏi phản tư và cách đúc kết kinh nghiệm mới."
+    "correctAnswer": 0,
+    "explanation": "Trong 3 yêu cầu của kế hoạch giáo dục (toàn diện, cụ thể, trọng tâm): tính trọng tâm là tuỳ từng thời gian, từng lớp học cụ thể mà nhấn mạnh hoạt động trọng tâm, trọng điểm.",
+    "ref": "Mục 4.2.2"
   },
   {
     "id": "gdh-c4-026",
-    "question": "Trọng tâm phát triển của hoạt động trải nghiệm ở cấp Tiểu học là gì?",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN cho cả lớp góp ý xây dựng nội quy học tập rồi thống nhất ban hành. Theo giáo trình, cách làm này mang lại:",
     "options": [
-      "A. Thói quen tích cực, nền nếp ban đầu, ứng xử phù hợp",
-      "B. Thích ứng, tự tổ chức cuộc sống và ra quyết định lựa chọn nghề nghiệp",
-      "C. Tập trung chuyên sâu vào định hướng ngành nghề và lập kế hoạch sự nghiệp",
-      "D. Tách riêng hoàn toàn khỏi giáo dục trách nhiệm ở nhà trường và địa phương"
+      "A. “Hiệu quả kép”: HS khắc ghi và tuân thủ nghiêm túc hơn",
+      "B. Chỉ phù hợp HS lớp 6",
+      "C. Làm giảm uy tín GVCN",
+      "D. Mất thời gian, không cần thiết"
     ],
     "correctAnswer": 0,
-    "explanation": "Cấp Tiểu học nhấn mạnh bản thân – xã hội với trọng tâm là thói quen tích cực, nền nếp ban đầu và ứng xử phù hợp."
+    "explanation": "Khi xây dựng nội quy học tập có tham khảo ý kiến đóng góp của HS, sự thống nhất giữa GV và HS tạo ra “hiệu quả kép”, giúp HS khắc ghi và tự giác tuân thủ nghiêm túc.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-027",
-    "question": "Đặc điểm nào nêu đúng trọng tâm của hoạt động trải nghiệm ở cấp THCS?",
+    "type": "ly-thuyet",
+    "question": "Đổi mới phương pháp dạy học theo giáo trình đòi hỏi GV:",
     "options": [
-      "A. Chỉ tập trung hình thành nền nếp sinh hoạt ban đầu trong gia đình",
-      "B. Yêu cầu học sinh chốt cố định quyết định nghề nghiệp dài hạn ngay từ đầu cấp",
-      "C. Giảm hẳn các nội dung xã hội và tự nhiên để chỉ học lý thuyết nghề",
-      "D. Trách nhiệm cá nhân, tổ chức công việc, nhận thức ban đầu về nghề; tăng mạch xã hội, tự nhiên và hướng nghiệp"
+      "A. Chỉ gọi HS giỏi trả lời",
+      "B. Giao ít bài tập",
+      "C. Giảng nhiều hơn",
+      "D. Làm cho tất cả HS ở mọi trình độ đều thực hiện nhiệm vụ học tập bằng nhiều hình thức: nghĩ, nói, viết"
     ],
     "correctAnswer": 3,
-    "explanation": "Cấp THCS có trọng tâm là trách nhiệm cá nhân, tổ chức công việc, nhận thức ban đầu về nghề và tăng cường xã hội, tự nhiên, hướng nghiệp."
+    "explanation": "GV không chỉ bằng lòng với một vài HS tích cực trả lời câu hỏi mà phải tổ chức để tất cả HS ở các trình độ khác nhau đều thực hiện nhiệm vụ học tập bằng nhiều hình thức: nghĩ, nói, viết.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-028",
-    "question": "Nhóm 'năng lực đặc thù' trong kết quả phát triển của hoạt động trải nghiệm gồm những thành phần nào?",
+    "type": "ly-thuyet",
+    "question": "Lĩnh vực nào thuộc nội dung hoạt động giáo dục ngoại khoá do GVCN tổ chức?",
     "options": [
-      "A. Tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề sáng tạo",
-      "B. Thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp",
-      "C. Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm",
-      "D. Tự quản lớp học, viết báo cáo học thuật và ứng dụng ngoại ngữ"
+      "A. Dạy thêm có thu phí",
+      "B. Chính trị – xã hội, khoa học – kĩ thuật, văn hoá – nghệ thuật, TDTT, lao động công ích, hướng nghiệp",
+      "C. Ôn thi đại học",
+      "D. Kiểm tra bài cũ"
     ],
     "correctAnswer": 1,
-    "explanation": "Ba năng lực đặc thù của hoạt động trải nghiệm gồm: thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp."
+    "explanation": "Nội dung tổ chức các hoạt động giáo dục, trải nghiệm ngoại khoá gồm các lĩnh vực: chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp.",
+    "ref": "Mục 4.2.4"
   },
   {
     "id": "gdh-c4-029",
-    "question": "Bốn mạch nội dung của hoạt động trải nghiệm bao gồm những mạch nào?",
+    "type": "ly-thuyet",
+    "question": "Khi đại diện nhà trường truyền đạt yêu cầu đến lớp, GVCN cần tránh:",
     "options": [
-      "A. Hướng vào bản thân; hướng đến xã hội; hướng đến tự nhiên; hướng nghiệp",
-      "B. Học tập trên lớp; sinh hoạt ngoại khóa; nghiên cứu khoa học; thể dục thể thao",
-      "C. Tự rèn luyện ở nhà; hoạt động gia đình; du lịch dã ngoại; truyền thông học đường",
-      "D. Hướng đến văn hóa; hướng đến kinh tế; hướng đến pháp luật; hướng đến công nghệ"
+      "A. Dùng uy tín của mình",
+      "B. Gây áp lực cho học sinh và chạy theo thành tích",
+      "C. Thuyết phục HS bằng sự gương mẫu",
+      "D. Gợi ý giải pháp phù hợp với lớp"
     ],
-    "correctAnswer": 0,
-    "explanation": "Nội dung hoạt động trải nghiệm gồm 4 mạch: hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên và hướng nghiệp."
+    "correctAnswer": 1,
+    "explanation": "Khi đại diện nhà trường truyền đạt chủ trương, yêu cầu đến lớp, GVCN cần gợi ý giải pháp vừa đảm bảo yêu cầu chung vừa phù hợp điều kiện, khả năng lớp, tránh gây áp lực cho HS và chạy theo thành tích.",
+    "ref": "Mục 4.1.1"
   },
   {
     "id": "gdh-c4-030",
-    "question": "Theo nguyên tắc chọn mạch cho một chủ đề trải nghiệm tích hợp nhiều mạch (như ví dụ 'Trường học xanh'), 'mạch chính' được xác định dựa vào đâu?",
+    "type": "ly-thuyet",
+    "question": "Đâu KHÔNG phải là cách thức GVCN tìm hiểu tập thể học sinh?",
     "options": [
-      "A. Phải xếp cứng mỗi chủ đề chỉ thuộc một mạch duy nhất và không dùng mạch bổ trợ",
-      "B. Chọn ngẫu nhiên mạch có ít hoạt động nhất để tiết kiệm thời gian chuẩn bị",
-      "C. Xác định từ mục tiêu trọng tâm và kết quả phát triển ưu tiên; các mạch còn lại là mạch hỗ trợ",
-      "D. Dàn trải đều cho cả 4 mạch mà không cần xác định kết quả ưu tiên"
+      "A. Nghiên cứu hồ sơ học sinh",
+      "B. Trao đổi, trò chuyện với học sinh",
+      "C. Nghiên cứu sản phẩm hoạt động",
+      "D. Cho bài kiểm tra lấy điểm quá trình"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Năm cách thức tìm hiểu học sinh được nêu ở Mục 4.2.1 gồm: nghiên cứu hồ sơ HS; trao đổi với HS, GV, cha mẹ HS; quan sát; nghiên cứu sản phẩm hoạt động; thu thập thông tin bằng phiếu hỏi, phiếu khảo sát.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-031",
+    "type": "ly-thuyet",
+    "question": "Theo Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm thông báo riêng cho cha mẹ học sinh về:",
+    "options": [
+      "A. Điểm của cả lớp để so sánh",
+      "B. Quá trình, kết quả rèn luyện và học tập của học sinh",
+      "C. Danh sách học sinh vi phạm của trường",
+      "D. Kế hoạch tài chính của lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT (Mục 4.2.7), GVCN có trách nhiệm thông báo riêng cho cha mẹ HS về quá trình và kết quả rèn luyện, học tập của từng học sinh (tôn trọng quyền riêng tư, không so sánh công khai).",
+    "ref": "Mục 4.2.7"
+  },
+  {
+    "id": "gdh-c4-032",
+    "type": "ly-thuyet",
+    "question": "GVCN phối hợp với GV bộ môn bằng cách nào?",
+    "options": [
+      "A. Theo dõi thái độ, kết quả từng môn; trao đổi, bàn biện pháp nâng cao chất lượng; cùng liên kết với gia đình HS gặp khó khăn",
+      "B. Chấm bài thay",
+      "C. Không cần phối hợp",
+      "D. Kiểm tra giáo án của GV bộ môn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "GVCN chủ động phối hợp GV bộ môn bằng cách thống nhất yêu cầu giáo dục, theo dõi thái độ – kết quả từng môn, lắng nghe ý kiến, trao đổi biện pháp nâng cao chất lượng và cùng liên kết với gia đình HS gặp khó khăn.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-033",
+    "type": "ly-thuyet",
+    "question": "Đặc trưng cơ bản của giai đoạn tập thể phát triển vững mạnh là:",
+    "options": [
+      "A. Tập thể phân hoá thành 3 nhóm",
+      "B. Kỉ luật còn rời rạc",
+      "C. Dư luận tập thể được hình thành và củng cố vững chắc",
+      "D. Học sinh chưa hiểu biết nhau"
     ],
     "correctAnswer": 2,
-    "explanation": "Một chủ đề có thể tích hợp nhiều mạch; mạch chính được xác định dựa trên mục tiêu trọng tâm và kết quả phát triển ưu tiên, còn các mạch khác đóng vai trò bổ trợ."
+    "explanation": "Ở giai đoạn tập thể phát triển vững mạnh, dư luận tập thể được hình thành và củng cố vững chắc; tập thể có tổ chức chặt chẽ, kỉ luật tự giác và yêu cầu của GV chuyển hoá thành yêu cầu của tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-034",
+    "type": "ly-thuyet",
+    "question": "Muốn thành lập ban đại diện cha mẹ học sinh tốt, GVCN cần đề nghị những người:",
+    "options": [
+      "A. Có con học giỏi nhất lớp",
+      "B. Hiểu biết, có trình độ văn hoá, có khả năng tổ chức, tinh thần trách nhiệm cao và có lòng nhiệt tình",
+      "C. Có điều kiện kinh tế khá giả nhất lớp",
+      "D. Do GVCN tự chỉ định, không cần tìm hiểu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Để thành lập ban đại diện cha mẹ HS hoạt động hiệu quả, GVCN cần tìm hiểu kĩ hồ sơ, tham khảo ý kiến để giới thiệu những người hiểu biết, có trình độ văn hoá, khả năng tổ chức, tinh thần trách nhiệm cao và nhiệt tình.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-035",
+    "type": "xu-ly-tinh-huong",
+    "question": "Lớp 6 vừa tập hợp, học sinh chưa quen nhau, nề nếp kỉ luật còn rời rạc, chưa có yêu cầu chung. Tập thể lớp đang ở giai đoạn nào?",
+    "options": [
+      "A. Tập thể phát triển",
+      "B. Tập thể hình thành",
+      "C. Tập thể phát triển vững mạnh",
+      "D. Tập thể suy thoái"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giai đoạn tập thể hình thành đặc trưng bởi tính tổ chức, kỉ luật rời rạc, HS chưa hiểu biết nhau và chưa tự đề ra yêu cầu chung, thường gặp ở các lớp đầu cấp mới tập hợp.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-036",
+    "type": "ly-thuyet",
+    "question": "Theo mục 4.3, phẩm chất được xem là một trong những phẩm chất HÀNG ĐẦU của giáo viên chủ nhiệm là:",
+    "options": [
+      "A. Giỏi ngoại ngữ",
+      "B. Có nhiều bằng cấp",
+      "C. Nghiêm khắc tuyệt đối",
+      "D. Yêu thương học sinh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Yêu thương học sinh là một trong những phẩm chất hàng đầu của nhà giáo nói chung và giáo viên chủ nhiệm lớp nói riêng, tạo nên sự gắn bó, tin cậy và sức cảm hoá sâu sắc.",
+    "ref": "Mục 4.3"
+  },
+  {
+    "id": "gdh-c4-037",
+    "type": "ly-thuyet",
+    "question": "Theo Điều lệ trường THCS, THPT (2020), ý nào KHÔNG đúng nguyên văn nhiệm vụ của giáo viên chủ nhiệm?",
+    "options": [
+      "A. Chịu trách nhiệm về chất lượng, hiệu quả giáo dục",
+      "B. Tham gia công tác phổ cập giáo dục trung học cơ sở ở địa phương",
+      "C. Trau dồi đạo đức, nêu cao tinh thần xung kích, giữ gìn phẩm chất, danh dự, uy tín của nhà giáo",
+      "D. Trau dồi đạo đức, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự, uy tín của nhà giáo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên văn nhiệm vụ b) trong Điều lệ trường THCS, THPT (2020) là “Trau dồi đạo đức, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự, uy tín của nhà giáo” (không phải “tinh thần xung kích”).",
+    "ref": "Mục 4.1.2"
+  },
+  {
+    "id": "gdh-c4-038",
+    "type": "ly-thuyet",
+    "question": "Để phát huy tốt tác dụng của ban đại diện cha mẹ học sinh, GVCN phải là người có kĩ năng:",
+    "options": [
+      "A. Tổ chức và vận động quần chúng",
+      "B. Soạn thảo văn bản",
+      "C. Sử dụng công nghệ thông tin",
+      "D. Quản lí tài chính"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hiệu quả hoạt động của ban đại diện cha mẹ HS phụ thuộc nhiều vào kế hoạch hợp lí, sáng tạo và kĩ năng tổ chức, giao tiếp, thuyết phục, vận động quần chúng của GVCN.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-039",
+    "type": "ly-thuyet",
+    "question": "Việc phân công lực lượng tham gia và thể hiện tiến độ trong kế hoạch nhằm:",
+    "options": [
+      "A. Để báo cáo hiệu trưởng",
+      "B. Giảm bớt việc cho GVCN",
+      "C. Gắn công việc với trách nhiệm cá nhân, giúp GVCN dễ theo dõi quá trình và kết quả",
+      "D. Để chia đều điểm thi đua"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bước (5) phân công người phụ trách, đối tượng tham gia và xác định thời gian bắt đầu – kết thúc nhằm gắn công việc với trách nhiệm cá nhân, giúp GVCN dễ theo dõi quá trình và kết quả thực hiện.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-040",
+    "type": "ly-thuyet",
+    "question": "Đâu KHÔNG phải là biện pháp GVCN tổ chức hoạt động giáo dục toàn diện cho lớp?",
+    "options": [
+      "A. Bồi dưỡng HS giỏi, phụ đạo HS yếu",
+      "B. Thay đổi nội quy liên tục",
+      "C. Phát động phong trào thi đua",
+      "D. Xây dựng nề nếp học tập nghiêm túc"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục 4.2.4 nêu các biện pháp tổ chức hoạt động học tập gồm xây dựng nề nếp nội quy ổn định, đổi mới PP dạy học, phát động thi đua, bồi dưỡng HS giỏi – phụ đạo HS yếu và biện pháp tâm lí – giao tiếp; thay đổi nội quy liên tục làm mất ổn định nề nếp.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-041",
+    "type": "ly-thuyet",
+    "question": "Trong trường phổ thông, tập thể học sinh là:",
+    "options": [
+      "A. Môi trường tâm lí – xã hội trực tiếp ảnh hưởng đến HS; mọi tác động đến HS thông qua tập thể",
+      "B. Nơi gây áp lực tiêu cực",
+      "C. Môi trường không đáng kể",
+      "D. Chỉ là đơn vị hành chính"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tập thể học sinh là môi trường tâm lí – xã hội trực tiếp ảnh hưởng đến HS; mọi tác động từ xã hội, nhà trường hay GV đều ảnh hưởng đến HS thông qua tập thể của họ.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-042",
+    "type": "xu-ly-tinh-huong",
+    "question": "Thầy GVCN chỉ tìm hiểu học sinh trong tuần đầu nhận lớp, sau đó không cập nhật thêm. Theo giáo trình, điều này:",
+    "options": [
+      "A. Đúng với lớp ổn định",
+      "B. Chưa đúng, vì tìm hiểu học sinh phải thường xuyên, liên tục suốt năm học",
+      "C. Đúng nếu đã đọc học bạ",
+      "D. Đúng, vì đầu năm là đủ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tìm hiểu nắm vững đối tượng giáo dục không phải việc làm chóng vánh một hai ngày đầu nhận lớp mà phải tiến hành thường xuyên, liên tục suốt năm học để hiểu HS cập nhật, đầy đủ và sâu sắc.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-043",
+    "type": "xu-ly-tinh-huong",
+    "question": "Cán bộ lớp tổ chức hoạt động chưa thành công, bị một số bạn chê bai. GVCN nên:",
+    "options": [
+      "A. Bãi nhiệm ngay",
+      "B. Hướng dẫn rút kinh nghiệm, động viên kịp thời và bảo vệ uy tín cán bộ lớp trước tập thể",
+      "C. Bỏ qua không quan tâm",
+      "D. Phê bình cán bộ lớp trước lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "GVCN cần hướng dẫn cán bộ lớp tổng kết kinh nghiệm qua cả thành công lẫn thất bại, giúp khắc phục khó khăn, động viên kịp thời và xây dựng, củng cố, bảo vệ uy tín cán bộ lớp trước tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-044",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN nói với học sinh vi phạm: “Kỉ luật là để em biết sợ”. Theo giáo trình, quan niệm đúng về kỉ luật tích cực là:",
+    "options": [
+      "A. Kỉ luật chỉ cần với HS cá biệt",
+      "B. Kỉ luật là hình phạt",
+      "C. Kỉ luật là kết quả của giáo dục ý thức, của sự tự giác, tích cực của tập thể, không phải sự cưỡng bức",
+      "D. Kỉ luật là sự cưỡng bức"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Giáo trình khẳng định: kỉ luật tích cực không phải là sự cưỡng bức mà là kết quả của quá trình giáo dục ý thức ở HS, kết quả của những cố gắng tự giác, tích cực của tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-045",
+    "type": "xu-ly-tinh-huong",
+    "question": "Học sinh phản ánh với GVCN rằng một GV bộ môn thường chấm điểm thiếu công bằng. GVCN lắng nghe, xác minh, trao đổi với GV bộ môn và báo cáo BGH khi cần. GVCN đang thực hiện chức năng:",
+    "options": [
+      "A. Cầu nối – đại diện cho học sinh, bảo vệ quyền lợi chính đáng của HS",
+      "B. Cố vấn tự quản",
+      "C. Phối hợp lực lượng ngoài trường",
+      "D. Quản lí hành chính"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Thuộc chức năng thứ 3 (Cầu nối trong nhà trường – mặt đại diện cho HS): GVCN lắng nghe, tập hợp ý kiến nguyện vọng của HS để phản ánh và bảo vệ quyền lợi chính đáng của học sinh.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-046",
+    "type": "ly-thuyet",
+    "question": "Qua mục tiêu ngắn hạn, nhà giáo dục hướng HS đến loại thoả mãn nào?",
+    "options": [
+      "A. Thoả mãn vật chất",
+      "B. Thoả mãn đòi hỏi phải làm việc mới đạt được (thoả mãn với thành quả lao động, khổ luyện)",
+      "C. Thoả mãn vì được khen",
+      "D. Thoả mãn tức thì không cần nỗ lực"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dựa trên xúc cảm cá nhân qua mục tiêu ngắn hạn, nhà giáo dục hướng HS đến loại thoả mãn đòi hỏi phải lao động, tập luyện mới đạt được – nuôi dưỡng nhu cầu rèn luyện, học tập và lao động của trẻ.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-047",
+    "type": "ly-thuyet",
+    "question": "Điều kiện quan trọng để GVCN thực hiện tốt chức năng cố vấn cho hoạt động tự quản là:",
+    "options": [
+      "A. Xây dựng được đội ngũ cán bộ lớp có năng lực",
+      "B. Có sự hỗ trợ của hiệu trưởng",
+      "C. Lớp có sĩ số ít",
+      "D. Có nhiều kinh phí hoạt động"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Điều kiện quan trọng để thực hiện tốt chức năng cố vấn tự quản là GVCN xây dựng được đội ngũ cán bộ lớp có năng lực, đồng thời bồi dưỡng các phần tử tích cực và phát huy sức mạnh tự quản của tập thể.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-048",
+    "type": "ly-thuyet",
+    "question": "Tác động sư phạm của GVCN nhất thiết phải hướng đến xây dựng tập thể đạt giai đoạn:",
+    "options": [
+      "A. Tập thể phát triển vững mạnh",
+      "B. Tập thể phân hoá",
+      "C. Tập thể hình thành",
+      "D. Tập thể phát triển"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giai đoạn tập thể phát triển vững mạnh là tập thể với đầy đủ ý nghĩa giáo dục học; mọi tác động sư phạm của GVCN nhất thiết phải hướng tới xây dựng tập thể học sinh đạt trình độ phát triển này.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-049",
+    "type": "ly-thuyet",
+    "question": "GVCN cần kết hợp với tổ chức nào để phát động các đợt thi đua học tập theo chủ điểm?",
+    "options": [
+      "A. Đoàn TNCS HCM hoặc Đội TNTP HCM",
+      "B. Doanh nghiệp",
+      "C. Hội phụ nữ",
+      "D. Công an phường"
+    ],
+    "correctAnswer": 0,
+    "explanation": "GVCN cần kết hợp với Đoàn TNCS Hồ Chí Minh hoặc Đội TNTP Hồ Chí Minh phát động các đợt thi đua theo chủ điểm với nội dung cụ thể để thu hút HS vào học tập.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-050",
+    "type": "ly-thuyet",
+    "question": "Dư luận tập thể lành mạnh phản ánh:",
+    "options": [
+      "A. Những quan niệm, nhận định, đánh giá đúng đắn của tập thể về các vấn đề liên quan đến tập thể và cá nhân",
+      "B. Tin đồn trong lớp",
+      "C. Ý kiến riêng của lớp trưởng",
+      "D. Ý kiến của GV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dư luận tập thể lành mạnh phản ánh những quan niệm, nhận định, đánh giá đúng đắn của tập thể về các vấn đề liên quan đến sự phát triển của tập thể và cá nhân HS, là công cụ quan trọng định hướng hành vi.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-051",
+    "type": "ly-thuyet",
+    "question": "Phối hợp các lực lượng giáo dục ngoài nhà trường được xem là:",
+    "options": [
+      "A. Hoạt động chỉ dành cho THPT",
+      "B. Một nguyên tắc giáo dục và là nội dung thực hiện xã hội hoá giáo dục",
+      "C. Nhiệm vụ riêng của hiệu trưởng",
+      "D. Hoạt động tự nguyện, không bắt buộc"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phối hợp các lực lượng giáo dục ngoài nhà trường (gia đình, đoàn thể xã hội, cộng đồng dân cư) vừa là một nguyên tắc giáo dục vừa là một trong những nội dung thực hiện xã hội hoá giáo dục.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-052",
+    "type": "xu-ly-tinh-huong",
+    "question": "Lớp trưởng than phiền các lớp phó “giẫm chân” nhau, có việc thì ai cũng né. GVCN nên làm gì?",
+    "options": [
+      "A. Tự làm thay",
+      "B. Bỏ chức lớp phó",
+      "C. Quy định rõ chức năng, nhiệm vụ từng vị trí và hướng dẫn phương pháp làm việc, phối hợp",
+      "D. Thay toàn bộ cán bộ lớp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "GVCN cần quy định rõ chức năng, nhiệm vụ, quyền hạn của từng vị trí cán bộ lớp và hướng dẫn cụ thể phương pháp làm việc, phối hợp để tránh tình trạng ôm đồm, giẫm chân nhau hoặc né tránh công việc.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-053",
+    "type": "ly-thuyet",
+    "question": "Xây dựng môi trường tâm lí – xã hội lớp học an toàn đòi hỏi GV:",
+    "options": [
+      "A. Để HS tự giải quyết mọi mâu thuẫn",
+      "B. Giữ khoảng cách nghiêm khắc với HS",
+      "C. Không chửi bới, mắng, đánh phạt HS; tạo cảm giác lớp học như ở nhà",
+      "D. Chỉ chú trọng trang trí lớp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Môi trường tâm lí – xã hội lớp học an toàn đòi hỏi GV xây dựng bầu không khí vui tươi, thân thiện, gần gũi như ở nhà, ghi nhận cảm xúc HS và không chửi bới, mắng, đánh phạt học sinh.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-c4-054",
+    "type": "ly-thuyet",
+    "question": "Yêu cầu của kế hoạch giáo dục lớp chủ nhiệm là:",
+    "options": [
+      "A. Giống kế hoạch của lớp khác",
+      "B. Toàn diện, cụ thể, có trọng tâm, trọng điểm",
+      "C. Ngắn gọn, chung chung",
+      "D. Chỉ tập trung vào học tập"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch giáo dục của lớp chủ nhiệm phải đảm bảo 3 yêu cầu: tính toàn diện, tính cụ thể và có trọng tâm, trọng điểm theo từng thời gian và từng mặt nội dung giáo dục.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-055",
+    "type": "ly-thuyet",
+    "question": "Ai lựa chọn và giao nhiệm vụ cho giáo viên chủ nhiệm lớp?",
+    "options": [
+      "A. Hội đồng trường",
+      "B. Hiệu trưởng",
+      "C. Tổ trưởng chuyên môn",
+      "D. Ban đại diện cha mẹ học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giáo viên chủ nhiệm lớp là giáo viên có năng lực, uy tín và kinh nghiệm giáo dục được hiệu trưởng lựa chọn giao nhiệm vụ quản lí và giáo dục học sinh một lớp.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-056",
+    "type": "ly-thuyet",
+    "question": "Tập thể được giáo trình định nghĩa là:",
+    "options": [
+      "A. Một nhóm người bất kì",
+      "B. Một đám đông",
+      "C. Một tổ chức kinh tế",
+      "D. Cộng đồng xã hội đặc biệt tập hợp những người có cùng mục đích, hoạt động chung, tổ chức chặt chẽ, quan hệ phụ thuộc"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tập thể là một cộng đồng xã hội đặc biệt, hình thái tổ chức xã hội tập hợp những người có cùng mục đích, hoạt động chung, tổ chức chặt chẽ và hệ thống quan hệ phụ thuộc giữa các thành viên.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-057",
+    "type": "ly-thuyet",
+    "question": "Mục đích GVCN phối hợp với gia đình học sinh là nhằm:",
+    "options": [
+      "A. Thu các khoản đóng góp cho lớp",
+      "B. Báo cáo vi phạm của học sinh",
+      "C. Đạt đến sự thống nhất hết sức cần thiết giữa gia đình và nhà trường",
+      "D. Chuyển trách nhiệm giáo dục cho gia đình"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phối hợp giữa GVCN với gia đình HS nhằm đạt đến sự thống nhất cần thiết giữa gia đình và nhà trường về mục tiêu, yêu cầu, nội dung và biện pháp giáo dục, tạo sức mạnh tổng hợp.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-058",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN cùng học sinh bố trí lại lớp: có góc đọc sách, góc trưng bày sản phẩm, bàn ghế dễ di chuyển để học nhóm. Việc làm này nhằm xây dựng:",
+    "options": [
+      "A. Môi trường tâm lí – xã hội",
+      "B. Dư luận tập thể",
+      "C. Kỉ luật tích cực",
+      "D. Môi trường vật chất lớp học an toàn, thân thiện, linh hoạt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sắp xếp không gian, góc học tập, bàn ghế, trang trí thẩm mỹ, thuận tiện, linh hoạt đáp ứng nhu cầu học tập, rèn luyện của HS thuộc xây dựng môi trường vật chất lớp học an toàn.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-c4-059",
+    "type": "ly-thuyet",
+    "question": "Lớp phó phong trào phụ trách:",
+    "options": [
+      "A. Văn nghệ, thể thao, báo chí, tham quan, cắm trại, giao lưu",
+      "B. Quản lí tổ",
+      "C. Theo dõi học tập",
+      "D. Nội quy, kỉ luật"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lớp phó phong trào chịu trách nhiệm theo dõi, đề xuất và tổ chức các hoạt động phong trào như văn nghệ, thể thao, báo chí, tham quan, cắm trại, giao lưu nhằm tăng cường đoàn kết tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-060",
+    "type": "ly-thuyet",
+    "question": "Hoạt động trải nghiệm và các hoạt động giáo dục khác so với dạy học các môn học được tổ chức:",
+    "options": [
+      "A. Thay thế dạy học",
+      "B. Không liên quan",
+      "C. Phụ thuộc hoàn toàn vào môn học",
+      "D. Song song và độc lập nhưng thống nhất về mục đích giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hoạt động trải nghiệm và các hoạt động giáo dục khác được tổ chức song song và độc lập tương đối với dạy học các môn học nhưng tạo nên sự thống nhất trong mục đích giáo dục toàn diện nhân cách HS.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-061",
+    "type": "ly-thuyet",
+    "question": "Thực chất của việc GVCN phối hợp với các lực lượng xã hội là:",
+    "options": [
+      "A. Giao học sinh cho chính quyền địa phương quản lí",
+      "B. Sự phối hợp giữa nhà trường với xã hội nhằm thống nhất các lực lượng giáo dục và thực hiện xã hội hoá giáo dục",
+      "C. Tổ chức du lịch cho học sinh",
+      "D. Huy động tiền cho nhà trường"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Thực chất của việc phối hợp với các lực lượng xã hội ngoài nhà trường là phối hợp giữa nhà trường và xã hội để thống nhất tác động của các lực lượng giáo dục và thực hiện xã hội hoá giáo dục.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-062",
+    "type": "ly-thuyet",
+    "question": "GVCN cần hướng dẫn cán bộ lớp những kĩ năng cơ bản nào?",
+    "options": [
+      "A. Chấm điểm thay GV",
+      "B. Ghi chép sổ công tác, lập kế hoạch, điều hành sinh hoạt lớp, trình bày thuyết phục, tổ chức hoạt động tập thể",
+      "C. Xử phạt bạn",
+      "D. Thu tiền"
+    ],
+    "correctAnswer": 1,
+    "explanation": "GVCN cần hướng dẫn đội ngũ cán bộ lớp các kĩ năng cơ bản: ghi chép sổ công tác, lập kế hoạch hoạt động, điều hành buổi sinh hoạt lớp, trình bày thuyết phục – vận động và tổ chức hoạt động tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-063",
+    "type": "ly-thuyet",
+    "question": "Sau khi phân tích thông tin, GVCN phân loại học sinh nhằm mục đích:",
+    "options": [
+      "A. Có kế hoạch theo dõi, tác động phù hợp từng đối tượng",
+      "B. Báo cáo phụ huynh",
+      "C. Công khai danh sách HS yếu",
+      "D. Xếp chỗ ngồi theo học lực"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phân loại học sinh theo nhiều tiêu chí (học lực, hạnh kiểm, nguyên nhân, quan hệ xã hội, tính cách, đối tượng đặc biệt...) nhằm xây dựng kế hoạch theo dõi và biện pháp tác động phù hợp với từng đối tượng HS.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-064",
+    "type": "xu-ly-tinh-huong",
+    "question": "Chi đoàn lớp lên kế hoạch hoạt động tình nguyện; GVCN thấy trùng lịch lớp nên tự ý huỷ hoạt động của chi đoàn. Theo giáo trình, cách làm này:",
+    "options": [
+      "A. Đúng, vì GVCN quản lí chi đoàn",
+      "B. Đúng, vì hoạt động lớp quan trọng hơn",
+      "C. Đúng nếu hiệu trưởng đồng ý",
+      "D. Sai, vì GVCN phải tôn trọng tính độc lập, tự quản của Đoàn, không áp đặt, không gây mâu thuẫn giữa lớp và chi đoàn"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Khi phối hợp với tổ chức Đoàn, Đội, GVCN phải tôn trọng tính độc lập, tính tự quản của tổ chức Đoàn, Đội, tuyệt đối không xem nhẹ, áp đặt hay gây mâu thuẫn giữa hoạt động của lớp và chi đoàn.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-065",
+    "type": "ly-thuyet",
+    "question": "Khi phối hợp với Đoàn, Đội, GVCN cần lưu ý điều gì?",
+    "options": [
+      "A. Xem nhẹ hoạt động Đoàn, Đội",
+      "B. Tôn trọng tính độc lập, tự quản của tổ chức Đoàn, Đội; không áp đặt",
+      "C. Giao toàn bộ việc giáo dục cho Đoàn, Đội",
+      "D. Trực tiếp điều hành hoạt động Đoàn, Đội"
+    ],
+    "correctAnswer": 1,
+    "explanation": "GVCN xem Đoàn, Đội là lực lượng nòng cốt hỗ trợ nhà trường, giúp đỡ cố vấn nhưng đặc biệt phải tôn trọng tính độc lập, tính tự quản của tổ chức Đoàn, Đội và tuyệt đối không áp đặt.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-066",
+    "type": "ly-thuyet",
+    "question": "Khi xây dựng kế hoạch giáo dục lớp chủ nhiệm, căn cứ nào được giáo trình nêu?",
+    "options": [
+      "A. Chỉ ý kiến của HS",
+      "B. Mục tiêu ngành, kế hoạch trường, đặc điểm lớp, kế hoạch đoàn thể, tình hình địa phương, dự báo của GVCN",
+      "C. Chỉ ý muốn của GVCN",
+      "D. Kế hoạch năm trước"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch giáo dục lớp chủ nhiệm phải căn cứ vào mục tiêu ngành – cấp học, kế hoạch trường, đặc điểm lớp, kế hoạch đoàn thể trong trường, tình hình địa phương và dự báo của GVCN về khả năng phát triển của lớp.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-067",
+    "type": "ly-thuyet",
+    "question": "Vì sao cán bộ lớp và phần tử tích cực là nguồn tạo ra, định hướng dư luận?",
+    "options": [
+      "A. Vì vị trí, mức độ ảnh hưởng, khả năng vận động của họ ảnh hưởng đến các thành viên khác",
+      "B. Vì họ học giỏi nhất",
+      "C. Vì họ được GV ưu ái",
+      "D. Vì họ lớn tuổi nhất"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dựa vào vị trí trong tập thể, mức độ ảnh hưởng và khả năng vận động, thái độ và cách đánh giá của cán bộ lớp cùng những phần tử tích cực có sức lan toả, giúp tạo ra và định hướng dư luận tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-068",
+    "type": "ly-thuyet",
+    "question": "Môi trường vật chất lớp học an toàn cần được sắp xếp, trang trí như thế nào?",
+    "options": [
+      "A. Tuỳ ý HS",
+      "B. Cố định không thay đổi",
+      "C. Hợp lí, thẩm mỹ, thân thiện, thuận tiện, linh hoạt, dễ thay đổi, tránh lãng phí",
+      "D. Càng nhiều đồ càng tốt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Môi trường vật chất lớp học an toàn phải bảo đảm quy định, sắp xếp trang trí hợp lí, thẩm mỹ, thân thiện, thuận tiện, linh hoạt, dễ thay đổi, khai thác triệt để tác dụng giáo dục và tránh lãng phí.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-c4-069",
+    "type": "ly-thuyet",
+    "question": "Nội dung và phương pháp công tác chủ nhiệm lớp (mục 4.2) gồm bao nhiêu mục lớn?",
+    "options": [
+      "A. 8",
+      "B. 7",
+      "C. 6",
+      "D. 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nội dung và phương pháp công tác chủ nhiệm lớp (Mục 4.2) gồm 7 mục lớn: (4.2.1) Tìm hiểu HS; (4.2.2) Xây dựng kế hoạch GD; (4.2.3) Xây dựng và GD tập thể HS; (4.2.4) Tổ chức HĐGD toàn diện; (4.2.5) Xây dựng môi trường GD lớp học; (4.2.6) Phối hợp các lực lượng GD; (4.2.7) Đánh giá kết quả GD học sinh.",
+    "ref": "Mục 4.2"
+  },
+  {
+    "id": "gdh-c4-070",
+    "type": "ly-thuyet",
+    "question": "Biện pháp nào thuộc tổ chức hoạt động học tập cho lớp chủ nhiệm?",
+    "options": [
+      "A. Tổ chức cắm trại",
+      "B. Bầu ban đại diện cha mẹ HS",
+      "C. Phụ đạo học sinh yếu kém, bồi dưỡng học sinh giỏi",
+      "D. Lập quỹ lớp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Năm biện pháp tổ chức hoạt động học tập gồm: xây dựng nề nếp nội quy học tập; đổi mới PP dạy học; phát động phong trào thi đua học tập; tổ chức phụ đạo HS yếu kém, bồi dưỡng HS giỏi; và sử dụng biện pháp tâm lí – giao tiếp.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-071",
+    "type": "xu-ly-tinh-huong",
+    "question": "Để lớp hăng hái tập văn nghệ, GVCN thông báo: “Hai tuần nữa lớp mình biểu diễn chào mừng 20/11”. Đây là việc đề ra:",
+    "options": [
+      "A. Kỉ luật tích cực",
+      "B. Mục tiêu dài hạn",
+      "C. Hình phạt",
+      "D. Mục tiêu ngắn hạn (viễn cảnh gần) tạo trạng thái mong đợi hứng thú"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mục tiêu ngắn hạn (viễn cảnh gần) có thời gian thực hiện ngắn như một tuần, vài tuần hoặc một tháng, tạo ra trạng thái mong đợi đầy hứng thú thúc đẩy tập thể cùng tập luyện, hành động.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-072",
+    "type": "ly-thuyet",
+    "question": "Việc lựa chọn cán bộ lớp có thể dựa trên:",
+    "options": [
+      "A. Kết quả học tập, rèn luyện trước đó; thông tin từ GVCN năm trước; bầu chọn của HS; HS tự nhận nhiệm vụ",
+      "B. Chỉ ý muốn của GVCN",
+      "C. Chỉ điểm thi",
+      "D. Chỉ ý kiến phụ huynh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "GVCN lựa chọn, phân công cán bộ lớp dựa trên kết quả học tập, rèn luyện trước đó, thông tin từ GVCN cũ, bầu chọn của HS và khuyến khích HS tự nhận nhiệm vụ để phát huy tính tự giác, sáng tạo.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-073",
+    "type": "ly-thuyet",
+    "question": "GVCN giúp đỡ tổ chức Đoàn, Đội bằng cách:",
+    "options": [
+      "A. Hạn chế sinh hoạt Đoàn",
+      "B. Xem nhẹ hoạt động Đoàn, Đội",
+      "C. Điều hành thay",
+      "D. Giúp xây dựng kế hoạch công tác, bồi dưỡng cán bộ nòng cốt, cố vấn tổ chức hoạt động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "GVCN phối hợp giúp đỡ Đoàn, Đội phát huy sức mạnh bằng cách hỗ trợ xây dựng kế hoạch công tác, bồi dưỡng cán bộ nòng cốt và cố vấn tổ chức các hoạt động giáo dục mà không áp đặt.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-074",
+    "type": "ly-thuyet",
+    "question": "Quản lí và giáo dục trong công tác chủ nhiệm có quan hệ như thế nào?",
+    "options": [
+      "A. Hai việc độc lập",
+      "B. Giáo dục thay thế quản lí",
+      "C. Hai mặt thống nhất biện chứng",
+      "D. Quản lí quan trọng hơn giáo dục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quản lí và giáo dục là hai mặt thống nhất biện chứng: để giáo dục tốt phải quản lí tốt, và quản lí tốt giúp giáo dục được tốt; GVCN cần tiến hành đồng thời cả hai mặt.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-075",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, trong nhà trường giáo viên chủ nhiệm là người ... quản lí, giáo dục học sinh một lớp.",
+    "options": [
+      "A. thừa lệnh hiệu trưởng",
+      "B. thay mặt Sở GD&ĐT",
+      "C. đại diện ban đại diện cha mẹ HS",
+      "D. thay mặt Đoàn trường"
+    ],
+    "correctAnswer": 0,
+    "explanation": "GVCN được hiệu trưởng lựa chọn, giao nhiệm vụ và thay mặt (thừa lệnh) hiệu trưởng quản lí, giáo dục toàn diện học sinh một lớp học, chịu trách nhiệm trước hiệu trưởng về công tác quản lí HS.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-076",
+    "type": "ly-thuyet",
+    "question": "Với tư cách người đại diện cho học sinh, GVCN có trách nhiệm:",
+    "options": [
+      "A. Giải quyết mọi việc một mình",
+      "B. Lắng nghe, tập hợp ý kiến, nguyện vọng của HS để phản ánh với BGH và bảo vệ quyền lợi chính đáng của HS",
+      "C. Quyết định thay học sinh",
+      "D. Chỉ truyền đạt chủ trương của trường"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Là một mặt của chức năng “cầu nối”, GVCN đại diện cho học sinh bằng cách lắng nghe, tập hợp ý kiến, nguyện vọng chính đáng của HS để phản ánh với BGH và phối hợp bảo vệ quyền lợi chính đáng của các em.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-077",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN duy trì liên lạc với phụ huynh qua họp định kì, sổ liên lạc điện tử, nhóm Zalo lớp và phát huy vai trò Ban đại diện cha mẹ HS lớp. GVCN đang thực hiện chức năng:",
+    "options": [
+      "A. Cầu nối trong trường",
+      "B. Quản lí hồ sơ",
+      "C. Cố vấn tự quản",
+      "D. Tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phối hợp chặt chẽ với cha mẹ HS qua nhiều kênh liên lạc và phát huy vai trò ban đại diện cha mẹ HS lớp là nội dung nòng cốt của chức năng thứ 4: tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-078",
+    "type": "ly-thuyet",
+    "question": "Bước định hướng kiểm tra, đánh giá, điều chỉnh kế hoạch còn nhằm:",
+    "options": [
+      "A. Thu thập thông tin quan trọng cho việc xây dựng, thực hiện kế hoạch ở chu kì sau",
+      "B. Xếp loại học sinh",
+      "C. Báo cáo thành tích",
+      "D. Khen thưởng GVCN"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bước (6) giúp theo dõi thường xuyên, phân tích kết quả đạt và chưa đạt để điều chỉnh kịp thời, đồng thời thu thập thông tin quan trọng phục vụ xây dựng và tổ chức thực hiện kế hoạch ở những chu kì sau.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-079",
+    "type": "ly-thuyet",
+    "question": "Khi phối hợp với các lực lượng khác trong trường (bảo vệ, thư viện, y tế...), giáo trình nhấn mạnh “đặc biệt” là bộ phận nào?",
+    "options": [
+      "A. Bảo vệ",
+      "B. Bộ phận giám thị",
+      "C. Y tế",
+      "D. Thư viện"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong phối hợp các lực lượng giáo dục trong nhà trường (Mục 4.2.6), bên cạnh BGH, GV bộ môn, Đoàn – Đội, GVCN cần phối hợp với các bộ phận chức năng khác, đặc biệt là bộ phận giám thị trong quản lí và giáo dục HS.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-080",
+    "type": "xu-ly-tinh-huong",
+    "question": "Tiết sinh hoạt lớp: lớp trưởng sơ kết tuần, khen nhắc nhở, phổ biến kế hoạch tuần tới; sau đó cả lớp thảo luận chủ đề “An toàn trên mạng”. Tiết sinh hoạt này:",
+    "options": [
+      "A. Sai vì không được thảo luận chủ đề",
+      "B. Đúng cấu trúc 2 phần: phần hành chính và phần HĐTN theo chủ đề",
+      "C. Sai vì lớp trưởng không được điều hành",
+      "D. Sai vì chỉ được sơ kết"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tiết Sinh hoạt lớp theo Chương trình HĐTN (GVCN phụ trách chính, cán bộ lớp điều hành dưới sự cố vấn của GVCN) gồm 2 phần chính: phần hành chính (sơ kết, kế hoạch tuần) và phần HĐTN theo chủ đề.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-081",
+    "type": "ly-thuyet",
+    "question": "Khi tìm hiểu cá nhân HS qua hồ sơ, tài liệu nào được nhấn mạnh là nguồn thông tin nền tảng quan trọng?",
+    "options": [
+      "A. Sổ đầu bài",
+      "B. Thời khoá biểu",
+      "C. Sơ yếu lí lịch",
+      "D. Danh sách thi đua"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nghiên cứu hồ sơ học sinh gồm lí lịch (sơ yếu lí lịch), học bạ, sổ liên lạc..., trong đó sơ yếu lí lịch cung cấp thông tin cá nhân và hoàn cảnh gia đình nền tảng của từng HS.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-082",
+    "type": "ly-thuyet",
+    "question": "Thông báo kế hoạch cắm trại vào dịp cuối năm âm lịch từ đầu tháng 12 là ví dụ về:",
+    "options": [
+      "A. Mục tiêu ngắn hạn",
+      "B. Dư luận tập thể",
+      "C. Mục tiêu dài hạn (viễn cảnh xa)",
+      "D. Kỉ luật tích cực"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Giáo trình Mục 4.2.3 nêu ví dụ minh hoạ cho mục tiêu dài hạn (viễn cảnh xa): đầu tháng 12 GV thông báo kế hoạch cắm trại cuối năm âm lịch, hoặc mục tiêu thi tốt nghiệp, thi đại học.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-083",
+    "type": "ly-thuyet",
+    "question": "Điền vào chỗ trống (Điều lệ trường THCS, THPT 2020): “...thương yêu, đối xử công bằng và ... của học sinh; bảo vệ các quyền và lợi ích chính đáng của học sinh...”.",
+    "options": [
+      "A. quan tâm hoàn cảnh",
+      "B. đánh giá đúng năng lực",
+      "C. tôn trọng nhân cách",
+      "D. tôn trọng ý kiến"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên văn nhiệm vụ b) của GVCN trung học trong Điều lệ trường THCS, THPT (2020) là: “thương yêu, đối xử công bằng và tôn trọng nhân cách của học sinh; bảo vệ các quyền và lợi ích chính đáng của học sinh”.",
+    "ref": "Mục 4.1.2"
+  },
+  {
+    "id": "gdh-c4-084",
+    "type": "ly-thuyet",
+    "question": "Khi tìm hiểu tập thể lớp, GVCN cần đặc biệt nghiên cứu:",
+    "options": [
+      "A. Truyền thống của tập thể lớp",
+      "B. Màu sơn phòng học",
+      "C. Số lượng bàn ghế",
+      "D. Thời khoá biểu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tìm hiểu tập thể học sinh gồm nghiên cứu trình độ phát triển, truyền thống của tập thể lớp, bầu không khí, các mối quan hệ, các nhóm tự phát và thủ lĩnh tự phát, mặt mạnh và mặt yếu.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-085",
+    "type": "ly-thuyet",
+    "question": "Theo Điều lệ trường THCS, THPT (2020), ý nào thể hiện nhiệm vụ của giáo viên chủ nhiệm?",
+    "options": [
+      "A. Tham gia công tác cán bộ ở cơ sở địa phương",
+      "B. Chịu trách nhiệm về chất lượng, hiệu quả giáo dục",
+      "C. Duy trì sĩ số lớp ở bất kì mức độ nào",
+      "D. Tăng cường hoạt động quản lí tài chính đối với lớp học"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo nhiệm vụ a) trong Điều lệ trường THCS, THPT (2020), GVCN thực hiện nhiệm vụ tổ chức hoạt động dạy học, giáo dục, quản lí HS và chịu trách nhiệm về chất lượng, hiệu quả giáo dục.",
+    "ref": "Mục 4.1.2"
+  },
+  {
+    "id": "gdh-c4-086",
+    "type": "xu-ly-tinh-huong",
+    "question": "Lớp đã có hoạt động chung, một nhóm HS tích cực hưởng ứng GV, một số em thụ động và vài em chậm tiến; kỉ luật chung còn yếu. Tập thể đang ở giai đoạn:",
+    "options": [
+      "A. Tập thể tan rã",
+      "B. Tập thể phát triển",
+      "C. Tập thể phát triển vững mạnh",
+      "D. Tập thể hình thành"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giai đoạn tập thể phát triển đặc trưng bởi sự phân hoá tập thể thành 3 nhóm (phần tử tích cực làm nòng cốt, thành viên thụ động, thành viên chậm tiến/cá biệt); đã có hoạt động chung nhưng tổ chức, kỉ luật còn yếu.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-087",
+    "type": "ly-thuyet",
+    "question": "Tập thể học sinh chuyển hoá yêu cầu, chuẩn mực xã hội thành:",
+    "options": [
+      "A. Yêu cầu, chuẩn mực nội bộ dưới dạng dư luận tập thể, truyền thống tập thể",
+      "B. Điểm thi đua",
+      "C. Hình phạt",
+      "D. Nội quy do GV ban hành"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tập thể HS tiếp nhận yêu cầu, chuẩn mực xã hội và chuyển hoá chúng thành yêu cầu, chuẩn mực nội bộ dưới dạng dư luận tập thể, truyền thống tập thể để điều chỉnh hành vi ứng xử của từng cá nhân.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-088",
+    "type": "ly-thuyet",
+    "question": "Yếu tố nào có tác dụng điều khiển, điều chỉnh mạnh mẽ ý thức, thái độ, hành vi của học sinh trong tập thể?",
+    "options": [
+      "A. Sĩ số lớp",
+      "B. Dư luận tập thể",
+      "C. Phòng học",
+      "D. Điểm số"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dư luận tập thể lành mạnh có tác dụng điều khiển và điều chỉnh mạnh mẽ ý thức, thái độ, hành vi của HS thông qua sự ủng hộ/phản đối, tôn vinh/lên án của đa số thành viên.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-089",
+    "type": "ly-thuyet",
+    "question": "Chức năng “cầu nối” của GVCN thể hiện ở việc:",
+    "options": [
+      "A. Chỉ truyền đạt yêu cầu của nhà trường",
+      "B. Chỉ bảo vệ quyền lợi học sinh",
+      "C. Thay mặt cha mẹ học sinh",
+      "D. Vừa đại diện cho nhà trường, vừa đại diện cho học sinh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chức năng thứ 3 (Cầu nối giữa tập thể HS với các lực lượng giáo dục trong nhà trường) thể hiện hai mặt: GVCN vừa là người đại diện cho nhà trường, vừa là người đại diện cho HS và tập thể HS.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-090",
+    "type": "ly-thuyet",
+    "question": "Đặc trưng nào KHÔNG thuộc 4 đặc trưng của tập thể học sinh?",
+    "options": [
+      "A. Có hoạt động chung",
+      "B. Có cùng hoàn cảnh gia đình",
+      "C. Có đội ngũ cán bộ tự quản do tập thể bầu",
+      "D. Có mục đích chung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tập thể học sinh có 4 đặc trưng chủ yếu: có mục đích chung; có hoạt động chung; có hệ thống các quan hệ phức hợp; và có đội ngũ cán bộ tự quản do tập thể bầu chọn.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-091",
+    "type": "ly-thuyet",
+    "question": "Quy trình xây dựng kế hoạch giáo dục lớp chủ nhiệm gồm mấy bước?",
+    "options": [
+      "A. 7",
+      "B. 6",
+      "C. 4",
+      "D. 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Quy trình xây dựng kế hoạch giáo dục lớp chủ nhiệm gồm 6 bước: (1) Phân tích tình hình; (2) Xác định mục tiêu, chỉ tiêu; (3) Xây dựng nội dung; (4) Xây dựng biện pháp, điều kiện; (5) Phân công lực lượng, tiến độ; (6) Định hướng kiểm tra, đánh giá, điều chỉnh.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-092",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một học sinh giả chữ kí phụ huynh trong sổ liên lạc. Cách xử lí phù hợp nhất của GVCN là:",
+    "options": [
+      "A. Đề nghị kỉ luật đuổi học ngay",
+      "B. Bỏ qua để giữ quan hệ",
+      "C. Phê bình trước toàn trường",
+      "D. Gặp riêng HS tìm hiểu nguyên nhân, giúp em nhận ra sai lầm, phối hợp với gia đình cùng giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Xử lí tình huống giáo dục cần tuân thủ nguyên tắc tôn trọng nhân cách và phù hợp đặc điểm cá nhân: gặp riêng tìm hiểu nguyên nhân, giúp HS nhận ra sai lầm và phối hợp với gia đình để giáo dục hiệu quả.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-093",
+    "type": "xu-ly-tinh-huong",
+    "question": "Học sinh H thường xuyên la cà quán net trước cổng trường. Thầy D (GVCN) liên hệ với phụ huynh để cùng giúp em học tập, tránh nghiện game. Việc làm này thể hiện chức năng nào của GVCN?",
+    "options": [
+      "A. Cầu nối với các lực lượng trong trường",
+      "B. Phối hợp với các lực lượng giáo dục ngoài nhà trường",
+      "C. Quản lí hồ sơ học sinh",
+      "D. Cố vấn cho hoạt động tự quản"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Liên hệ và phối hợp với gia đình (phụ huynh HS) để quản lí, giáo dục HS ngoài giờ học thể hiện chức năng thứ 4: Tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-094",
+    "type": "ly-thuyet",
+    "question": "Mục đích tổ chức hoạt động giáo dục, trải nghiệm ngoại khoá là:",
+    "options": [
+      "A. Củng cố, mở rộng, vận dụng kiến thức vào thực tiễn; giáo dục giá trị sống, kĩ năng sống",
+      "B. Thay thế giờ chính khoá",
+      "C. Thu tiền",
+      "D. Giải trí đơn thuần"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hoạt động giáo dục, trải nghiệm ngoại khoá nhằm củng cố, bổ sung, mở rộng, nâng cao và vận dụng kiến thức môn học vào thực tiễn, đồng thời giáo dục các giá trị sống và rèn luyện kĩ năng sống cho HS.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-095",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu trong kế hoạch chủ nhiệm cần được biểu đạt như thế nào?",
+    "options": [
+      "A. Do học sinh tự đặt hoàn toàn",
+      "B. Cụ thể, dễ hiểu, đo lường được, vừa sức, có giới hạn thời gian",
+      "C. Càng cao càng tốt",
+      "D. Chung chung để dễ đạt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ở Bước (2), yêu cầu biểu đạt mục tiêu kế hoạch chủ nhiệm phải cụ thể, dễ hiểu, có tính định hướng, có khả năng đo lường được, vừa sức với lớp và có giới hạn về thời gian.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-096",
+    "type": "ly-thuyet",
+    "question": "Chức năng cầu nối đòi hỏi GVCN có ý chí vượt khó, không ngại thử thách, đặc biệt khi:",
+    "options": [
+      "A. Thi giáo viên giỏi",
+      "B. Họp hội đồng thi đua",
+      "C. Cần đấu tranh bảo vệ quyền lợi chính đáng của học sinh",
+      "D. Chấm thi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Để làm tốt chức năng cầu nối, GVCN cần trách nhiệm, yêu thương HS, năng lực thuyết phục, giữ gìn uy tín và có ý chí vượt khó, đặc biệt trong những trường hợp cần đấu tranh bảo vệ quyền lợi chính đáng của HS.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-097",
+    "type": "ly-thuyet",
+    "question": "Hệ thống mục tiêu phát triển của tập thể có vai trò:",
+    "options": [
+      "A. Thay thế kỉ luật",
+      "B. Chỉ để thi đua",
+      "C. Định hướng cho toàn bộ hoạt động giáo dục của tập thể học sinh",
+      "D. Không quan trọng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Xây dựng hệ thống mục tiêu phát triển của tập thể (gồm mục tiêu ngắn hạn và mục tiêu dài hạn) có vai trò định hướng cho toàn bộ hoạt động giáo dục của tập thể học sinh.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-098",
+    "type": "ly-thuyet",
+    "question": "Tìm hiểu, nắm vững học sinh giúp GVCN biến quá trình giáo dục thành:",
+    "options": [
+      "A. Quá trình kỉ luật",
+      "B. Quá trình tự giáo dục của học sinh",
+      "C. Quá trình thi cử",
+      "D. Quá trình quản lí hành chính"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tìm hiểu, nắm vững học sinh giúp GVCN chọn biện pháp tác động phù hợp, biến quá trình giáo dục của GV thành quá trình tự giáo dục của HS với tư cách HS là chủ thể.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-099",
+    "type": "ly-thuyet",
+    "question": "Theo Thông tư 22/2021/TT-BGDĐT, trong việc đánh giá học sinh, giáo viên chủ nhiệm có trách nhiệm giúp ai quản lí việc đánh giá học sinh của lớp?",
+    "options": [
+      "A. Hiệu trưởng",
+      "B. Giáo viên môn học",
+      "C. Tổ trưởng chuyên môn",
+      "D. Ban đại diện cha mẹ học sinh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT (Mục 4.2.7), trách nhiệm đầu tiên của GVCN là giúp hiệu trưởng quản lí việc đánh giá học sinh của lớp học theo quy định.",
+    "ref": "Mục 4.2.7"
+  },
+  {
+    "id": "gdh-c4-100",
+    "type": "ly-thuyet",
+    "question": "Ở bước phân tích tình hình lớp, GVCN căn cứ vào nguồn thông tin nào?",
+    "options": [
+      "A. Chỉ thị năm học của Bộ, nhiệm vụ năm học của Sở, kế hoạch trường, đặc điểm lớp, gia đình, địa phương",
+      "B. Chỉ học bạ",
+      "C. Chỉ kết quả thi",
+      "D. Chỉ ý kiến HS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bước (1) của quy trình 6 bước căn cứ vào chỉ thị thực hiện kế hoạch năm học của Bộ GD&ĐT, nhiệm vụ năm học của Sở, kế hoạch trường và đặc điểm tình hình lớp, gia đình, địa phương, xã hội.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-101",
+    "type": "ly-thuyet",
+    "question": "Quan sát học sinh qua tình huống tự nhiên hay nhân tạo nhằm:",
+    "options": [
+      "A. Để bắt lỗi HS",
+      "B. Để báo cáo hiệu trưởng",
+      "C. Để chấm điểm",
+      "D. Để HS bộc lộ thái độ, tình cảm, trình độ, năng lực một cách chân thật nhất"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Quan sát có chủ định hoặc ngẫu nhiên thông qua hoạt động và các tình huống tự nhiên hay nhân tạo giúp HS bộc lộ thái độ, tình cảm, trình độ và năng lực của bản thân một cách chân thật nhất.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-102",
+    "type": "ly-thuyet",
+    "question": "Mục cuối cùng (4.2.7) trong nội dung công tác chủ nhiệm lớp là:",
+    "options": [
+      "A. Đánh giá kết quả giáo dục học sinh",
+      "B. Phối hợp các lực lượng giáo dục",
+      "C. Xây dựng kế hoạch giáo dục của lớp",
+      "D. Tìm hiểu học sinh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mục 4.2.7 (Đánh giá kết quả giáo dục học sinh) là mục thứ 7, mục cuối cùng trong nội dung và phương pháp công tác chủ nhiệm lớp, gắn với trách nhiệm đánh giá của GVCN theo Điều 20 Thông tư 22/2021/TT-BGDĐT.",
+    "ref": "Mục 4.2.7"
+  },
+  {
+    "id": "gdh-c4-103",
+    "type": "ly-thuyet",
+    "question": "Trong đội ngũ cán bộ lớp, ai phụ trách chung các mặt và điều hành bộ máy cán bộ lớp?",
+    "options": [
+      "A. Lớp phó học tập",
+      "B. Lớp trưởng",
+      "C. Tổ trưởng",
+      "D. Lớp phó phong trào"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lớp trưởng phụ trách chung các mặt, điều hành bộ máy cán bộ lớp và chịu trách nhiệm trước GVCN cùng tập thể lớp về mọi mặt phát triển của lớp.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-104",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, kỉ luật tích cực là:",
+    "options": [
+      "A. Sự cưỡng bức học sinh tuân theo",
+      "B. Kết quả của quá trình giáo dục ý thức, của sự tự giác của tập thể",
+      "C. Hình phạt nghiêm khắc",
+      "D. Nội quy do GV áp đặt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kỉ luật tích cực không phải là sự cưỡng bức mà là kết quả của quá trình giáo dục ý thức ở học sinh, là kết quả của những cố gắng tự giác, tích cực của tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-105",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một HS bị bạn tung tin đồn sai và cả lớp xa lánh. GVCN tổ chức buổi sinh hoạt thảo luận về tôn trọng và trách nhiệm khi chia sẻ thông tin. Đây là biện pháp:",
+    "options": [
+      "A. Hình thành dư luận tập thể lành mạnh qua sinh hoạt, diễn đàn tập thể",
+      "B. Kỉ luật cả lớp",
+      "C. Chuyển HS sang lớp khác",
+      "D. Giao cho phụ huynh xử lí"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tổ chức các buổi họp lớp, sinh hoạt tập thể, diễn đàn để HS bày tỏ quan điểm, bàn bạc, tranh luận là biện pháp quan trọng tạo ra dư luận tập thể lành mạnh và luồng tư tưởng tích cực, thống nhất.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-106",
+    "type": "ly-thuyet",
+    "question": "Chức năng ĐẶC TRƯNG của giáo viên chủ nhiệm là:",
+    "options": [
+      "A. Cố vấn cho hoạt động tự quản của tập thể học sinh",
+      "B. Thu các khoản đóng góp",
+      "C. Giảng dạy môn học",
+      "D. Quản lí hồ sơ học sinh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mục 4.1.1 khẳng định chức năng cố vấn cho hoạt động tự quản của tập thể HS là chức năng đặc trưng của GVCN, thể hiện vai trò định hướng, hướng dẫn, hỗ trợ cá nhân và tập thể HS tự quản.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-107",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, giáo viên bộ môn là kênh thông tin quan trọng để GVCN:",
+    "options": [
+      "A. Lập kế hoạch năm học",
+      "B. Thay mình họp phụ huynh",
+      "C. Tham khảo khi đánh giá kết quả học tập và rèn luyện của học sinh",
+      "D. Chấm điểm thi đua"
+    ],
+    "correctAnswer": 2,
+    "explanation": "GVCN luôn lắng nghe, tiếp thu ý kiến GV bộ môn để có thông tin khách quan nhất, đồng thời GV bộ môn là kênh thông tin quan trọng mà GVCN phải tham khảo khi đánh giá kết quả học tập và rèn luyện của HS.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-108",
+    "type": "ly-thuyet",
+    "question": "Trong phối hợp với giáo viên bộ môn, GVCN đóng vai trò:",
+    "options": [
+      "A. Người thay thế GV bộ môn",
+      "B. Người giám sát GV bộ môn",
+      "C. Hạt nhân tập hợp các GV bộ môn",
+      "D. Người đứng ngoài"
+    ],
+    "correctAnswer": 2,
+    "explanation": "GVCN và các GV bộ môn hợp thành tập thể sư phạm có tác động chủ đạo; trong đó GVCN phải là hạt nhân tập hợp tất cả GV bộ môn để thực hiện tác động sư phạm đồng bộ tới HS và tập thể lớp.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-109",
+    "type": "ly-thuyet",
+    "question": "Tài liệu nào KHÔNG dùng để tìm hiểu đặc điểm học sinh qua nghiên cứu hồ sơ?",
+    "options": [
+      "A. Học bạ",
+      "B. Lí lịch học sinh",
+      "C. Đơn xin chuyển lớp",
+      "D. Sổ liên lạc"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mục 4.2.1 nêu các tài liệu hồ sơ học sinh dùng để tìm hiểu đặc điểm HS gồm lí lịch (sơ yếu lí lịch), học bạ, sổ liên lạc...; đơn xin chuyển lớp là thủ tục hành chính, không phải hồ sơ tìm hiểu toàn diện HS.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-110",
+    "type": "ly-thuyet",
+    "question": "Lớp trưởng chịu trách nhiệm trước ai về mọi mặt phát triển của lớp?",
+    "options": [
+      "A. Giáo viên chủ nhiệm và tập thể lớp",
+      "B. Bí thư Đoàn trường",
+      "C. Hiệu trưởng",
+      "D. Cha mẹ học sinh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lớp trưởng phụ trách chung các mặt, điều hành bộ máy cán bộ lớp và chịu trách nhiệm trước giáo viên chủ nhiệm và tập thể lớp về mọi mặt phát triển của lớp.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-111",
+    "type": "ly-thuyet",
+    "question": "Các lực lượng giáo dục TRONG nhà trường mà GVCN làm “cầu nối” gồm:",
+    "options": [
+      "A. Chỉ cha mẹ học sinh",
+      "B. Chỉ Ban giám hiệu",
+      "C. Gia đình, chính quyền, cộng đồng dân cư",
+      "D. Ban giám hiệu, GV bộ môn, Đoàn – Đội và các bộ phận như giám thị, thư viện, y tế, bảo vệ"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Các lực lượng giáo dục trong nhà trường gồm BGH, GV bộ môn, tổ chức Đoàn – Đội và các bộ phận chức năng trong trường (đặc biệt là giám thị, thư viện, y tế, bảo vệ); gia đình và cộng đồng là lực lượng ngoài nhà trường.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-112",
+    "type": "ly-thuyet",
+    "question": "Khi phối hợp các lực lượng giáo dục, giáo dục nhà trường (GVCN) cần:",
+    "options": [
+      "A. Giao khoán cho Đoàn, Đội",
+      "B. Đi trước, chủ động định hướng để gia đình và xã hội cùng thực hiện",
+      "C. Chỉ làm theo yêu cầu của cha mẹ HS",
+      "D. Chờ gia đình đề xuất rồi mới làm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhà trường giữ vai trò chủ đạo trong phối hợp ba môi trường giáo dục; GVCN cần đi trước, chủ động định hướng mục tiêu, nội dung, biện pháp để gia đình và các lực lượng xã hội phối hợp đồng bộ.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-113",
+    "type": "ly-thuyet",
+    "question": "Tìm hiểu học sinh lớp chủ nhiệm cần được tiến hành:",
+    "options": [
+      "A. Chỉ cuối mỗi học kì",
+      "B. Chỉ khi học sinh vi phạm",
+      "C. Thường xuyên, liên tục trong suốt năm học",
+      "D. Chỉ trong tuần đầu nhận lớp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tìm hiểu nắm vững đối tượng giáo dục không phải việc làm có thời hạn đầu năm mà phải là công việc thường xuyên, liên tục trong suốt năm học để hiểu HS cập nhật, toàn diện và sâu sắc nhất.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-114",
+    "type": "ly-thuyet",
+    "question": "Môi trường giáo dục lớp học an toàn gồm những thành phần nào?",
+    "options": [
+      "A. Nội quy và kỉ luật",
+      "B. Môi trường vật chất và môi trường tâm lí – xã hội",
+      "C. Phòng học và sân trường",
+      "D. Giáo viên và học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Môi trường giáo dục lớp học an toàn bao gồm môi trường vật chất lớp học (không gian, trang trí, thiết bị, học liệu) và môi trường tâm lí – xã hội (bầu không khí giao tiếp, phong cách GV, các mối quan hệ).",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-c4-115",
+    "type": "ly-thuyet",
+    "question": "Những phẩm chất nào chỉ có thể hình thành trong môi trường giáo dục tập thể?",
+    "options": [
+      "A. Năng khiếu âm nhạc",
+      "B. Trí nhớ, khả năng tính toán",
+      "C. Thể lực, chiều cao",
+      "D. Tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần hợp tác"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Giáo trình Mục 4.2.3 khẳng định nhiều phẩm chất quan trọng của nhân cách như tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức chỉ có thể hình thành trong môi trường giáo dục tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-116",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, mỗi nội dung hoạt động trong kế hoạch cần có:",
+    "options": [
+      "A. Một hệ thống các biện pháp tiến hành phù hợp",
+      "B. Không cần biện pháp",
+      "C. Một biện pháp duy nhất",
+      "D. Biện pháp do HS tự chọn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ở Bước (4) xây dựng biện pháp, điều kiện thực hiện: mỗi nội dung hoạt động cần có một hệ thống các biện pháp tiến hành phù hợp, cụ thể, rõ ràng, tính khả thi cao.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-117",
+    "type": "xu-ly-tinh-huong",
+    "question": "Cô GVCN giao hết mọi việc cho lớp trưởng, không theo dõi, không hướng dẫn, cuối kì mới hỏi kết quả. Đây là biểu hiện của:",
+    "options": [
+      "A. Tôn trọng học sinh",
+      "B. “Khoán trắng”, thả lỏng – trái với chức năng cố vấn tự quản",
+      "C. Phát huy tối đa tính tự quản",
+      "D. Đúng vai trò cố vấn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chức năng cố vấn tự quản đòi hỏi GVCN không làm thay HS nhưng cũng không “khoán trắng” hay thả lỏng, mà phải định hướng, hướng dẫn, hỗ trợ và thường xuyên kiểm tra, đánh giá hoạt động cán bộ lớp.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-118",
+    "type": "ly-thuyet",
+    "question": "Tìm hiểu và nắm vững đối tượng giáo dục được xem là:",
+    "options": [
+      "A. Chỉ là thủ tục hành chính",
+      "B. Vừa là nội dung, vừa là điều kiện để làm tốt công tác giáo dục",
+      "C. Việc của GV bộ môn",
+      "D. Việc không bắt buộc"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục 4.2.1 khẳng định: tìm hiểu và nắm vững đối tượng giáo dục vừa là nội dung, vừa là điều kiện để làm tốt công tác giáo dục lớp chủ nhiệm.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-119",
+    "type": "ly-thuyet",
+    "question": "Giáo dục truyền thống tốt là hình thành cho học sinh:",
+    "options": [
+      "A. Sự tự ti",
+      "B. Ý thức giữ gìn, phát huy, phát triển những mặt mạnh của lớp",
+      "C. Thói quen làm theo lệnh",
+      "D. Ý thức cạnh tranh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giáo dục truyền thống tốt là hình thành cho HS ý thức giữ gìn, phát huy và phát triển những mặt mạnh của lớp, kết hợp với xây dựng dư luận tập thể lành mạnh.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-120",
+    "type": "ly-thuyet",
+    "question": "Nhà trường định hướng dư luận tập thể bằng cách nào?",
+    "options": [
+      "A. Phạt cả lớp",
+      "B. Các chủ trương, phương hướng công tác, quyết định xử phạt, khen thưởng, cách tổ chức dạy học và giáo dục",
+      "C. Kiểm duyệt báo tường",
+      "D. Cấm HS phát biểu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong các biện pháp hình thành dư luận tập thể lành mạnh (Mục 4.2.3), nhà trường định hướng dư luận tập thể bằng các chủ trương, phương hướng công tác, quyết định xử phạt, khen thưởng, cách xử lí và tổ chức dạy học, giáo dục.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-121",
+    "type": "ly-thuyet",
+    "question": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT, việc nào là trách nhiệm của giáo viên chủ nhiệm?",
+    "options": [
+      "A. Quyết định khen thưởng cấp trường",
+      "B. Phê duyệt kết quả đánh giá của toàn trường",
+      "C. Ra đề kiểm tra định kì cho tất cả các môn",
+      "D. Xác nhận việc sửa chữa điểm, sửa chữa mức đánh giá của giáo viên môn học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT (Mục 4.2.7), trách nhiệm b) của GVCN là xác nhận việc sửa chữa điểm, sửa chữa mức đánh giá của giáo viên môn học (trên sổ theo dõi và học bạ theo quy định).",
+    "ref": "Mục 4.2.7"
+  },
+  {
+    "id": "gdh-c4-122",
+    "type": "ly-thuyet",
+    "question": "Trong tập thể, kỉ luật tập thể được đặt:",
+    "options": [
+      "A. Tuỳ từng HS",
+      "B. Dưới quyền lợi cá nhân",
+      "C. Trên quyền lợi cá nhân; tuân theo kỉ luật là thái độ văn minh",
+      "D. Ngang hàng sở thích"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong tập thể, kỉ luật tập thể phải được đặt trên quyền lợi cá nhân; tuân theo kỉ luật chính là thái độ văn minh, giúp tập thể đạt mục đích tốt hơn và nhanh hơn.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-123",
+    "type": "ly-thuyet",
+    "question": "Ý nào KHÔNG thuộc những yêu cầu về phẩm chất, năng lực của giáo viên chủ nhiệm (mục 4.3)?",
+    "options": [
+      "A. Có lối sống giản dị, mẫu mực, gần gũi, có khả năng thuyết phục học sinh",
+      "B. Có điều kiện kinh tế khá giả để hỗ trợ học sinh",
+      "C. Có hiểu biết chuyên môn sâu rộng",
+      "D. Là tấm gương cho học sinh, lời nói đi đôi với việc làm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sáu yêu cầu về phẩm chất, năng lực của GVCN gồm: yêu thương HS; yêu nghề; là tấm gương lời nói đi đôi với việc làm; lối sống giản dị, mẫu mực, có khả năng thuyết phục; hiểu biết chuyên môn sâu rộng; và năng lực sư phạm nổi bật.",
+    "ref": "Mục 4.3"
+  },
+  {
+    "id": "gdh-c4-124",
+    "type": "ly-thuyet",
+    "question": "Phối hợp các lực lượng giáo dục trong và ngoài trường giúp:",
+    "options": [
+      "A. Tăng áp lực cho HS",
+      "B. Tạo sức mạnh tổng hợp, sự thống nhất và liên tục, giáo dục HS ở mọi nơi, mọi lúc",
+      "C. Chia nhỏ trách nhiệm",
+      "D. Giảm trách nhiệm GVCN"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hoạt động giáo dục HS là quá trình khó khăn, phức tạp, lâu dài; phối hợp các lực lượng giáo dục tạo nên sức mạnh tổng hợp, sự thống nhất và liên tục để giáo dục HS ở mọi nơi, mọi lúc.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-125",
+    "type": "ly-thuyet",
+    "question": "Quan hệ “chỉ huy – phục tùng”, “nghĩa vụ – quyền lợi” thuộc đặc trưng nào của tập thể học sinh?",
+    "options": [
+      "A. Có mục đích chung",
+      "B. Có hệ thống các quan hệ phức hợp",
+      "C. Có đội ngũ tự quản",
+      "D. Có hoạt động chung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong đặc trưng “Có hệ thống các quan hệ phức hợp”, HS thực hiện các quan hệ đa dạng: nghĩa vụ – quyền lợi, chỉ huy – phục tùng, phối hợp – tương tác, tình cảm và trách nhiệm.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-126",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, giáo viên chủ nhiệm là người:",
+    "options": [
+      "A. Quản lí cơ sở vật chất của trường",
+      "B. Chỉ dạy một môn cho lớp",
+      "C. Quản lí, giáo dục toàn diện học sinh một lớp học",
+      "D. Phụ trách Đoàn trường"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Giáo viên chủ nhiệm lớp ở trường phổ thông là giáo viên có năng lực, uy tín, kinh nghiệm giáo dục được hiệu trưởng giao nhiệm vụ quản lí và giáo dục toàn diện học sinh một lớp học.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-127",
+    "type": "ly-thuyet",
+    "question": "Yếu tố nào KHÔNG thuộc 4 chức năng của GVCN?",
+    "options": [
+      "A. Ra đề thi và chấm thi các môn của lớp",
+      "B. Quản lí – giáo dục toàn diện học sinh một lớp",
+      "C. Tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường",
+      "D. Cố vấn cho hoạt động tự quản của tập thể học sinh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "GVCN có 4 chức năng: (1) Quản lí – giáo dục toàn diện HS một lớp; (2) Cố vấn cho hoạt động tự quản của tập thể HS; (3) Cầu nối với các lực lượng trong nhà trường; (4) Tổ chức phối hợp các lực lượng ngoài nhà trường.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-128",
+    "type": "xu-ly-tinh-huong",
+    "question": "Em Mai bỗng sa sút học tập, ít nói. GVCN đọc bài văn em viết về gia đình mình và phát hiện em đang buồn vì bố mẹ li hôn. GVCN đã tìm hiểu HS bằng cách:",
+    "options": [
+      "A. Nghiên cứu sản phẩm hoạt động của học sinh",
+      "B. Quan sát",
+      "C. Phiếu khảo sát",
+      "D. Nghiên cứu hồ sơ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nghiên cứu bài làm, báo tường, nhật kí, sản phẩm lao động và học tập của HS thuộc cách thức nghiên cứu sản phẩm hoạt động của học sinh.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-129",
+    "type": "ly-thuyet",
+    "question": "Biện pháp nào giúp hình thành dư luận tập thể lành mạnh?",
+    "options": [
+      "A. Cấm học sinh bày tỏ ý kiến",
+      "B. Chỉ GV phát biểu",
+      "C. Tổ chức họp lớp, hội thảo, diễn đàn, báo tường, bảng thông tin",
+      "D. Phạt cả lớp khi có người vi phạm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tổ chức các hoạt động hội nghị, hội thảo, buổi họp lớp, diễn đàn tập thể (báo tường, tập san, bảng thông tin...) tạo cơ hội cho HS bàn bạc, tranh luận và hình thành luồng dư luận tập thể tích cực.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-130",
+    "type": "ly-thuyet",
+    "question": "Tập thể học sinh phát triển qua bao nhiêu giai đoạn?",
+    "options": [
+      "A. 4",
+      "B. 3",
+      "C. 5",
+      "D. 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tập thể học sinh ở trường phổ thông hình thành và phát triển qua 3 giai đoạn: giai đoạn tập thể hình thành, giai đoạn tập thể phát triển và giai đoạn tập thể phát triển vững mạnh.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-131",
+    "type": "ly-thuyet",
+    "question": "Lớp phó kỉ luật có nhiệm vụ:",
+    "options": [
+      "A. Quản lí quỹ lớp",
+      "B. Tổ chức văn nghệ, thể thao",
+      "C. Quản lí việc thực hiện nội quy, xây dựng ý thức kỉ luật",
+      "D. Theo dõi tình hình học tập"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lớp phó kỉ luật chịu trách nhiệm quản lí việc thực hiện nội quy, xây dựng ý thức kỉ luật của HS trong lớp, đề xuất và tiến hành biện pháp củng cố kỉ luật tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-132",
+    "type": "ly-thuyet",
+    "question": "Hình thức nào GVCN dùng để phối hợp với cha mẹ học sinh?",
+    "options": [
+      "A. Hội nghị cha mẹ HS định kì, phiếu liên lạc, tiếp xúc riêng, công nghệ",
+      "B. Thông qua lớp trưởng",
+      "C. Chỉ gọi điện khi HS vi phạm",
+      "D. Chỉ gặp vào cuối năm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "GVCN giữ vai trò nòng cốt phối hợp cha mẹ HS qua các hình thức đa dạng: hội nghị cha mẹ HS định kì, phiếu liên lạc, tiếp xúc riêng, trao đổi qua phương tiện liên lạc/công nghệ và ban đại diện CMHS lớp.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-133",
+    "type": "xu-ly-tinh-huong",
+    "question": "Khi có bạn nói tục, cả lớp tự nhắc nhở, phê phán mà không cần GVCN can thiệp; mọi việc chung đều lôi cuốn cả lớp. Đây là dấu hiệu của giai đoạn:",
+    "options": [
+      "A. Tập thể hình thành",
+      "B. Tập thể phát triển",
+      "C. Tập thể phát triển vững mạnh – dư luận tập thể đã hình thành",
+      "D. Tập thể phân hoá"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ở giai đoạn tập thể phát triển vững mạnh, dư luận tập thể vững chắc, kỉ luật tự giác, công việc lôi cuốn cả lớp và yêu cầu giáo dục của GV đã chuyển hoá thành yêu cầu tự thân của tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-134",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, kết quả hoạt động học tập thể hiện ở:",
+    "options": [
+      "A. Chỉ điểm số",
+      "B. Chỉ thứ hạng",
+      "C. Chỉ số giấy khen",
+      "D. Kết quả nắm vững tri thức, kĩ năng, kĩ xảo và kết quả phát triển phẩm chất, năng lực"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mục 4.2.4 khẳng định kết quả hoạt động học tập không chỉ thể hiện ở việc nắm vững tri thức, kĩ năng, kĩ xảo mà còn thể hiện ở kết quả phát triển phẩm chất và năng lực ở học sinh.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-135",
+    "type": "ly-thuyet",
+    "question": "Kế hoạch giáo dục của lớp chủ nhiệm là kết quả sáng tạo của GVCN, phản ánh năng lực:",
+    "options": [
+      "A. Ngoại ngữ, tin học",
+      "B. Nghiên cứu khoa học",
+      "C. Giảng dạy bộ môn",
+      "D. Thiết kế, dự đoán, nắm bắt và xử lí thông tin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kế hoạch giáo dục lớp chủ nhiệm là kết quả sáng tạo của GVCN, phản ánh năng lực thiết kế, năng lực dự đoán, tìm hiểu, nắm bắt và xử lí thông tin của người giáo viên.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-136",
+    "type": "ly-thuyet",
+    "question": "“Tính cụ thể” của kế hoạch giáo dục lớp chủ nhiệm thể hiện ở:",
+    "options": [
+      "A. Nhấn mạnh hoạt động trọng tâm",
+      "B. Đề cập mọi nội dung giáo dục",
+      "C. Từng hoạt động, yêu cầu, thời gian, nội dung, biện pháp, lực lượng, dự kiến kết quả",
+      "D. Ngắn gọn một trang"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tính cụ thể của kế hoạch giáo dục thể hiện ở việc xác định rõ từng hoạt động, yêu cầu, thời gian, nội dung công việc, biện pháp tiến hành, lực lượng tham gia và dự kiến kết quả.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-137",
+    "type": "ly-thuyet",
+    "question": "Bước đầu tiên khi xây dựng kế hoạch giáo dục lớp chủ nhiệm là:",
+    "options": [
+      "A. Xây dựng biện pháp",
+      "B. Phân công lực lượng",
+      "C. Xác định mục tiêu, chỉ tiêu",
+      "D. Phân tích, đánh giá tình hình, đặc điểm lớp học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bước (1) của quy trình 6 bước xây dựng kế hoạch giáo dục lớp chủ nhiệm là phân tích, đánh giá tình hình, đặc điểm lớp học (căn cứ văn bản chỉ đạo, kế hoạch trường, đặc điểm lớp, gia đình, địa phương).",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-138",
+    "type": "ly-thuyet",
+    "question": "Ý nghĩa quan trọng nhất của kế hoạch giáo dục lớp chủ nhiệm là:",
+    "options": [
+      "A. Để nộp cho hiệu trưởng",
+      "B. Định hướng cho toàn bộ hoạt động giáo dục của lớp",
+      "C. Để xét thi đua giáo viên",
+      "D. Để thay cho sổ chủ nhiệm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch giáo dục lớp chủ nhiệm vạch ra phương hướng phát triển đi lên của tập thể HS, định hướng cho toàn bộ hoạt động của lớp diễn ra thống nhất, chủ động, tiết kiệm thời gian và hiệu quả.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-139",
+    "type": "ly-thuyet",
+    "question": "Nội dung hoạt động giáo dục trong kế hoạch lớp chủ nhiệm gồm:",
+    "options": [
+      "A. Chỉ thu quỹ",
+      "B. Chỉ hoạt động văn nghệ",
+      "C. Chỉ nội dung môn học",
+      "D. Tổ chức cơ cấu lớp, nề nếp, kỉ luật, giáo dục toàn diện, hoạt động phối hợp, giáo dục cá biệt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bước (3) xây dựng nội dung gồm: tổ chức cơ cấu lớp, xây dựng nề nếp kỉ luật, giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ, thể chất), HĐTN, hoạt động tập thể, hoạt động phối hợp và giáo dục cá biệt.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-140",
+    "type": "ly-thuyet",
+    "question": "Để thực hiện chức năng cố vấn tự quản, GVCN cần:",
+    "options": [
+      "A. Hiểu biết đầy đủ về lí luận tập thể; có kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản; đánh giá, dự báo đúng khả năng HS",
+      "B. Không quan tâm đến cán bộ lớp",
+      "C. Ít giao việc cho HS",
+      "D. Trực tiếp điều hành lớp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Thực hiện chức năng cố vấn tự quản đòi hỏi GVCN ý thức rõ vai trò tập thể, am hiểu lí luận tập thể, có kĩ năng xây dựng đội ngũ tự quản, dự báo đúng khả năng HS và kích thích sáng tạo, tính tự quản của HS.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-141",
+    "type": "ly-thuyet",
+    "question": "Đọc nhật kí, bài làm, báo tường của HS là cách tìm hiểu học sinh bằng phương pháp:",
+    "options": [
+      "A. Nghiên cứu sản phẩm hoạt động",
+      "B. Phiếu hỏi",
+      "C. Quan sát",
+      "D. Nghiên cứu hồ sơ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bài làm, báo tường, nhật kí, các sản phẩm lao động và học tập đều là sản phẩm hoạt động của HS, thuộc cách thức nghiên cứu sản phẩm hoạt động.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-142",
+    "type": "ly-thuyet",
+    "question": "Yêu cầu giáo dục đặt ra cho tập thể học sinh cần có độ khó:",
+    "options": [
+      "A. Tăng dần một cách phù hợp",
+      "B. Giữ nguyên suốt năm",
+      "C. Giảm dần theo thời gian",
+      "D. Cao nhất ngay từ đầu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Yêu cầu giáo dục đối với tập thể HS phải phù hợp mục tiêu chung, khả năng thực hiện, đạt sự thống nhất trong tập thể và có độ khó tăng dần một cách phù hợp.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-143",
+    "type": "ly-thuyet",
+    "question": "Hai ý lớn của chức năng cố vấn cho hoạt động tự quản là:",
+    "options": [
+      "A. Xây dựng tổ chức tự quản có năng lực; phát huy sức mạnh tự quản của tập thể HS",
+      "B. Giao khoán cho lớp trưởng; không can thiệp",
+      "C. Trực tiếp điều hành lớp; ra quyết định thay HS",
+      "D. Thu quỹ lớp; quản lí tài sản"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Điều kiện và hai trụ cột lớn của chức năng cố vấn tự quản là xây dựng đội ngũ cán bộ lớp (tổ chức tự quản) có năng lực và bồi dưỡng phần tử tích cực, phát huy sức mạnh tự quản của tập thể HS.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-144",
+    "type": "xu-ly-tinh-huong",
+    "question": "Trong giờ học, nhóm học sinh giỏi làm xong bài sớm rồi nói chuyện, làm ồn. GVCN nên đề nghị GV bộ môn:",
+    "options": [
+      "A. Cho các em về sớm",
+      "B. Giao thêm nhiệm vụ phù hợp, nâng cao cho các em",
+      "C. Phạt các em đứng ngoài lớp",
+      "D. Giảm bài cho cả lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Mục 4.2.4, HS khá giỏi hoàn thành nhiệm vụ sớm mà không được giao thêm bài tập phù hợp sẽ dễ gây mất trật tự; vì vậy cần giao thêm nhiệm vụ vừa sức, nâng cao để duy trì tích cực học tập.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-145",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu ngắn hạn trong phát triển tập thể (ví dụ: buổi văn nghệ tuần sau) đóng vai trò là:",
+    "options": [
+      "A. Hình phạt",
+      "B. Viễn cảnh xa",
+      "C. Viễn cảnh gần, tạo trạng thái mong đợi hứng thú",
+      "D. Mục tiêu bắt buộc của nhà trường"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mục tiêu ngắn hạn (thời gian một tuần, một tháng) đóng vai trò những viễn cảnh gần, tạo trạng thái mong đợi đầy hứng thú và thoả mãn với thành quả lao động, tập luyện.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-146",
+    "type": "ly-thuyet",
+    "question": "Cán sự bộ môn hỗ trợ trực tiếp cho vị trí nào?",
+    "options": [
+      "A. Lớp phó kỉ luật",
+      "B. Bí thư chi đoàn",
+      "C. Lớp phó phong trào",
+      "D. Lớp phó học tập"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Các cán sự bộ môn có nhiệm vụ hỗ trợ lớp phó học tập trong phạm vi môn học mình phụ trách, nhất là trong hoạt động trau dồi kiến thức và giúp bạn học tốt bộ môn.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-147",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, đối với HS yếu kém, khi nào cần tổ chức phụ đạo?",
+    "options": [
+      "A. Khi GV đã tiến hành các biện pháp tích cực mà vẫn không có hiệu quả hoặc rất ít",
+      "B. Không bao giờ",
+      "C. Khi phụ huynh yêu cầu",
+      "D. Ngay từ đầu năm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trước hết GV cải tiến phương pháp, giao bài tập vừa sức, khen kịp thời khi HS tiến bộ dù nhỏ; nếu đã tiến hành những biện pháp tích cực mà vẫn không hiệu quả (hoặc rất ít) thì cần tổ chức phụ đạo cho HS.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-148",
+    "type": "ly-thuyet",
+    "question": "Hoạt động nhóm được coi là môi trường dạy học đa mục đích, gồm:",
+    "options": [
+      "A. Nghe, nhìn, làm",
+      "B. Học để biết, học để làm, học để cùng chung sống",
+      "C. Đọc, viết, tính",
+      "D. Học để thi, học để đỗ, học để làm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong biện pháp tâm lí – giao tiếp (Mục 4.2.4), hoạt động nhóm là môi trường dạy học đa mục đích: dạy kiến thức (học để biết), rèn kĩ năng sống cốt lõi (học để làm) và hình thành thái độ hợp tác tích cực (học để cùng chung sống).",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-149",
+    "type": "ly-thuyet",
+    "question": "Giai đoạn tập thể có sự phân hoá thành 3 nhóm (tích cực, thụ động, chậm tiến) là giai đoạn:",
+    "options": [
+      "A. Tập thể phát triển",
+      "B. Tập thể tan rã",
+      "C. Tập thể phát triển vững mạnh",
+      "D. Tập thể hình thành"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giai đoạn tập thể phát triển đặc trưng bởi sự phân hoá thành 3 nhóm (tích cực làm hạt nhân nòng cốt, thụ động, chậm tiến/cá biệt), đã có hoạt động chung nhưng kỉ luật chung còn yếu.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-150",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, các tác động xây dựng tập thể vững mạnh sẽ vô hiệu nếu:",
+    "options": [
+      "A. Không có phòng học đẹp",
+      "B. Không có kỉ luật tập thể",
+      "C. Không có thi đua",
+      "D. Không có tiền quỹ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giáo trình Mục 4.2.3 khẳng định: “Các tác động xây dựng tập thể học sinh vững mạnh sẽ vô hiệu nếu không có kỉ luật tập thể”.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-151",
+    "type": "ly-thuyet",
+    "question": "Với lứa tuổi học sinh phổ thông, những nhu cầu nào chịu sự chi phối mạnh mẽ từ tập thể?",
+    "options": [
+      "A. Nhu cầu kinh tế",
+      "B. Nhu cầu tự khẳng định và nhu cầu giao lưu",
+      "C. Nhu cầu ăn uống",
+      "D. Nhu cầu ngủ nghỉ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ở lứa tuổi học sinh phổ thông, hai đặc điểm tâm lí nổi bật là nhu cầu tự khẳng định và nhu cầu giao lưu chịu sự chi phối mạnh mẽ từ tập thể mà học sinh tham gia.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-152",
+    "type": "ly-thuyet",
+    "question": "Để làm tốt chức năng phối hợp các lực lượng ngoài nhà trường, GVCN cần:",
+    "options": [
+      "A. Đánh giá đúng vai trò của giáo dục gia đình và các lực lượng xã hội; rèn kĩ năng giao tiếp, thuyết phục, vận động",
+      "B. Chỉ liên lạc khi có vi phạm",
+      "C. Hạn chế tiếp xúc phụ huynh",
+      "D. Giao toàn bộ cho ban đại diện cha mẹ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Để thực hiện tốt chức năng phối hợp các lực lượng giáo dục ngoài trường, GVCN cần đánh giá đúng vai trò của gia đình và xã hội, rèn kĩ năng giao tiếp, thuyết phục, vận động và tích cực tích luỹ kinh nghiệm phối hợp.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-153",
+    "type": "xu-ly-tinh-huong",
+    "question": "Trong kế hoạch chủ nhiệm, GVCN ghi: “Học kì I: 100% HS đi học đúng giờ; giảm 50% số lượt vi phạm so với tháng 9”. Mục tiêu này đáp ứng yêu cầu:",
+    "options": [
+      "A. Không đo lường được",
+      "B. Chung chung, định hướng",
+      "C. Chỉ mang tính hình thức",
+      "D. Cụ thể, đo lường được, có giới hạn thời gian"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mục tiêu có tỉ lệ cụ thể (100%, giảm 50%), đo lường được rõ ràng và có giới hạn thời gian (Học kì I), đáp ứng đúng yêu cầu Bước (2) của quy trình xây dựng kế hoạch chủ nhiệm.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-154",
+    "type": "ly-thuyet",
+    "question": "Lực lượng hỗ trợ GVCN đắc lực nhất trong quản lí lớp học là:",
+    "options": [
+      "A. Bộ phận giáo vụ",
+      "B. Lực lượng bảo vệ",
+      "C. Ban cán sự lớp (đội ngũ tự quản)",
+      "D. Bộ phận thiết bị"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ban cán sự lớp (đội ngũ cán bộ tự quản do tập thể bầu chọn: lớp trưởng, các lớp phó, tổ trưởng, cán sự bộ môn) là lực lượng nòng cốt hỗ trợ đắc lực nhất cho GVCN trong tổ chức, quản lí lớp học.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-155",
+    "type": "xu-ly-tinh-huong",
+    "question": "Em Hùng học yếu môn Toán. Theo giáo trình, GVCN và GV bộ môn nên làm gì TRƯỚC khi tổ chức phụ đạo riêng?",
+    "options": [
+      "A. Cho em ở lại lớp",
+      "B. Xếp em ngồi cuối lớp",
+      "C. Cải tiến phương pháp, giao bài tập vừa sức, khen kịp thời khi em tiến bộ dù nhỏ",
+      "D. Báo phụ huynh cho em đi học thêm ngay"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mục 4.2.4 nêu rõ: trước khi tổ chức phụ đạo, GV cần tìm cách khắc phục lỗ hổng kiến thức bằng cách cải tiến phương pháp dạy học, giao bài tập vừa sức để khuyến khích và khen kịp thời khi HS có tiến bộ dù nhỏ.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-156",
+    "type": "xu-ly-tinh-huong",
+    "question": "Nhà trường đặt chỉ tiêu 100% học sinh đạt khá giỏi. GVCN nhận thấy lớp mình có nhiều em yếu nên trao đổi, đề xuất chỉ tiêu phù hợp và giải pháp hỗ trợ. Cách làm này:",
+    "options": [
+      "A. Sai, vì GVCN không có quyền đề xuất",
+      "B. Sai, vì làm giảm thành tích trường",
+      "C. Đúng, vừa đảm bảo yêu cầu chung vừa phù hợp khả năng lớp, tránh gây áp lực và chạy theo thành tích",
+      "D. Sai, vì phải thực hiện đúng chỉ tiêu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Khi thực hiện chức năng cầu nối (đại diện nhà trường và đại diện HS), GVCN cần tìm giải pháp vừa đảm bảo yêu cầu chung vừa phù hợp điều kiện, khả năng lớp, tránh gây áp lực và bệnh chạy theo thành tích.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-157",
+    "type": "xu-ly-tinh-huong",
+    "question": "Lớp có nhiều HS yếu môn Toán; GVCN chủ động gặp GV Toán, cùng phân tích nguyên nhân, thống nhất biện pháp và cùng liên hệ phụ huynh. Trong phối hợp này, GVCN đóng vai trò:",
+    "options": [
+      "A. Người đứng ngoài",
+      "B. Hạt nhân tập hợp các GV bộ môn, thống nhất tác động sư phạm",
+      "C. Người thay GV Toán dạy",
+      "D. Người giám sát GV Toán"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong phối hợp với GV bộ môn, GVCN đóng vai trò hạt nhân tập hợp các GV bộ môn, thống nhất yêu cầu và biện pháp tác động sư phạm, cùng liên kết với gia đình hỗ trợ HS gặp khó khăn.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-158",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu chủ yếu của việc GVCN phối hợp với cha mẹ học sinh là:",
+    "options": [
+      "A. Thống nhất yêu cầu, nội dung, biện pháp giữa các lực lượng giáo dục",
+      "B. Chuyển trách nhiệm giáo dục cho gia đình",
+      "C. Thu các khoản đóng góp",
+      "D. Thông báo điểm số"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mục tiêu chủ yếu của phối hợp giữa GVCN với cha mẹ HS là đạt tới sự thống nhất về mục tiêu, yêu cầu, nội dung và biện pháp giáo dục giữa nhà trường và gia đình để tạo sức mạnh tổng hợp.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-c4-159",
+    "type": "ly-thuyet",
+    "question": "Khi tìm hiểu học sinh, GVCN cần tránh:",
+    "options": [
+      "A. Phối hợp nhiều cách thức",
+      "B. Hời hợt, chủ quan, thiên vị, cảm tính trong đánh giá",
+      "C. Ghi chép, lưu giữ thông tin",
+      "D. Phân tích nguyên nhân hiện trạng"
+    ],
+    "correctAnswer": 1,
+    "explanation": "GVCN phải phối hợp nhiều cách thức, ghi chép, phân tích nguyên nhân để có “bức tranh chung” có hệ thống và rút ra kết luận khách quan, khoa học; tránh hời hợt, chủ quan, thiên vị, cảm tính.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-c4-160",
+    "type": "xu-ly-tinh-huong",
+    "question": "Thầy GVCN tự điều hành mọi buổi sinh hoạt lớp, tự phân công trực nhật, cán bộ lớp chỉ ngồi nghe. Thầy đang thực hiện SAI chức năng nào?",
+    "options": [
+      "A. Cầu nối với lực lượng trong trường",
+      "B. Phối hợp lực lượng ngoài trường",
+      "C. Quản lí – giáo dục toàn diện",
+      "D. Cố vấn cho hoạt động tự quản của tập thể HS (đang làm thay HS)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chức năng cố vấn cho hoạt động tự quản quy định GVCN chỉ định hướng, hướng dẫn, hỗ trợ chứ không trực tiếp điều hành mọi công việc của lớp và không làm thay học sinh.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-c4-161",
+    "type": "xu-ly-tinh-huong",
+    "question": "Cô A làm GVCN lớp 10A1 nhưng hay nói lớn tiếng, giọng đe doạ với học sinh vì vốn không muốn nhận lớp. Cô cần rèn luyện điều gì trước tiên?",
+    "options": [
+      "A. Kĩ năng sử dụng CNTT",
+      "B. Kĩ năng giao tiếp, ứng xử sư phạm",
+      "C. Khả năng hoạch định chính sách giáo dục",
+      "D. Khả năng soạn đề kiểm tra"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Để xây dựng môi trường tâm lí – xã hội an toàn và làm tốt công tác chủ nhiệm, GVCN cần có tình yêu thương HS cùng năng lực giao tiếp, ứng xử sư phạm nhẹ nhàng, khéo léo, thuyết phục thay vì quát mắng, đe doạ.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-c4-162",
+    "type": "ly-thuyet",
+    "question": "Theo Điều lệ trường THCS, THPT (2020), GVCN tổ chức các hoạt động dạy học, giáo dục theo:",
+    "options": [
+      "A. Kế hoạch của Đoàn trường",
+      "B. Kế hoạch của Sở GD&ĐT",
+      "C. Kế hoạch giáo dục của nhà trường và kế hoạch giáo dục của tổ chuyên môn",
+      "D. Ý kiến của cha mẹ học sinh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo nhiệm vụ a) trong Điều lệ trường THCS, THPT (2020), GVCN tổ chức các hoạt động dạy học, giáo dục theo kế hoạch giáo dục của nhà trường và kế hoạch giáo dục của tổ chuyên môn.",
+    "ref": "Mục 4.1.2"
+  },
+  {
+    "id": "gdh-c4-163",
+    "type": "ly-thuyet",
+    "question": "Kế hoạch giáo dục có ý nghĩa nào sau đây đối với GVCN?",
+    "options": [
+      "A. Vạch phương hướng phát triển của tập thể; giúp chủ động, tiết kiệm thời gian; huy động sức mạnh tổng hợp",
+      "B. Thay thế việc tìm hiểu HS",
+      "C. Không có ý nghĩa thực tế",
+      "D. Chỉ để nộp cho hiệu trưởng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kế hoạch giáo dục vạch phương hướng phát triển tập thể, bảo đảm hoạt động thống nhất hiệu quả, giúp GVCN và HS chủ động tiết kiệm thời gian công sức, đồng thời huy động sức mạnh tổng hợp các lực lượng GD.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-c4-164",
+    "type": "ly-thuyet",
+    "question": "Chương trình HĐTN được xây dựng theo các mạch nội dung:",
+    "options": [
+      "A. Ngẫu nhiên",
+      "B. Từ đơn giản ở lớp đầu cấp đến nâng cao, mở rộng dần ở lớp cuối cấp",
+      "C. Từ khó đến dễ",
+      "D. Giống nhau ở mọi lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục 4.2.4 nêu rõ: Chương trình HĐTN (tiểu học) và HĐTN, hướng nghiệp (THCS, THPT) là chương trình bắt buộc xây dựng theo các mạch nội dung từ đơn giản ở lớp đầu cấp đến nâng cao, mở rộng dần ở lớp cuối cấp.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-165",
+    "type": "ly-thuyet",
+    "question": "Theo Điều lệ trường THCS, THPT (2020), GVCN chịu sự kiểm tra, đánh giá của:",
+    "options": [
+      "A. Đoàn trường",
+      "B. Ban đại diện cha mẹ học sinh",
+      "C. Hiệu trưởng và các cấp quản lí giáo dục",
+      "D. Tổ trưởng chuyên môn"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo nhiệm vụ d) của GVCN trong Điều lệ trường THCS, THPT (2020), GVCN thực hiện nhiệm vụ do hiệu trưởng phân công và chịu sự kiểm tra, đánh giá của hiệu trưởng và các cấp quản lí giáo dục.",
+    "ref": "Mục 4.1.2"
+  },
+  {
+    "id": "gdh-c4-166",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một GVCN thường quát mắng, doạ nạt khiến học sinh căng thẳng, sợ hãi. Theo giáo trình, GVCN đã làm tổn hại:",
+    "options": [
+      "A. Môi trường tâm lí – xã hội lớp học an toàn",
+      "B. Kế hoạch chủ nhiệm",
+      "C. Đội ngũ cán bộ lớp",
+      "D. Môi trường vật chất lớp học"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Môi trường tâm lí – xã hội lớp học an toàn đòi hỏi bầu không khí vui tươi, thân thiện, GV nhẹ nhàng, ân cần, yêu thương và không chửi bới, mắng, đánh phạt HS.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-c4-167",
+    "type": "ly-thuyet",
+    "question": "Theo giáo trình, phân công rõ chức năng, nhiệm vụ của cán bộ lớp nhằm tránh:",
+    "options": [
+      "A. Sự sáng tạo",
+      "B. Sự hợp tác",
+      "C. Sự chủ động của HS",
+      "D. Tình trạng ôm đồm, giẫm chân nhau hoặc né tránh công việc"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Quy định rõ chức năng, nhiệm vụ từng vị trí cán bộ lớp giúp các em ý thức rõ vai trò, nhiệm vụ, quyền hạn để chủ động trong công việc, tránh tình trạng ôm đồm, giẫm chân nhau hoặc né tránh công việc.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-168",
+    "type": "ly-thuyet",
+    "question": "Theo Điều lệ trường tiểu học (2020), nhiệm vụ nào sau đây là nhiệm vụ cụ thể của giáo viên chủ nhiệm cấp tiểu học?",
+    "options": [
+      "A. Phê duyệt kế hoạch năm học của tổ chuyên môn",
+      "B. Tổng hợp nhận xét, đánh giá HS cuối kì I và cuối năm; hướng dẫn HS bình bầu khen thưởng; lập danh sách đề nghị ở lại lớp; hoàn chỉnh ghi học bạ",
+      "C. Tổ chức tuyển sinh đầu cấp",
+      "D. Ban hành quy chế đánh giá học sinh cấp trường"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định tại nhiệm vụ c) của GVCN tiểu học: phối hợp cha mẹ HS và các lực lượng GD; tổng hợp nhận xét, đánh giá cuối kì I và cuối năm; hướng dẫn bình bầu khen thưởng; lập danh sách đề nghị ở lại lớp; hoàn chỉnh ghi học bạ.",
+    "ref": "Mục 4.1.2"
+  },
+  {
+    "id": "gdh-c4-169",
+    "type": "ly-thuyet",
+    "question": "Các yếu tố của tập thể học sinh có tác dụng là phương tiện giáo dục, quy định, kiểm soát và điều chỉnh hành vi của HS bao gồm:",
+    "options": [
+      "A. Chỉ điểm số và xếp hạng thi đua",
+      "B. Truyền thống tập thể, dư luận tập thể, hệ thống viễn cảnh, kỉ luật tập thể, đội ngũ cán bộ lớp, phần tử tích cực và vai trò lãnh đạo sư phạm của GVCN",
+      "C. Cơ sở vật chất phòng học và trang thiết bị dạy học",
+      "D. Quy chế thi cử và học bạ của học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục 4.2.3 liệt kê đầy đủ 7 yếu tố của tập thể đóng vai trò phương tiện giáo dục: truyền thống tập thể, dư luận tập thể, hệ thống viễn cảnh tập thể, kỉ luật tập thể, đội ngũ cán bộ lớp, các phần tử tích cực và vai trò lãnh đạo sư phạm của GVCN.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-170",
+    "type": "ly-thuyet",
+    "question": "Trong đội ngũ cán bộ lớp, chức danh nào chịu trách nhiệm theo dõi tình hình học tập của lớp, đề xuất và tổ chức các hoạt động xây dựng thái độ học tập tích cực?",
+    "options": [
+      "A. Lớp trưởng",
+      "B. Lớp phó học tập",
+      "C. Lớp phó phong trào",
+      "D. Lớp phó kỉ luật"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lớp phó học tập có nhiệm vụ theo dõi tình hình học tập của lớp, đề xuất và tổ chức các hoạt động xây dựng tinh thần, thái độ học tập tích cực và nâng cao chất lượng học tập của HS (có các cán sự bộ môn hỗ trợ).",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-c4-171",
+    "type": "ly-thuyet",
+    "question": "Theo Mục 4.2.4, nội quy và yêu cầu học tập thống nhất giữa nhà trường, GVCN, GV bộ môn và HS hướng vào những vấn đề nào?",
+    "options": [
+      "A. Chỉ quy định về đồng phục và trực nhật",
+      "B. Chuyên cần; tinh thần thái độ học tập; tổ chức học tập; chuẩn bị, bảo vệ đồ dùng học tập; quy định khen thưởng, kỉ luật thực hiện nội quy học tập",
+      "C. Chỉ mức đóng góp quỹ lớp và hoạt động văn nghệ",
+      "D. Chỉ tiêu điểm kiểm tra cuối kì của từng môn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục 4.2.4 nêu 5 vấn đề cốt lõi của nội quy, yêu cầu học tập: chuyên cần; tinh thần thái độ học tập; tổ chức học tập; sử dụng, bảo vệ và chuẩn bị đồ dùng học tập; quy định khen thưởng, kỉ luật thực hiện nội quy học tập.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-c4-172",
+    "type": "xu-ly-tinh-huong",
+    "question": "Trong giờ học, một số học sinh trung bình – yếu tỏ ra sao nhãng, không làm bài và bắt đầu nói chuyện riêng vì bài tập quá khó so với trình độ. Theo Mục 4.2.4, điều này cho thấy:",
+    "options": [
+      "A. Học sinh cố tình chống đối giáo viên",
+      "B. Khi HS được giao nhiệm vụ quá khó, không phù hợp tầm hiểu biết sẽ dễ sao nhãng nhiệm vụ và dẫn tới vi phạm kỉ luật",
+      "C. Cần phạt nghiêm khắc ngay cả lớp",
+      "D. Cần bỏ qua không giao bài tập cho nhóm HS này"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục 4.2.4 chỉ ra: đề ra nhiệm vụ học tập phù hợp là yếu tố thúc đẩy tính tích cực; nếu nhiệm vụ quá khó và không phù hợp tầm hiểu biết thì HS sẽ sao nhãng nhiệm vụ và dẫn tới vi phạm kỉ luật.",
+    "ref": "Mục 4.2.4"
   }
 ]

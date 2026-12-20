@@ -4,8 +4,13 @@
     "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #1",
     "subject": "Giáo dục học",
     "tag": "Chương 1",
-    "duration": 35,
+    "duration": 50,
     "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+    ],
+    "examSize": 50,
     "file": "data/giao-duc-hoc/chuong-1.json"
   },
   {
@@ -13,8 +18,13 @@
     "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #2",
     "subject": "Giáo dục học",
     "tag": "Chương 2",
-    "duration": 35,
+    "duration": 50,
     "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+    ],
+    "examSize": 50,
     "file": "data/giao-duc-hoc/chuong-2.json"
   },
   {
@@ -22,9 +32,76 @@
     "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #3",
     "subject": "Giáo dục học",
     "tag": "Chương 3",
-    "duration": 35,
+    "duration": 50,
     "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+    ],
+    "examSize": 50,
     "file": "data/giao-duc-hoc/chuong-3.json"
+  },
+  {
+    "id": "gdh-c4",
+    "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #4",
+    "subject": "Giáo dục học",
+    "tag": "Chương 4",
+    "duration": 50,
+    "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+    ],
+    "examSize": 50,
+    "file": "data/giao-duc-hoc/chuong-4.json"
+  },
+  {
+    "id": "gdh-c5",
+    "title": "Trắc nghiệm ôn tập môn Giáo dục học - Chương #5",
+    "subject": "Giáo dục học",
+    "tag": "Chương 5",
+    "duration": 50,
+    "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+    ],
+    "examSize": 50,
+    "file": "data/giao-duc-hoc/chuong-5.json"
+  },
+
+  {
+    "id": "gdh-random",
+    "title": "Đề thi tổng hợp - Trộn ngẫu nhiên 3 đề",
+    "subject": "Giáo dục học",
+    "tag": "Tổng hợp ngẫu nhiên",
+    "duration": 50,
+    "mode": "random",
+    "modes": [
+      "exam"
+    ],
+    "sources": [
+      {
+        "file": "data/giao-duc-hoc/chuong-1.json",
+        "count": 8
+      },
+      {
+        "file": "data/giao-duc-hoc/chuong-2.json",
+        "count": 10
+      },
+      {
+        "file": "data/giao-duc-hoc/chuong-3.json",
+        "count": 12
+      },
+      {
+        "file": "data/giao-duc-hoc/chuong-4.json",
+        "count": 10
+      },
+      {
+        "file": "data/giao-duc-hoc/chuong-5.json",
+        "count": 10
+      }
+    ]
   },
   {
     "id": "gdh-de-1",
@@ -33,6 +110,10 @@
     "tag": "Đề 1",
     "duration": 50,
     "mode": "single",
+    "modes": [
+      "exam"
+    ],
+    "examSize": 50,
     "file": "data/giao-duc-hoc/exams/de-1.json"
   },
   {
@@ -42,6 +123,10 @@
     "tag": "Đề 2",
     "duration": 50,
     "mode": "single",
+    "modes": [
+      "exam"
+    ],
+    "examSize": 50,
     "file": "data/giao-duc-hoc/exams/de-2.json"
   },
   {
@@ -51,19 +136,10 @@
     "tag": "Đề 3",
     "duration": 50,
     "mode": "single",
+    "modes": [
+      "exam"
+    ],
+    "examSize": 50,
     "file": "data/giao-duc-hoc/exams/de-3.json"
-  },
-  {
-    "id": "gdh-random",
-    "title": "Đề thi tổng hợp - Trộn ngẫu nhiên 3 chương",
-    "subject": "Giáo dục học",
-    "tag": "Tổng hợp ngẫu nhiên",
-    "duration": 50,
-    "mode": "random",
-    "sources": [
-      { "file": "data/giao-duc-hoc/exams/de-1.json", "count": 20 },
-      { "file": "data/giao-duc-hoc/exams/de-2.json", "count": 20 },
-      { "file": "data/giao-duc-hoc/exams/de-3.json", "count": 10 }
-    ]
   }
 ]

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lý thuyết Giáo dục học - TracNghiemVui</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <style>
+        .th-list li::marker {
+            color: #22c55e;
+        }
+
+        .th-sub {
+            color: #16a34a;
+        }
+
+        .dark .th-sub {
+            color: #4ade80;
+        }
+
+        .chap-tab {
+            padding: .45rem 1rem;
+            border-radius: 9999px;
+            border: 1px solid #d1d5db;
+            font-weight: 600;
+            font-size: .875rem;
+            color: #4b5563;
+            background: #fff;
+            white-space: nowrap;
+        }
+
+        .chap-tab.active {
+            background: #22c55e;
+            border-color: #16a34a;
+            color: #fff;
+        }
+
+        .dark .chap-tab {
+            background: #1e293b;
+            border-color: #475569;
+            color: #cbd5e1;
+        }
+
+        .dark .chap-tab.active {
+            background: #22c55e;
+            border-color: #16a34a;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 flex flex-col min-h-screen">
+
+    <nav class="bg-slate-800 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-6">
+                    <a href="index.html"><span class="font-bold text-xl tracking-tight text-white">TracNghiem<span
+                                class="text-green-400">Vui</span></span></a>
+                    <div class="hidden md:flex space-x-4 text-sm font-medium">
+                        <a href="index.html" class="hover:text-green-400 transition">Trang chủ</a>
+                        <a href="theory.html" class="text-green-400 transition">Lý thuyết</a>
+                        <a href="leaderboard.html" class="hover:text-green-400 transition">Bảng xếp hạng</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <!-- NÚT AUDIO: nhảy sang YouTube -->
+                    <a id="audio-btn" href="#" target="_blank" rel="noopener"
+                        class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors">🎧
+                        Audio</a>
+                    <button id="theme-toggle" class="icon-btn" aria-label="Đổi giao diện sáng/tối"></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+        <div class="mb-5 border-b border-gray-200 pb-4">
+            <h1 class="text-2xl sm:text-3xl font-bold text-gray-900">Lý thuyết Giáo dục học</h1>
+            <p class="text-sm text-gray-500 mt-1">Tóm tắt kết hợp nội dung Giáo trình Giáo dục học (ĐHSP TP.HCM). Khi
+                cần chính xác từng chữ, hãy đối chiếu giáo trình gốc.</p>
+        </div>
+
+        <div id="chap-tabs" class="flex gap-2 overflow-x-auto pb-3 mb-4"></div>
+        <div id="chap" class="space-y-5"></div>
+    </main>
+
+    <footer class="bg-[#1e293b] text-center pt-8 pb-6 mt-12 border-t border-slate-700">
+        <span class="font-bold text-[28px] tracking-tight text-white block mb-4">TracNghiem<span
+                class="text-[#22c55e]">Vui</span></span>
+        <p class="text-[15px] text-gray-400">Chúc mọi người thi tốt. Chúc Vux thi tốt!</p>
+    </footer>
+
+    <script>
+        /* ĐỔI LINK YOUTUBE CỦA BẠN Ở ĐÂY */
+        const YOUTUBE_URL = "https://www.youtube.com/@ten-kenh-cua-ban";
+        document.getElementById('audio-btn').href = YOUTUBE_URL;
+
+        const tip = t => ({ tip: t });
+        const CH = [
+            {
+                n: 1, title: "Hoạt động sư phạm và nhân cách người giáo viên phổ thông",
+                s: [
+                    ["1.1. Hoạt động sư phạm của giáo viên", [
+                        "<b>Vai trò với xã hội:</b> lực lượng trực tiếp giáo dục, đào tạo thế hệ trẻ; là “dấu nối” giữa nền văn hoá xã hội và việc tái sản xuất văn hoá ở thế hệ trẻ; “kĩ sư thiết kế tâm hồn”.",
+                        "<b>Trong nhà trường:</b> GV giữ vai trò <b>chủ đạo</b> (định hướng, tổ chức, hướng dẫn, kích thích, tư vấn, đánh giá, điều chỉnh). “Lấy người học làm trung tâm” không phủ nhận vai trò này.",
+                        "<b>Nhiệm vụ, quyền (Luật GD 2019, Điều lệ trường 2020):</b> giáo dục, giảng dạy theo mục tiêu, nguyên lí; làm gương; giữ gìn phẩm chất, uy tín; đối xử công bằng; được tự chủ chuyên môn, đào tạo bồi dưỡng, hợp đồng thỉnh giảng (có đồng ý bằng văn bản của hiệu trưởng), được bảo vệ nhân phẩm, danh dự, thân thể, nghỉ hè.",
+                        "<b>5 đặc điểm:</b> (1) <b>Mục đích</b>: hình thành, phát triển toàn diện nhân cách, “sáng tạo ra con người”. (2) <b>Đối tượng</b>: người học là chủ thể năng động, sáng tạo, chịu nhiều tác động. (3) <b>Công cụ</b>: tri thức, kĩ năng, hoạt động, phương tiện; <b>nhân cách GV là công cụ quan trọng nhất</b>. (4) <b>Sản phẩm</b>: nhân cách toàn diện của người học, lao động sản xuất “phi vật chất”, khó đánh giá, lâu dài. (5) <b>Môi trường, điều kiện</b>: môi trường được lựa chọn, có mục đích sư phạm.",
+                        tip("Hoạt động sư phạm vừa mang tính <b>khoa học</b>, vừa mang tính <b>nghệ thuật</b> cao. Tác động sư phạm chỉ hiệu quả khi phát huy tính tích cực của người học và có sự thống nhất giữa giáo dục với tự giáo dục.")
+                    ]],
+                    ["1.2. Nhân cách người giáo viên phổ thông", [
+                        "<b>Luật GD 2019, Điều 67:</b> phẩm chất, tư tưởng, đạo đức tốt; đạt chuẩn nghề nghiệp; có kĩ năng cập nhật, nâng cao chuyên môn, nghiệp vụ; đủ sức khoẻ.",
+                        "<b>Phẩm chất nghề nghiệp:</b> thế giới quan khoa học, lập trường chính trị vững vàng; tình cảm trong sáng (yêu người, yêu nghề, yêu thương học sinh); phẩm chất đặc thù (gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học).",
+                        "<b>5 nhóm năng lực nghề nghiệp:</b> tìm hiểu học sinh; tổ chức dạy học và giáo dục; nghiên cứu khoa học sư phạm ứng dụng; hoạt động xã hội (phối hợp lực lượng, giao tiếp, tham vấn, xử lí tình huống giáo dục); tự học, tự bồi dưỡng.",
+                        "<b>Chuẩn nghề nghiệp (TT 20/2018/TT-BGDĐT): 5 tiêu chuẩn, 15 tiêu chí</b> — phẩm chất nhà giáo (2 tiêu chí); phát triển chuyên môn, nghiệp vụ (5); xây dựng môi trường giáo dục (3); phát triển quan hệ nhà trường – gia đình – xã hội (3); sử dụng ngoại ngữ/tiếng dân tộc, ứng dụng CNTT, thiết bị công nghệ (2).",
+                        "<b>Trình độ chuẩn (Điều lệ 2020):</b> cử nhân ngành đào tạo GV trung học, hoặc cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm.",
+                        "<b>Phát triển nghề nghiệp:</b> yêu cầu, nhiệm vụ <b>bắt buộc suốt đời nghề</b>, gồm hoạt động chính thức và không chính thức (OECD, 2009). Hình thức: tự định hướng, tự bồi dưỡng; sinh hoạt tổ/nhóm chuyên môn (nghiên cứu bài học, cộng đồng học tập); bồi dưỡng, tập huấn thường xuyên; kết nối, hợp tác, hỗ trợ đồng nghiệp; ứng dụng CNTT, học liệu số."
+                    ]]
+                ]
+            },
+            {
+                n: 2, title: "Giáo dục học: những vấn đề chung",
+                s: [
+                    ["2.1. Giáo dục là một hiện tượng xã hội đặc biệt", [
+                        "<b>Bản chất:</b> sự truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội của các thế hệ loài người; một kiểu “di truyền xã hội”. Chức năng trọng yếu: hình thành, phát triển nhân cách con người. Giáo dục chỉ có ở xã hội loài người.",
+                        "<b>4 tính chất:</b> phổ biến và vĩnh hằng; nhân văn; xã hội – lịch sử (có 5 nền giáo dục: công xã nguyên thuỷ, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa; không sao chép nguyên mô hình nước khác); giai cấp.",
+                        "<b>Vai trò với xã hội (3 chức năng):</b> kinh tế – sản xuất (đào tạo nhân lực, tái sản xuất sức lao động xã hội; giáo dục là động lực, phải đi trước); chính trị – tư tưởng; văn hoá – xã hội (nâng cao dân trí). Đại hội VII (1991): giáo dục là “quốc sách hàng đầu”.",
+                        "<b>Vai trò với cá nhân:</b> thuyết tiền định (di truyền quyết định) và thuyết duy cảm (môi trường quyết định, trẻ là “tờ giấy trắng”) đều sai lầm vì tuyệt đối hoá một yếu tố. Quan điểm duy vật biện chứng: giáo dục giữ vai trò <b>chủ đạo</b>, không vạn năng; di truyền là tiền đề, môi trường là điều kiện, hoạt động cá nhân là yếu tố quyết định trực tiếp.",
+                        tip("Bẫy: “lịch sử – xã hội” là <b>tính chất</b>; “kinh tế – sản xuất, chính trị – tư tưởng, văn hoá – xã hội” là <b>chức năng</b>. Giáo dục chủ đạo nhưng <b>không phải yếu tố quyết định</b>.")
+                    ]],
+                    ["2.2. Giáo dục học – khoa học về giáo dục con người", [
+                        "<b>Hình thành:</b> tách khỏi Triết học thành khoa học độc lập vào đầu thế kỉ XVII, gắn với <b>J. A. Cômenxki</b> (1592–1670) và “Phép giảng dạy vĩ đại”; hình thức dạy học theo lớp – bài dùng đến nay, hơn 350 năm. Giữa thế kỉ XIX, học thuyết Mác – Lênin cho Giáo dục học cơ sở phương pháp luận đúng đắn.",
+                        "<b>Đối tượng:</b> hoạt động giáo dục tổng thể (nghĩa rộng) gồm dạy học và hoạt động giáo dục theo nghĩa hẹp. Đối tượng của <i>giáo dục</i> là con người; đối tượng của <i>Giáo dục học</i> là hoạt động giáo dục.",
+                        "<b>Thành tố của hoạt động giáo dục:</b> chủ thể (nhà giáo dục, giữ vai trò chủ đạo) · đối tượng (người được giáo dục, đồng thời là chủ thể tự giáo dục) · <b>mục đích</b> (quan trọng nhất, định hướng) · nội dung · hình thức, phương pháp, phương tiện · kết quả · môi trường, điều kiện. Một thành tố thay đổi thì các thành tố khác thay đổi theo.",
+                        "<b>Phương pháp nghiên cứu (3 nhóm):</b> lí luận (phân tích, tổng hợp, phân loại, hệ thống hoá); thực tiễn (quan sát, điều tra, nghiên cứu sản phẩm hoạt động, tổng kết kinh nghiệm, lấy ý kiến chuyên gia, thực nghiệm sư phạm); thống kê toán học."
+                    ]],
+                    ["2.3. Mục đích và nguyên lí giáo dục", [
+                        "<b>Mục đích giáo dục:</b> mô hình nhân cách người được giáo dục, đáp ứng yêu cầu xã hội trong một giai đoạn lịch sử cụ thể. Vĩ mô là mục đích tổng quát; vi mô là mục tiêu giáo dục của từng bậc, cấp học.",
+                        "<b>Luật GD 2019:</b> “nâng cao dân trí, <b>đào tạo</b> nhân lực, bồi dưỡng nhân tài”. Dân trí đo bằng số năm học trung bình; nhân tài có cấu trúc 4 tầng: khiếu → năng lực → tài năng → thiên tài.",
+                        "<b>Cá nhân (CT GDPT 2018):</b> 5 phẩm chất chủ yếu (yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm); 3 năng lực chung cốt lõi (tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo).",
+                        "<b>GDPT (Điều 28 Luật GD 2019):</b> tiểu học 5 năm (lớp 1–5, vào học 6 tuổi); THCS 4 năm (lớp 6–9, 11 tuổi); THPT 3 năm (lớp 10–12, 15 tuổi). THCS thuộc giai đoạn giáo dục cơ bản; THPT là giai đoạn giáo dục định hướng nghề nghiệp.",
+                        "<b>Nguyên lí giáo dục (Luật GD 2019, 3 nguyên lí):</b> (1) <b>học đi đôi với hành</b>; (2) <b>lí luận gắn liền với thực tiễn</b> (thực tiễn không có lí luận là thực tiễn mù quáng, lí luận không liên hệ thực tiễn là lí luận suông; thực tiễn giữ vai trò quyết định); (3) <b>giáo dục nhà trường kết hợp với giáo dục gia đình và xã hội</b> (nhà trường giữ vai trò chủ đạo)."
+                    ]]
+                ]
+            },
+            {
+                n: 3, title: "Giáo dục phổ thông và hoạt động giáo dục ở nhà trường phổ thông",
+                s: [
+                    ["3.1. Khái quát về giáo dục phổ thông Việt Nam", [
+                        "<b>Hệ thống giáo dục quốc dân:</b> gồm giáo dục chính quy và giáo dục thường xuyên (Điều 4 Luật GD 2019); các cấp học: mầm non, phổ thông, giáo dục nghề nghiệp, giáo dục đại học.",
+                        "<b>Văn bản cần nhớ:</b> Nghị quyết 29-NQ/TW (4/11/2013) đổi mới căn bản, toàn diện GD&amp;ĐT; Quyết định 1981/QĐ-TTg (2016) khung cơ cấu hệ thống GD quốc dân; Nghị quyết 88/2014/QH13 đổi mới chương trình, SGK, chuyển từ nặng truyền thụ kiến thức sang phát triển phẩm chất và năng lực.",
+                        "<b>Chương trình GDPT:</b> do <b>Bộ trưởng Bộ GD&amp;ĐT</b> ban hành (Khoản 3, Điều 29), gồm chương trình tổng thể, chương trình môn học và hoạt động giáo dục. CT 2018 ban hành theo <b>TT 32/2018/TT-BGDĐT</b>; khái niệm chương trình theo TT 14/2017/TT-BGDĐT.",
+                        "<b>Kế hoạch giáo dục:</b> 2 giai đoạn: giáo dục cơ bản (đến hết lớp 9) và giáo dục định hướng nghề nghiệp (lớp 10–12); khoảng <b>35 tuần/năm</b>; học 1 hoặc 2 buổi/ngày.",
+                        "<b>Cơ cấu nhà trường (Điều lệ 2020):</b> hiệu trưởng chịu trách nhiệm cao nhất; <b>hội đồng trường</b> 9–13 người; tổ chuyên môn gồm 1 tổ trưởng, 1–2 tổ phó do hiệu trưởng bổ nhiệm; tổ văn phòng sinh hoạt 2 tuần/lần; hội đồng thi đua khen thưởng lập đầu năm, hội đồng kỉ luật lập theo vụ việc (hiệu trưởng làm chủ tịch); sĩ số lớp tối đa <b>45 HS</b>; lớp trưởng, lớp phó do tập thể bầu đầu mỗi học kì, mỗi em không quá 2 học kì trong một cấp học."
+                    ]],
+                    ["3.2. Những vấn đề chung của hoạt động giáo dục", [
+                        "<b>Khái niệm:</b> sự tương tác biện chứng giữa hoạt động <b>chủ đạo</b> của nhà giáo dục và hoạt động <b>tự giác, tích cực, chủ động</b> của học sinh, nhằm phát triển toàn diện phẩm chất, năng lực. Bản chất: chuyển hoá yêu cầu khách quan của xã hội thành nhu cầu chủ quan của học sinh; có tính hai mặt (HS vừa là đối tượng vừa là chủ thể).",
+                        "<b>4 đặc điểm:</b> (1) tính mục đích; (2) tính phức tạp, lâu dài, liên tục (chịu tác động của 3 môi trường gia đình – nhà trường – xã hội; có khi phải giáo dục lại); (3) tính cá biệt (tránh rập khuôn, máy móc); (4) hoạt động tổng thể: thống nhất dạy học, giáo dục, trải nghiệm và tự giáo dục.",
+                        "<b>6 nguyên tắc:</b> (1) đảm bảo tính mục đích; (2) gắn với thực tiễn đời sống, phối hợp nhà trường, gia đình, xã hội; (3) giáo dục trong tập thể và bằng tập thể; (4) tôn trọng nhân cách kết hợp yêu cầu hợp lí (“càng tôn trọng nhân cách học sinh bao nhiêu, càng phải đưa ra những yêu cầu hợp lí bấy nhiêu”); (5) phù hợp đặc điểm lứa tuổi và đặc điểm cá nhân; (6) tính hệ thống, liên tục (nâng dần yêu cầu theo kiểu vòng xoáy – đồng tâm).",
+                        tip("Tình huống thầy nêu: HS vi phạm, GV không nên gọi tên trực tiếp mà nhắc nhở qua tập thể để cả lớp rút kinh nghiệm — vận dụng nguyên tắc <b>giáo dục trong tập thể và bằng tập thể</b>.")
+                    ]],
+                    ["3.3. Cấu trúc thành tố của hoạt động giáo dục", [
+                        "<b>Mục tiêu:</b> phẩm chất và năng lực (CT 2018) — 5 phẩm chất chủ yếu; 3 năng lực chung (hình thành qua tất cả môn học); 7 năng lực đặc thù (ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, thể chất — hình thành chủ yếu qua một số môn).",
+                        "<b>Nội dung:</b> giai đoạn cơ bản (đến lớp 9) giáo dục toàn diện, tích hợp; lớp 10–12 giáo dục phân hoá. THPT: môn bắt buộc (Ngữ văn, Toán, Ngoại ngữ 1, Lịch sử, GDTC, GDQP&amp;AN, HĐTN–HN, nội dung địa phương); HS chọn <b>4 môn</b> và <b>3 cụm chuyên đề</b> (mỗi chuyên đề 10 hoặc 15 tiết, mỗi cụm 35 tiết/năm).",
+                        "<b>Phương pháp (3 nhóm):</b> (1) dùng ngôn ngữ: thuyết trình – giảng giải, đàm thoại; (2) khám phá, thực hành, trải nghiệm: giải quyết vấn đề (4 bước), thực hành, hợp tác nhóm, dự án; (3) kích thích và điều chỉnh hoạt động: thi đua (3 giai đoạn: phát động, tiến hành, tổng kết), khen thưởng, trách phạt.",
+                        "<b>Lưu ý:</b> “nêu gương”, “luyện tập, rèn luyện” là cách chia của sách cũ, không thuộc 3 nhóm trên. Khen thưởng cần công bằng, kịp thời; trách phạt phải tôn trọng nhân cách, không phạt cả tập thể, không phạt thường xuyên. Không có phương pháp nào vạn năng.",
+                        "<b>Đánh giá:</b> TT 22/2021/TT-BGDĐT; kết hợp định tính và định lượng, thường xuyên và định kì; đánh giá thường xuyên do GV là quan trọng nhất. <b>Điều kiện:</b> tổ chức, quản lí nhà trường; đội ngũ (100% GV đạt chuẩn trở lên); kinh phí, cơ sở vật chất; xã hội hoá giáo dục.",
+                        "<b>Xử lí tình huống giáo dục — 5 bước:</b> (1) phân tích dữ kiện, xác định dữ kiện chủ yếu; (2) biểu đạt vấn đề cần giải quyết; (3) nêu giả thuyết các phương án, chọn phương án tối ưu; (4) chứng minh giả thuyết bằng tri thức tâm lí học, giáo dục học; (5) rút ra kết luận sư phạm."
+                    ]]
+                ]
+            },
+            {
+                n: 4, title: "Công tác giáo viên chủ nhiệm lớp",
+                s: [
+                    ["4.1. Chức năng, nhiệm vụ của GVCN", [
+                        "<b>GVCN</b> là GV có năng lực, uy tín, kinh nghiệm, do <b>hiệu trưởng lựa chọn</b> để giao nhiệm vụ quản lí và giáo dục HS một lớp; thay mặt hiệu trưởng quản lí lớp.",
+                        "<b>4 chức năng:</b> (1) quản lí – giáo dục toàn diện HS một lớp; (2) <b>cố vấn</b> cho hoạt động tự quản của tập thể HS (định hướng, hướng dẫn, hỗ trợ; không làm thay, không “khoán trắng”; xây dựng tổ chức tự quản có năng lực, phát huy sức mạnh tự quản); (3) “<b>cầu nối</b>” giữa tập thể HS với các lực lượng giáo dục trong trường (Ban giám hiệu, GV bộ môn, Đoàn – Đội; giám thị, bảo vệ, thư viện, y tế); (4) tổ chức phối hợp các lực lượng ngoài nhà trường (gia đình, đoàn thể xã hội, cộng đồng dân cư), trong đó nhà trường phải đi trước.",
+                        "<b>Nhiệm vụ (Điều lệ 2020):</b> tổ chức hoạt động dạy học, giáo dục theo kế hoạch; trau dồi đạo đức, làm gương, thương yêu, đối xử công bằng, tôn trọng nhân cách HS; học tập, rèn luyện nâng cao trình độ, tham gia phổ cập giáo dục THCS; thực hiện quy định pháp luật, quyết định của hiệu trưởng; phối hợp với Đội Thiếu niên, Đoàn Thanh niên, gia đình HS và các tổ chức xã hội.",
+                        tip("Học nguyên văn các nhiệm vụ. Chữ hay bị gài: “nêu cao tinh thần <u>trách nhiệm</u>” (không phải “xung kích”); “tôn trọng <u>nhân cách</u> của học sinh”; phổ cập giáo dục <u>trung học cơ sở</u>; theo kế hoạch của <u>nhà trường</u> và của <u>tổ chuyên môn</u>.")
+                    ]],
+                    ["4.2. Nội dung và phương pháp công tác chủ nhiệm (7 nội dung)", [
+                        "<b>7 nội dung:</b> tìm hiểu HS · xây dựng kế hoạch giáo dục của lớp · xây dựng và giáo dục tập thể HS · tổ chức các hoạt động giáo dục toàn diện (học tập, HĐTN) · xây dựng, phát triển môi trường giáo dục lớp học · phối hợp các lực lượng giáo dục trong và ngoài trường · đánh giá kết quả giáo dục HS.",
+                        "<b>Tìm hiểu HS:</b> làm thường xuyên, liên tục suốt năm học; tìm hiểu cả tập thể và cá nhân; nghiên cứu hồ sơ (sơ yếu lí lịch là nguồn chính), trao đổi, quan sát, nghiên cứu sản phẩm hoạt động, dùng phiếu hỏi.",
+                        "<b>Kế hoạch giáo dục lớp — 6 bước:</b> phân tích, đánh giá tình hình lớp → xác định mục tiêu, chỉ tiêu → xây dựng nội dung hoạt động → xây dựng biện pháp, điều kiện → phân công lực lượng, tiến độ → định hướng kiểm tra, đánh giá, điều chỉnh. Yêu cầu: toàn diện, cụ thể, có trọng tâm, trọng điểm.",
+                        "<b>Tập thể HS có 4 đặc trưng:</b> mục đích chung; hoạt động chung; hệ thống quan hệ phức hợp; đội ngũ cán bộ tự quản do tập thể bầu. <b>3 giai đoạn phát triển:</b> hình thành → phát triển (phân hoá 3 nhóm: tích cực, thụ động, chậm tiến) → vững mạnh (dư luận tập thể hình thành, kỉ luật tự giác).",
+                        "<b>Môi trường lớp học:</b> an toàn, lành mạnh, thân thiện, phòng chống bạo lực học đường; gồm môi trường vật chất và môi trường tâm lí – xã hội (bầu không khí, quan hệ, sự gương mẫu của GV, nội quy).",
+                        "<b>Đánh giá (Điều 20 TT 22/2021):</b> GVCN giúp hiệu trưởng quản lí việc đánh giá HS của lớp; xác nhận việc sửa điểm; tổng hợp kết quả; lập danh sách HS được lên lớp, đánh giá lại, khen thưởng; ghi vào Sổ theo dõi và Học bạ; thông báo riêng cho cha mẹ HS."
+                    ]],
+                    ["4.3. Phối hợp lực lượng giáo dục và yêu cầu với GVCN", [
+                        "<b>Trong trường:</b> Đoàn, Đội là lực lượng nòng cốt, phải tôn trọng tính độc lập, tự quản; GVCN là <b>hạt nhân</b> của tập thể sư phạm (với GV bộ môn); GVCN là người <b>thừa lệnh hiệu trưởng</b>, đặc biệt phối hợp với bộ phận giám thị.",
+                        "<b>Gia đình:</b> mục đích là sự thống nhất hết sức cần thiết giữa gia đình và nhà trường; hình thức: họp cha mẹ HS định kì hoặc đột xuất, sổ liên lạc, thăm gia đình, thư từ, điện thoại, email. <b>Ban đại diện cha mẹ HS</b> do cha mẹ HS cùng lớp bầu, nhằm bàn bạc, phối hợp thực hiện nhiệm vụ do GVCN, ban giám hiệu đề ra. <b>Lực lượng xã hội:</b> thực hiện xã hội hoá giáo dục.",
+                        "<b>Yêu cầu với GVCN:</b> yêu thương học sinh (phẩm chất hàng đầu); yêu nghề, có trách nhiệm, nghị lực; là tấm gương (lời nói đi đôi với việc làm); lối sống giản dị, mẫu mực, gần gũi; hiểu biết chuyên môn sâu rộng; năng lực sư phạm (giao tiếp, cảm hoá, thuyết phục, xây dựng uy tín, sáng tạo, giải quyết tình huống sư phạm)."
+                    ]]
+                ]
+            },
+            {
+                n: 5, title: "Tổ chức hoạt động trải nghiệm ở nhà trường phổ thông",
+                s: [
+                    ["5.1. Bản chất và mục tiêu, nội dung", [
+                        "<b>Trải nghiệm:</b> trải qua, làm qua, cảm nhận, tích luỹ, chiêm nghiệm. Trong CT GDPT 2018, HĐTN là hoạt động giáo dục <b>bắt buộc từ lớp 1 đến lớp 12</b> (ở THCS, THPT gọi là Hoạt động trải nghiệm, hướng nghiệp); là sự thay đổi của hoạt động giáo dục ngoài giờ lên lớp, hài hoà giữa “dạy chữ” và “dạy người”.",
+                        "<b>Bản chất:</b> hoạt động <i>của</i> HS, <i>do</i> HS, <i>vì</i> HS dưới vai trò chủ đạo của nhà giáo dục. <b>Phương thức:</b> huy động kinh nghiệm sẵn có → tiếp xúc (giác quan) → thao tác (thực hành, thử nghiệm) → suy ngẫm, xúc cảm → đúc kết kinh nghiệm mới.",
+                        "<b>Mục tiêu:</b> hình thành 5 phẩm chất chủ yếu, 3 năng lực chung và <b>3 năng lực đặc thù</b>: thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp.",
+                        "<b>4 mạch nội dung:</b> hướng vào bản thân (khám phá, rèn luyện bản thân); hướng đến xã hội (chăm sóc gia đình, xây dựng nhà trường, xây dựng cộng đồng); hướng đến tự nhiên (bảo tồn cảnh quan, bảo vệ môi trường); hướng nghiệp. THCS tập trung xã hội, tự nhiên, hướng nghiệp; THPT tập trung <b>hướng nghiệp</b>."
+                    ]],
+                    ["5.2. Phương thức và các quy trình tổ chức", [
+                        "<b>4 nhóm hình thức:</b> thể nghiệm, tương tác (toạ đàm, hội thảo, diễn đàn, giao lưu, trò chơi, sân khấu tương tác); khám phá (tham quan, cắm trại, thực địa, dã ngoại); cống hiến (tình nguyện, nhân đạo, lao động công ích); nghiên cứu (NCKH của HS, dự án, sáng tạo công nghệ, nghệ thuật). <i>Đây không phải 3 nhóm phương pháp giáo dục ở chương 3.</i>",
+                        "<b>Quy trình cần nhớ:</b> hội thảo (4 bước) · diễn đàn (4 bước, có biên bản) · trò chơi (3 bước: chuẩn bị, tiến hành, kết thúc) · sân khấu tương tác (5 bước) · tham quan (3 bước) · tình nguyện (5 bước) · lao động công ích (4 bước) · NCKH của HS (8 bước, 3 giai đoạn) · dự án (5 bước: chọn chủ đề, mục đích → kế hoạch → thực hiện → công bố sản phẩm → đánh giá).",
+                        "<b>4 loại hình tổ chức:</b> <b>sinh hoạt dưới cờ</b> (bắt buộc, toàn trường, sáng thứ Hai hằng tuần, 1 tiết); <b>sinh hoạt lớp</b> (bắt buộc, quy mô lớp, gồm hành chính – sơ kết và HĐTN theo chủ đề); <b>hoạt động giáo dục theo chủ đề</b> (bắt buộc, chủ đạo, chịu trách nhiệm chính trong đánh giá; thường xuyên mỗi chủ đề 3–4 tuần và định kì 1–2 hoạt động mỗi học kì); <b>hoạt động câu lạc bộ</b> (ngoài giờ chính khoá, tự chọn, không bắt buộc)."
+                    ]],
+                    ["5.3. Đánh giá, điều kiện, quy trình thiết kế", [
+                        "<b>Đánh giá:</b> nội dung là biểu hiện của phẩm chất, năng lực chung và đặc thù; hình thức thường xuyên và định kì (giữa kì, cuối kì). Phương pháp: trắc nghiệm (bảng hỏi ngắn, bảng KWLH); quan sát (phiếu ghi chép sự kiện thường nhật, thang đo, bảng kiểm); khảo sát phản hồi; đánh giá sản phẩm (rubric); đánh giá hồ sơ; trao đổi ý kiến các bên liên quan.",
+                        "<b>Điều kiện:</b> năng lực đội ngũ CBQL và GV là điều kiện hàng đầu; cơ sở vật chất (1 phòng học/lớp, phòng chức năng, Internet); sự đồng thuận của các lực lượng xã hội.",
+                        "<b>Quy trình thiết kế kế hoạch chủ đề — 5 bước:</b> xác định chủ đề, mục tiêu, yêu cầu cần đạt · thiết kế nội dung hoạt động · lựa chọn hình thức, phương pháp, phương tiện · chuẩn bị (cả GV và HS) · thiết kế tiến trình. <b>Chuỗi 5 hoạt động:</b> khởi động, kết nối kinh nghiệm → khám phá, chiêm nghiệm → thực hành, luyện tập → vận dụng, mở rộng → đánh giá và kết thúc chủ đề."
+                    ]]
+                ]
+            }
+        ];
+
+        /* ===== BỔ SUNG từ Đề cương + Ôn tập trọng tâm + Giáo trình ===== */
+        CH[0].s.push(
+            ["1.3. Nhân cách nghề nghiệp, chi tiết (đề cương)", [
+                "<b>Nhân cách GV = phẩm chất + năng lực + sự thống nhất.</b> Phẩm chất: GV hướng tới điều gì và chọn cách ứng xử nào. Năng lực: GV có thể làm gì và giải quyết đến mức nào. Sự thống nhất: GV dùng năng lực vì mục đích nào, bằng cách nào.",
+                "<b>Phẩm chất nghề nghiệp (4 mảng):</b> tư tưởng, chính trị (lập trường, ý thức pháp luật, thống nhất lí tưởng và hành vi); đạo đức nghề nghiệp (trung thực, công bằng, nhân ái, không lợi dụng vị trí nghề nghiệp); tác phong, lối sống (tận tâm, kiên trì, đồng cảm nhưng không nuông chiều); phát triển phẩm chất (chuẩn bị nghiêm túc, chịu trách nhiệm về quyết định sư phạm).",
+                "<b>5 nhóm năng lực (mục trọng tâm):</b> hiểu học sinh (tâm lí, trình độ, nhu cầu, hoàn cảnh để chọn tác động phù hợp); tổ chức dạy học và giáo dục (thiết kế, tổ chức hoạt động, quản lí lớp, kiểm tra đánh giá); NCKH sư phạm ứng dụng (phát hiện vấn đề, thử nghiệm giải pháp, chia sẻ cải tiến); hoạt động xã hội và phối hợp (giao tiếp, tư vấn, hợp tác với đồng nghiệp – phụ huynh – cộng đồng); tự học, bồi dưỡng, phát triển bản thân (tự đánh giá, lập kế hoạch, học suốt đời, thích ứng đổi mới).",
+                "<b>Ý nghĩa của chuẩn nghề nghiệp:</b> với GV là căn cứ tự đánh giá và xây dựng kế hoạch phát triển cá nhân; với nhà trường là căn cứ bồi dưỡng, sử dụng, đánh giá, hỗ trợ đội ngũ; với hệ thống giáo dục là bảo đảm chất lượng, căn cứ đào tạo, tuyển dụng, xếp hạng viên chức.",
+                tip("Đề cương ghi chuẩn nghề nghiệp ban hành theo <b>TT 30/2026/TT-BGDĐT (14/04/2026)</b>, còn giáo trình in là <b>TT 20/2018/TT-BGDĐT</b>. Cả hai đều có <b>5 tiêu chuẩn, 15 tiêu chí</b>. Gặp câu hỏi về số hiệu thông tư thì xem đề ghi theo tài liệu nào, và ưu tiên bản của thầy cô phát.")
+            ]],
+            ["1.4. Phát triển nghề nghiệp: nguyên tắc, chu trình, kế hoạch rèn luyện", [
+                "<b>Khái niệm:</b> quá trình phát triển, củng cố, nâng cao phẩm chất – năng lực qua học tập, nghiên cứu, trải nghiệm, hợp tác; xuất phát từ thay đổi của chương trình, công nghệ, đặc điểm học sinh và yêu cầu chất lượng.",
+                "<b>Mục đích:</b> củng cố điểm mạnh, khắc phục điểm yếu; cập nhật tri thức, chương trình, công nghệ; nâng chất lượng dạy học, xử lí tình huống; đáp ứng chuẩn và nhu cầu nhà trường; tạo năng lực tự học, thích ứng lâu dài.",
+                "<b>6 nguyên tắc:</b> liên tục, lâu dài (suốt quá trình đào tạo, công tác); xuất phát từ nhu cầu (thu hẹp khoảng cách giữa nhu cầu và nhiệm vụ thực tế); gắn với thực hành (học gì phải có cơ hội áp dụng, quan sát, điều chỉnh); có hợp tác, phản hồi (đồng nghiệp, người hướng dẫn, học sinh, dữ liệu); có minh chứng, đánh giá tác động (không dừng ở “đã tham gia”); kết hợp cá nhân – tổ chức (nhà trường học tập).",
+                "<b>Chu trình:</b> tự đánh giá → đặt mục tiêu → học tập → vận dụng → thu thập minh chứng → phản tư → lặp lại.",
+                "<b>Quy trình xây dựng kế hoạch rèn luyện (6 bước):</b> tự đánh giá xuất phát điểm → xác định ưu tiên → viết mục tiêu cụ thể → thiết kế nhiệm vụ học → nguồn lực và hỗ trợ → minh chứng và chỉ tiêu. <b>Mục tiêu SMART:</b> Specific (cụ thể), Measurable (đo được), Achievable (khả thi), Relevant (phù hợp chuẩn nghề nghiệp và nhu cầu bản thân), Time-bound (có thời hạn).",
+                "<b>Động cơ bền vững</b> phải vượt lên trên điểm số và bằng cấp, gồm 4 thành phần: động cơ xã hội nhân văn (đóng góp cho thế hệ trẻ và xã hội); động cơ nghề nghiệp (hứng thú dạy học); động cơ phát triển (hoàn thiện kiến thức, phẩm chất, bản lĩnh); động cơ thành tựu (làm việc tốt, thấy tiến bộ, được công nhận).",
+                "<b>Tổ chức thực hiện:</b> bắt đầu bằng nhiệm vụ nhỏ; thực hành gần với nghề; ghi lại quá trình; chủ động tìm phản hồi; tham gia cộng đồng học tập; bảo đảm đạo đức, an toàn. <b>Minh chứng và phản tư</b> (nhật kí phản tư, sản phẩm chuyên môn, phản hồi, dữ liệu tiến bộ, kế hoạch điều chỉnh) phải trả lời được 4 câu: việc gì đã làm – kết quả ra sao – học được gì – tiếp theo làm gì. Hồ sơ không cần dày, cần có mạch."
+            ]]
+        );
+        CH[1].s.push(
+            ["2.4. Bản chất giáo dục và tiến trình xã hội hoá (đề cương)", [
+                "<b>Bản chất:</b> truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội giữa các thế hệ, nhằm hình thành, phát triển nhân cách và chuẩn bị cho thế hệ trẻ tham gia đời sống xã hội. Giáo dục có hai mặt gắn bó: <b>truyền thụ</b> (thế hệ trước, xã hội chọn lựa và truyền lại) và <b>lĩnh hội</b> (thế hệ sau chủ động, chọn lọc, chuyển hoá, sáng tạo). Truyền thụ không phải áp đặt; không có lĩnh hội thì không có giáo dục.",
+                "<b>4 giai đoạn của tiến trình xã hội hoá:</b> giáo dục tự phát (quan sát, bắt chước, tham gia lao động, sinh hoạt cộng đồng) → giáo dục tự giác (xã hội chủ động xác định điều cần truyền lại, có mục đích, nội dung) → có tổ chức chuyên biệt (xuất hiện nhà trường, chương trình, đội ngũ nhà giáo; là cơ sở Giáo dục học ra đời) → xã hội hiện đại (nhiều môi trường, phương tiện; nhấn mạnh năng lực, sáng tạo, học tập suốt đời).",
+                "<b>5 dấu hiệu nhận diện hoạt động giáo dục:</b> có mục đích; có chủ thể tổ chức (nhà giáo, tập thể sư phạm, gia đình, tổ chức xã hội); có nội dung được chọn; có phương thức tác động; có định hướng giá trị.",
+                "<b>Quan hệ biện chứng giữa giáo dục và xã hội:</b> xã hội quy định giáo dục (kinh tế, chính trị, văn hoá, khoa học quy định nhu cầu, mục tiêu, nguồn lực; giáo dục là “sản phẩm” của một xã hội cụ thể); giáo dục thúc đẩy xã hội (không chỉ là kết quả mà còn là động lực phát triển)."
+            ]],
+            ["2.5. Bốn tính chất cơ bản: biểu hiện và điều cần tránh (mục quan trọng)", [
+                "<b>Phổ biến, vĩnh hằng:</b> mọi xã hội, mọi thời đều cần giáo dục để kế thừa và phát triển; không chỉ ở trường (gia đình, cộng đồng, nơi làm việc cũng giáo dục). Tránh: cho rằng giáo dục chỉ ở tuổi đi học, chỉ trong trường. Ví dụ: “học suốt đời”.",
+                "<b>Nhân văn:</b> phục vụ sự phát triển, phẩm giá, hạnh phúc con người; hướng tới cái hay, cái tốt, không chỉ cái “có ích”. Tránh: áp đặt, bạo lực, xúc phạm, coi người học là phương tiện đạt thành tích. Ví dụ: quy định cấm phạt đòn, nhục mạ học sinh.",
+                "<b>Xã hội – lịch sử:</b> mục đích, nội dung, phương pháp, tổ chức chịu quy định của kinh tế, chính trị, xã hội, khoa học từng thời kì; không có mô hình “đúng mãi mãi”. Tránh: sao chép máy móc mô hình nước ngoài, bảo thủ với cái lỗi thời. Ví dụ: CT 2018 đưa giáo dục biến đổi khí hậu, kĩ năng sống, giáo dục tài chính vào nhà trường.",
+                "<b>Giai cấp:</b> trong xã hội có giai cấp, giáo dục chịu ảnh hưởng của hệ tư tưởng, định hướng chính trị của lực lượng cầm quyền; nhà trường tham gia hình thành thế giới quan, lí tưởng xã hội. Tránh: cho rằng mục tiêu, chương trình là lựa chọn “phi giá trị”."
+            ]],
+            ["2.6. Ba chức năng xã hội của giáo dục (mục quan trọng)", [
+                "<b>Kinh tế – sản xuất:</b> đào tạo mới và bồi dưỡng người lao động; tái sản xuất sức lao động với trình độ ngày càng cao (nâng năng suất, chất lượng sản phẩm); phát triển nguồn nhân lực chất lượng cao (nhân lực khoa học – công nghệ, năng lực đổi mới sáng tạo); tạo cơ hội chuyển đổi nghề, học suốt đời.",
+                "<b>Chính trị – tư tưởng:</b> truyền bá, củng cố hệ giá trị, lí tưởng, quan điểm chính trị, chuẩn mực xã hội qua nội dung giáo dục, văn hoá nhà trường và các quan hệ trong trường; tạo đồng thuận, ổn định xã hội, năng lực tham gia đời sống dân chủ. Mặt tiến bộ: không nhồi nhét quan điểm mà hình thành công dân có trách nhiệm, có năng lực suy nghĩ độc lập, phản biện.",
+                "<b>Văn hoá – xã hội:</b> bảo tồn, truyền bá, phát triển văn hoá (ngôn ngữ, tri thức, nghệ thuật, đạo đức, lối sống, bản sắc cộng đồng), vừa giữ bản sắc vừa giao lưu văn hoá; nâng dân trí, cải thiện sức khoẻ, lối sống; mở rộng cơ hội học tập, thu hẹp khoảng cách giàu – nghèo, vùng miền. Giáo dục công bằng là đòn bẩy của công bằng xã hội.",
+                tip("Ôn tập đánh dấu <b>2.1.2 (tính chất)</b>, <b>2.1.3 (vai trò của giáo dục với xã hội và cá nhân)</b> và <b>3 nguyên lí giáo dục</b> là các mục quan trọng. Đừng nhầm: tính chất là “xã hội – lịch sử”; chức năng là “kinh tế – sản xuất, chính trị – tư tưởng, văn hoá – xã hội”.")
+            ]]
+        );
+        CH[2].s.push(
+            ["3.4. Mục tiêu giáo dục phổ thông theo từng cấp (Luật GD 2019)", [
+                "<b>Mục tiêu chung:</b> phát triển toàn diện cho học sinh về đạo đức, trí tuệ, thể chất, thẩm mĩ, kĩ năng cơ bản; phát triển năng lực cá nhân, tính năng động, sáng tạo; hình thành nhân cách con người Việt Nam xã hội chủ nghĩa và trách nhiệm công dân; chuẩn bị tiếp tục học đại học, giáo dục nghề nghiệp hoặc tham gia lao động, xây dựng và bảo vệ Tổ quốc.",
+                "<b>Tiểu học:</b> hình thành cơ sở ban đầu cho sự phát triển về đạo đức, trí tuệ, thể chất, thẩm mĩ, năng lực; chuẩn bị học THCS. <b>THCS:</b> củng cố, phát triển kết quả tiểu học; học vấn phổ thông nền tảng, hiểu biết tối thiểu về kĩ thuật và hướng nghiệp để học THPT hoặc giáo dục nghề nghiệp. <b>THPT:</b> trang bị kiến thức công dân; hoàn thiện học vấn phổ thông, hiểu biết thông thường về kĩ thuật, hướng nghiệp; phát huy năng lực cá nhân để chọn hướng phát triển.",
+                "<b>Vai trò:</b> giáo dục phổ thông là nền tảng văn hoá của đất nước, là đơn vị cơ sở của hệ thống giáo dục quốc dân; THPT là cấp học “bản lề”, tạo nguồn cho đào tạo nhân lực trình độ cao."
+            ]],
+            ["3.5. Ba nhóm phương pháp giáo dục: bước tổ chức và lưu ý (mục quan trọng)", [
+                "<b>Nhóm 1, dùng ngôn ngữ:</b> thuyết trình – giảng giải (đi theo diễn dịch từ chung đến cụ thể, hoặc quy nạp từ cụ thể đến khái quát) và đàm thoại.",
+                "<b>Nhóm 2, khám phá, thực hành, trải nghiệm:</b> giải quyết vấn đề (4 bước: nhận biết vấn đề, lập kế hoạch, giải quyết, kiểm tra và kết luận); thực hành; hợp tác nhóm; dự án (3 giai đoạn: chuẩn bị, thực hiện, báo cáo và đánh giá; có định hướng thực tiễn, định hướng HS, định hướng sản phẩm).",
+                "<b>Nhóm 3, kích thích và điều chỉnh hoạt động:</b> thi đua (3 giai đoạn: phát động, tiến hành, tổng kết); khen thưởng (đánh giá cả động cơ và phương thức, không chỉ kết quả; công bằng, kịp thời, đúng lúc, đúng chỗ); trách phạt (tôn trọng nhân cách; không phạt cả tập thể; không phạt thường xuyên vì gây sức ì tâm lí; sau đó không nhắc lại lỗi cũ).",
+                "<b>Chọn phương pháp</b> dựa trên mục tiêu, nội dung, đặc điểm phương pháp, đặc điểm HS, năng lực GV và điều kiện cụ thể; không có phương pháp nào vạn năng.",
+                tip("Ôn tập ghi rõ: 3.2.1 (khái niệm, bản chất), 3.2.2 (<b>4</b> đặc điểm), 3.2.3 (<b>6</b> nguyên tắc) và các nhóm phương pháp là phần quan trọng. Mục 3.3.5 (điều kiện tổ chức) ghi “tự đọc, chắc không cho thi”.")
+            ]],
+            ["3.6. Tình huống giáo dục", [
+                "<b>Tình huống</b> là sự kiện, vụ việc, hoàn cảnh có vấn đề bức xúc nảy sinh trong hoạt động và quan hệ giữa con người với tự nhiên, xã hội và với nhau, buộc con người phải giải quyết để đưa hoạt động, quan hệ vào ổn định và phát triển.",
+                "<b>Tình huống giáo dục (tình huống sư phạm):</b> toàn bộ sự việc, hiện tượng, hoàn cảnh có vấn đề nảy sinh trong hoạt động và quan hệ giáo dục, đòi hỏi GV suy nghĩ, tìm cách giải quyết tối ưu để đạt mục đích giáo dục đã xác định.",
+                "<b>Kĩ năng giải quyết tình huống:</b> khả năng vận dụng tri thức khoa học, kinh nghiệm giáo dục để giải quyết tối ưu các tình huống. GV phải giải quyết trên cơ sở khoa học tâm lí và giáo dục, xuất phát từ cái tâm trong sáng, vị tha, bản lĩnh sư phạm vững vàng.",
+                "<b>Cách làm bài tình huống:</b> bước 1 nêu dữ kiện chính (đối tượng, chủ thể, hành vi, hoàn cảnh); bước 2 nêu rõ vấn đề; bước 3 đề xuất 2–3 phương án rồi chọn phương án tối ưu; bước 4 giải thích bằng nguyên tắc, nguyên lí, đặc điểm lứa tuổi; bước 5 kết luận sư phạm."
+            ]]
+        );
+        CH[3].s.push(
+            ["4.4. Tìm hiểu học sinh và lập kế hoạch chủ nhiệm", [
+                "<b>7 cách tìm hiểu học sinh:</b> phiếu điều tra; hồ sơ cá nhân; tài liệu lớp (học bạ, sổ liên lạc); quan sát hằng ngày; đàm thoại (với HS, GV); tương tác với gia đình; nghiên cứu sản phẩm hoạt động của HS.",
+                "<b>Khái niệm kế hoạch chủ nhiệm lớp:</b> bản thiết kế cụ thể toàn bộ nội dung công tác chủ nhiệm, là chương trình hành động của lớp trong một giai đoạn, nhằm bảo đảm thực hiện mục tiêu giáo dục học sinh lớp chủ nhiệm.",
+                "<b>3 căn cứ:</b> mục tiêu, chương trình hành động của ngành, cấp học; mục tiêu, kế hoạch công tác của các đoàn thể trong trường; dự báo của GVCN về khả năng phát triển của lớp (cùng kế hoạch nhà trường, đặc điểm lớp, tình hình địa phương).",
+                "<b>3 yêu cầu:</b> <b>cụ thể</b> (mục tiêu, dự kiến kết quả, thời gian, địa điểm, nội dung, biện pháp, lực lượng tham gia); <b>trọng tâm</b> (nhấn mạnh hoạt động trọng tâm theo từng thời gian); <b>toàn diện</b> (đề cập mọi nội dung giáo dục, không xem nhẹ nội dung nào). Quy trình 6 bước như mục 4.2."
+            ]],
+            ["4.5. Xây dựng tập thể học sinh (4 đặc trưng, 3 giai đoạn, 4 biện pháp)", [
+                "<b>Khái niệm:</b> tập thể HS là hình thái tổ chức cộng đồng đặc thù của HS, có mục tiêu chung, hoạt động chung, tổ chức chặt chẽ, hệ thống quan hệ phụ thuộc giữa các thành viên và đội ngũ tự quản do tập thể bầu chọn. Với GVCN, tập thể vừa là <b>đối tượng</b> giáo dục, vừa là <b>môi trường</b> và <b>phương tiện</b> giáo dục (giáo dục cá nhân thông qua tập thể).",
+                "<b>4 đặc trưng (quan trọng):</b> mục đích chung; hoạt động chung; hệ thống quan hệ phức hợp (nghĩa vụ – quyền lợi, chỉ huy – phục tùng, phối hợp, tình cảm, trách nhiệm); đội ngũ tự quản do tập thể bầu chọn.",
+                "<b>Cơ chế chuyển hoá chuẩn mực:</b> chuẩn mực xã hội → chuyển hoá trong tập thể qua dư luận, truyền thống, kỉ luật → thành yêu cầu nội bộ (ví dụ “lớp mình không ai bỏ học”) → phẩm chất bền vững (tinh thần tập thể, trách nhiệm, hợp tác, tự ý thức, kỉ luật tự giác). Các phẩm chất này chỉ phát triển bền vững trong hoạt động và quan hệ thực, không “dạy” bằng thuyết trình.",
+                "<b>3 giai đoạn và nhiệm vụ của GVCN:</b> (1) <b>hình thành:</b> giúp HS làm quen, xác lập mục tiêu gần, quy ước ban đầu, dựng cơ cấu lớp; GV định hướng trực tiếp nhiều hơn. (2) <b>phát triển:</b> bồi dưỡng hạt nhân tích cực, mở rộng sự tham gia, củng cố tự quản, tạo dư luận tích cực, hỗ trợ riêng nhóm cần quan tâm; bắt đầu trao quyền có kiểm soát. (3) <b>vững mạnh:</b> chuyển yêu cầu của GV thành yêu cầu của tập thể, tăng quyền tự quản, tự đánh giá; GV là cố vấn, người đồng hành.",
+                tip("Các giai đoạn <b>không cố định và không tự động</b>: lớp có thể tiến bộ, chững lại hoặc lùi bước tùy hoạt động và cách tổ chức của GVCN. Đừng mặc định “sang năm lớp tự vững mạnh”."),
+                "<b>4 biện pháp xây dựng tập thể:</b> (1) tổ chức mạng lưới tự quản vững mạnh (chọn đúng, bồi dưỡng chu đáo cán bộ lớp, trao quyền có kiểm soát); (2) đề ra mục tiêu phát triển theo giai đoạn (ngắn hạn tạo thành công gần, dài hạn tạo ý chí); (3) giáo dục kỉ luật tích cực (từ ý thức tự giác, không cưỡng bức: hiểu quy tắc – chịu trách nhiệm – sửa sai); (4) giáo dục truyền thống tốt và dư luận tập thể lành mạnh."
+            ]],
+            ["4.6. Tổ chức hoạt động giáo dục, xây dựng môi trường lớp, phối hợp lực lượng", [
+                "<b>Hoạt động học tập là nhiệm vụ hàng đầu:</b> có kế hoạch, phối hợp nhiều biện pháp (xây dựng nề nếp học tập, đổi mới phương pháp, thi đua học tập, phụ đạo HS yếu, bồi dưỡng HS giỏi, dùng biện pháp tâm lí – giao tiếp), chú trọng sự tham gia của <b>tất cả</b> học sinh. Điểm dễ sót: đừng chỉ quan tâm nhóm hay phát biểu; học hợp tác cần phân vai rõ, đánh giá cả đóng góp cá nhân lẫn sản phẩm chung.",
+                "<b>HĐTN và các hoạt động giáo dục khác:</b> GVCN là người <b>phụ trách chính tiết Sinh hoạt lớp</b>; hoạt động ngoài khoá gồm chính trị – xã hội, khoa học – kĩ thuật, văn hoá – nghệ thuật, TDTT, vui chơi giải trí, lao động công ích, hướng nghiệp.",
+                tip("Bẫy từng gặp: biện pháp tổ chức hoạt động giáo dục toàn diện gồm phát động phong trào thi đua, bồi dưỡng học sinh giỏi, xây dựng nề nếp nghiêm túc; còn “<b>đổi mới nội quy liên tục</b>” <b>không phải</b> biện pháp."),
+                "<b>Môi trường vật chất:</b> không gian, ánh sáng, bàn ghế, trang trí, thiết bị, học liệu, góc học tập; yêu cầu an toàn, hợp lí, thẩm mĩ, thuận tiện, linh hoạt, phù hợp lứa tuổi; GV và HS cùng thiết kế, thay đổi theo chủ đề; không đồng nghĩa tốn kém, tránh trang trí hình thức.",
+                "<b>Môi trường tâm lí – xã hội:</b> bầu không khí vui tươi, tôn trọng, gần gũi, công bằng, không bạo lực. GV làm gương (lắng nghe, tôn trọng, bình tĩnh, chịu trách nhiệm); trang bị cho HS cách bày tỏ ý kiến, từ chối hành vi xâm hại, tìm trợ giúp, giải quyết mâu thuẫn không bạo lực; quy tắc lớp bảo vệ phẩm giá, quyền riêng tư (không bêu tên, xếp hàng công khai để kiểm soát); mọi phản ánh về bắt nạt, bạo lực được tiếp nhận nghiêm túc, xác minh, xử lí kịp thời.",
+                "<b>Phối hợp trong trường:</b> Đoàn, Đội (tôn trọng tính độc lập, tự quản; hỗ trợ nhưng không áp đặt); GV bộ môn (GVCN là hạt nhân: thống nhất yêu cầu, theo dõi kết quả từng môn, phát hiện khó khăn); Ban giám hiệu (GVCN thay mặt hiệu trưởng quản lí lớp, báo cáo, xin ý kiến); bộ phận hỗ trợ (bảo vệ, thư viện, y tế, tư vấn, giám thị).",
+                "<b>Giới hạn của Ban đại diện cha mẹ HS:</b> không thay thế chức năng chuyên môn của nhà trường, không can thiệp trái quy định, <b>không tham gia đánh giá, xếp loại cá nhân học sinh</b>. GVCN đề xuất người hiểu biết, có khả năng tổ chức, trách nhiệm, nhiệt tình vào ban đại diện. Với lực lượng xã hội: phối hợp văn hoá – văn nghệ, lễ hội truyền thống, giáo dục lịch sử, an ninh trật tự, hỗ trợ cơ sở vật chất.",
+                "<b>Đánh giá HS theo TT 22/2021:</b> môn Giáo dục thể chất, Nghệ thuật, Âm nhạc, Mĩ thuật, Nội dung giáo dục của địa phương, HĐTN–HN đánh giá bằng nhận xét theo 2 mức Đạt, Chưa đạt; các môn còn lại kết hợp nhận xét và điểm số trên thang điểm 10, điểm là số nguyên hoặc số thập phân lấy đến một chữ số thập phân sau khi làm tròn.",
+                "<b>6 phẩm chất, năng lực của GVCN:</b> yêu thương học sinh; yêu nghề; tấm gương cho học sinh noi theo; lối sống giản dị, mẫu mực; chuyên môn sâu rộng; năng lực sư phạm. Nhiệm vụ GVCN: xem SGK tr. 116 và thông tư 32."
+            ]]
+        );
+        CH[4].s.push(
+            ["5.4. Bản chất và dấu hiệu của hoạt động trải nghiệm (mục quan trọng)", [
+                "<b>Hai tên gọi:</b> “Hoạt động trải nghiệm” (tiểu học, tiền thân là hoạt động giáo dục ngoài giờ lên lớp: đổi tên, nhiệm vụ, chức năng, phương thức) và “Hoạt động trải nghiệm, hướng nghiệp” (THCS, THPT). Cả hai đều là hoạt động giáo dục bắt buộc, phát triển phẩm chất, năng lực, hài hoà giữa “dạy chữ” và “dạy người”.",
+                "<b>Bản chất:</b> nhà giáo dục định hướng, tổ chức, hướng dẫn các loại hình hoạt động, các mối quan hệ đa dạng, phong phú; HS trực tiếp tham gia để chuyển hoá tích cực chuẩn mực giá trị thành niềm tin, thái độ, hành động, hành vi ứng xử đúng đắn. Hoạt động <b>của</b> HS, <b>do</b> HS, <b>vì</b> HS dưới vai trò chủ đạo của giáo dục.",
+                "<b>Vai trò:</b> GV định hướng (xác định mục tiêu, thiết kế nhiệm vụ, hướng dẫn, hỗ trợ, đánh giá, không làm thay); HS là chủ thể trực tiếp (tham gia, chịu trách nhiệm phần việc). Tránh 2 cực đoan: GV làm thay HS, hoặc giao việc rồi buông lỏng.",
+                "<b>5 dấu hiệu:</b> có định hướng của nhà giáo dục; HS làm chủ thể trực tiếp; huy động kinh nghiệm sẵn có; có suy ngẫm và đúc kết; hướng tới hoàn thiện nhân cách (chuyển hoá chuẩn mực thành niềm tin, thái độ, hành vi).",
+                "<b>Chu trình 5 bước:</b> huy động kinh nghiệm cũ → tiếp xúc, tương tác → thực hành, thử nghiệm → suy ngẫm, chiêm nghiệm → đúc kết kinh nghiệm mới. Ví dụ dự án “Rác nhựa quanh em”: nhớ thói quen dùng nhựa của gia đình (1), quan sát, phỏng vấn ở chợ (2), thử phân loại rác một tuần (3), viết nhật kí, đối chiếu trước/sau (4), cam kết hành vi mới (5).",
+                tip("Lỗi thường gặp: dừng ở bước 3 (“làm việc thật” rồi thôi). Phải chỉ rõ thời điểm suy ngẫm, câu hỏi phản tư và cách đúc kết kinh nghiệm mới.")
+            ]],
+            ["5.5. Mục tiêu, nội dung, thời lượng theo cấp học", [
+                "<b>Tiểu học:</b> hình thành thói quen tích cực trong cuộc sống hằng ngày, chăm chỉ lao động; thực hiện trách nhiệm ở nhà, ở trường, địa phương; biết tự đánh giá, tự điều chỉnh bản thân; hành vi giao tiếp, ứng xử có văn hoá; ý thức hợp tác nhóm, bước đầu giải quyết vấn đề. <b>THCS:</b> củng cố thói quen tích cực, nền nếp; tập trung hơn vào <b>phát triển trách nhiệm cá nhân</b> (với bản thân, gia đình, cộng đồng); tổ chức công việc, quản lí bản thân; hiểu biết về nghề, lập kế hoạch học tập. <b>THPT:</b> phát triển phẩm chất, năng lực đã hình thành ở tiểu học và THCS; thích ứng với điều kiện sống, học tập, làm việc; quản lí bản thân; phát triển hứng thú nghề nghiệp, ra quyết định chọn nghề.",
+                "<b>4 mạch nội dung và số hoạt động:</b> hướng đến bản thân (2 hoạt động: khám phá bản thân, rèn luyện bản thân); hướng đến xã hội (3: chăm sóc gia đình, xây dựng nhà trường, xây dựng cộng đồng); hướng đến tự nhiên (2: tìm hiểu và bảo tồn cảnh quan thiên nhiên, tìm hiểu và bảo vệ môi trường); hướng nghiệp (3: tìm hiểu nghề, rèn luyện phẩm chất và năng lực theo định hướng nghề, lựa chọn hướng nghiệp và lập kế hoạch học tập).",
+                "<b>Thời lượng:</b> 3 tiết/tuần cho HĐTN và HĐTN, hướng nghiệp. Tỉ lệ các mạch (tiểu học / THCS / THPT): bản thân 60% / 40% / 30%; xã hội 20% / 25% / 25%; tự nhiên 10% / 15% / 15%; hướng nghiệp 10% / 20% / 30%. Tiểu học tập trung bản thân và xã hội; THCS tập trung hơn vào xã hội, tự nhiên, hướng nghiệp; THPT tập trung hướng nghiệp.",
+                "<b>Nội dung phải</b> là các chủ đề tích hợp, tổng hợp kiến thức, kĩ năng nhiều lĩnh vực và mang tính <b>mở</b>. Một chủ đề có thể tích hợp nhiều mạch nhưng phải chọn <b>mạch chính</b> theo mục tiêu trọng tâm; các mạch còn lại là hỗ trợ (ví dụ “Trường học xanh”: mạch chính là tự nhiên; mạch bổ trợ là xã hội và bản thân). Tiêu chí chấm: đúng mạch, có lí do, phù hợp cấp học và bối cảnh.",
+                "<b>Kết quả phát triển:</b> 5 phẩm chất chủ yếu; 3 năng lực chung; 3 năng lực đặc thù (thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp). Một chủ đề có thể phát triển cả ba nhóm nhưng phải chọn trọng tâm."
+            ]],
+            ["5.6. Các phương pháp tổ chức: chi tiết từng bước", [
+                "<b>4 hình thức, các phương pháp:</b> thể nghiệm, tương tác (toạ đàm, hội nghị, hội thảo chuyên đề; diễn đàn, giao lưu; trò chơi; sân khấu tương tác; cuộc thi, hội thi theo slide); khám phá (tham quan, cắm trại, thực địa, dã ngoại); cống hiến (tình nguyện, lao động công ích); nghiên cứu (NCKH, dự án; ngoài giáo trình còn có câu lạc bộ).",
+                "<b>Hội thảo (4 bước):</b> xây dựng kế hoạch (chọn chủ đề và đặt tên, xác định mục tiêu, thời gian địa điểm, dự kiến nguồn lực) → chuẩn bị → tiến hành thảo luận nhóm → kết thúc. Thường xoay quanh một chủ đề có tính giá trị, chuẩn mực hoặc khoa học, thực tiễn mà HS quan tâm.",
+                "<b>Diễn đàn, giao lưu (4 bước):</b> lập kế hoạch → chuẩn bị điều kiện → thực hiện → tổng kết. Đặc trưng là phải có <b>đối tượng giao lưu, tương tác</b> (chuyên gia, nhân vật điển hình, HS thành viên); chủ đề giao lưu cần thu hút, có trao đổi thông tin, tình cảm giữa HS và đối tượng giao lưu.",
+                "<b>Trò chơi (3 bước):</b> chuẩn bị (xác định đối tượng, mục đích; cử người hướng dẫn; thông báo kế hoạch, thời gian, nội dung; chuẩn bị phương tiện) → tiến hành (ổn định tổ chức, bố trí đội hình; quản trò giới thiệu; chơi nháp/thử 1–2 lần; HS chơi thật) → kết thúc (đánh giá kết quả; động viên, khích lệ ý thức, tinh thần cố gắng; dặn dò). <b>Hội thi, cuộc thi (3 bước):</b> chuẩn bị; tiến hành (theo dõi, hỗ trợ, kích thích động cơ, duy trì hứng thú); kết thúc (đánh giá, khen thưởng).",
+                "<b>Sân khấu tương tác (5 bước):</b> xây dựng kế hoạch, chuẩn bị kịch bản, phân công nhiệm vụ → tập luyện diễn xuất theo kịch bản, hoàn thiện công tác chuẩn bị → thực hiện vở diễn (phần mở đầu) → tương tác với khán giả (diễn biến và kết thúc) → tổng kết, đánh giá. Ở bước 4 có 3 cách tương tác: lắng nghe đề xuất rồi diễn theo; mời HS lên diễn tiếp; nhóm HS chuẩn bị trước tiếp tục diễn.",
+                "<b>Tham quan (3 bước theo sơ đồ):</b> chuẩn bị (tiền trạm, xây dựng kế hoạch, phổ biến kế hoạch) → tổ chức hoạt động tham quan (phổ biến, yêu cầu và hướng dẫn HS quan sát, điều chỉnh) → kết thúc. Môi trường gồm danh lam thắng cảnh, khu bảo tồn, di tích, bảo tàng, nhà máy, làng nghề, trường đào tạo nghề... Hiệu quả phụ thuộc <b>công tác chuẩn bị</b>.",
+                "<b>Tình nguyện (5 bước):</b> khảo sát địa bàn (tiền trạm 1) → lập kế hoạch (chủ đề, mục tiêu, nội dung, thời gian, địa điểm, điều kiện) → huy động nguồn lực (cha mẹ HS, cán bộ quản lí, GV, cá nhân, tổ chức xã hội) → triển khai thực tế → kết thúc. Đặc trưng: HS tự nguyện đóng góp, <b>không đòi hỏi lợi ích cá nhân</b>. <b>Lao động công ích (4 bước):</b> xác định địa điểm, nội dung (ưu tiên nơi quen thuộc, gắn bó với đời sống HS) → chuẩn bị (lưu ý hành chính, pháp lí; dụng cụ, phương tiện; cho HS đăng kí) → tổ chức, hướng dẫn thực hiện → tổng kết.",
+                "<b>Câu lạc bộ (3 giai đoạn theo slide):</b> chuẩn bị (khảo sát nhu cầu, thống nhất loại hình, lập ban đại diện lâm thời, tuyên truyền, xác định cơ sở vật chất, tài chính, nội dung, thời gian, địa điểm) → tổ chức ra mắt CLB (khai mạc, đọc quyết định thành lập, giới thiệu nội quy, công bố nội dung, chương trình, sinh hoạt văn nghệ) → triển khai CLB (lập kế hoạch, phân công nhiệm vụ, chuẩn bị nội dung và điều kiện, đánh giá rút kinh nghiệm).",
+                tip("Bẫy từng gặp: <b>dự án</b> thuộc hình thức <b>nghiên cứu</b>, <b>không</b> thuộc hình thức thể nghiệm, tương tác. 4 bước: tọa đàm/hội thảo, diễn đàn; 3 bước: trò chơi; 5 bước: sân khấu tương tác, tình nguyện, dự án; 8 bước (3 giai đoạn): NCKH của HS.")
+            ]]
+        );
+
+        const tabs = document.getElementById('chap-tabs'), box = document.getElementById('chap');
+        const render = n => {
+            const c = CH[n - 1];
+            tabs.querySelectorAll('button').forEach((b, i) => b.classList.toggle('active', i === n - 1));
+            box.innerHTML = `<div><h2 class="text-xl sm:text-2xl font-bold text-gray-900">Chương ${c.n}. ${c.title}</h2>
+                <p class="text-sm text-gray-500 mt-1">Giáo trình ${c.pg}</p></div>` +
+                c.s.map(([h, items]) => `<section class="bg-white rounded-xl shadow-sm border border-gray-200 p-5 sm:p-6">
+                    <h3 class="th-sub text-lg font-bold mb-3">${h}</h3>
+                    <ul class="th-list list-disc pl-5 space-y-2 text-gray-700 leading-relaxed">` +
+                    items.map(i => i.tip ? `</ul><div class="bg-amber-50 text-amber-700 rounded-lg px-4 py-3 my-3 text-sm">${i.tip}</div><ul class="th-list list-disc pl-5 space-y-2 text-gray-700 leading-relaxed">` : `<li>${i}</li>`).join('') +
+                    `</ul></section>`).join('') +
+                `<div class="flex justify-end"><a href="quiz.html?id=gdh-c${c.n}" class="bg-green-500 hover:bg-green-600 text-white font-semibold px-5 py-2.5 rounded-lg transition-colors">Làm trắc nghiệm chương ${c.n}</a></div>`;
+            history.replaceState(null, '', '#c' + n);
+            window.scrollTo({ top: 0 });
+        };
+        CH.forEach(c => {
+            const b = document.createElement('button');
+            b.className = 'chap-tab'; b.textContent = 'Chương ' + c.n;
+            b.onclick = () => render(c.n);
+            tabs.appendChild(b);
+        });
+        render(Math.min(5, Math.max(1, parseInt((location.hash.match(/c(\d)/) || [0, 1])[1]))));
+    </script>
+</body>
+
+</html>

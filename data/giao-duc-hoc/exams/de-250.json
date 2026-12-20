@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "gdh-d250-001",
+    "type": "ly-thuyet",
+    "question": "Định nghĩa nào thể hiện đúng nhất hoạt động giáo dục ở nhà trường phổ thông?",
+    "options": [
+      "A. Hoạt động tự quản của học sinh được tổ chức độc lập với dạy học và sự định hướng của giáo viên",
+      "B. Sự tương tác biện chứng giữa hoạt động chủ đạo của nhà giáo dục và hoạt động tự giác, tích cực của học sinh nhằm phát triển phẩm chất, năng lực",
+      "C. Tập hợp tác động một chiều của giáo viên nhằm chuyển giao tri thức và điều chỉnh hành vi học sinh",
+      "D. Quá trình phối hợp giữa các lực lượng giáo dục để kiểm tra mức độ thực hiện nội quy của học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hoạt động giáo dục là sự tương tác biện chứng, thống nhất giữa hoạt động chủ đạo của nhà giáo dục (định hướng, tổ chức, hướng dẫn, đánh giá) và hoạt động tự giác, tích cực, chủ động của học sinh nhằm phát triển toàn diện phẩm chất, năng lực.",
+    "ref": "Mục 3.2.1"
+  },
+  {
+    "id": "gdh-d250-002",
+    "type": "ly-thuyet",
+    "question": "Khi học sinh chuyển yêu cầu, chuẩn mực xã hội thành niềm tin và hành vi của bản thân, điều đó thể hiện bản chất nào?",
+    "options": [
+      "A. Sự thống nhất giữa mục tiêu giáo dục và nội dung giáo dục do nhà trường quy định",
+      "B. Sự tái hiện nguyên vẹn kinh nghiệm xã hội thông qua hoạt động ghi nhớ và luyện tập",
+      "C. Sự phụ thuộc của kết quả giáo dục vào điều kiện vật chất và hoàn cảnh xã hội",
+      "D. Sự chuyển hóa yêu cầu khách quan của xã hội thành những thuộc tính chủ quan của người học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bản chất của hoạt động giáo dục là quá trình tổ chức khoa học các hoạt động và giao tiếp để học sinh chuyển hóa những yêu cầu, giá trị, chuẩn mực khách quan của xã hội thành nhu cầu, niềm tin, phẩm chất và hành vi chủ quan của bản thân.",
+    "ref": "Mục 3.2.1"
+  },
+  {
+    "id": "gdh-d250-003",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu nào đặc trưng nhất cho cấp THPT?",
+    "options": [
+      "A. Hoàn thiện học vấn phổ thông, phát huy năng lực cá nhân và hình thành khả năng lựa chọn hướng đi phù hợp",
+      "B. Hình thành cơ sở ban đầu cho sự phát triển đúng đắn, lâu dài về đức, trí, thể, mĩ",
+      "C. Tạo nền móng chung về thói quen tự phục vụ và các chuẩn mực sinh hoạt hằng ngày",
+      "D. Củng cố kiến thức nền tảng và có những hiểu biết ban đầu về kĩ thuật, hướng nghiệp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo Luật Giáo dục 2019 và CT GDPT 2018, cấp THPT nhằm củng cố kết quả THCS, hoàn thiện học vấn phổ thông, phát huy năng lực cá nhân để lựa chọn hướng phát triển (học đại học, giáo dục nghề nghiệp hoặc tham gia lao động).",
+    "ref": "Mục 3.1.2"
+  },
+  {
+    "id": "gdh-d250-004",
+    "type": "ly-thuyet",
+    "question": "Điểm nào phân biệt rõ nhất môi trường sư phạm với một không gian học tập thông thường?",
+    "options": [
+      "A. Các điều kiện vật chất và tinh thần được tổ chức để đáp ứng yêu cầu, chuẩn mực sư phạm",
+      "B. Có đầy đủ thiết bị hiện đại phục vụ truyền đạt kiến thức và kiểm tra",
+      "C. Có nội quy quy định cụ thể thời gian, vị trí và nhiệm vụ của từng thành viên",
+      "D. Có sự hiện diện thường xuyên của giáo viên và người học trong cùng không gian"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Môi trường sư phạm là không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần được lựa chọn, xây dựng có mục đích để đáp ứng các yêu cầu, chuẩn mực sư phạm và phục vụ sự phát triển nhân cách người học.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-005",
+    "type": "ly-thuyet",
+    "question": "Phương thức nào nhấn mạnh giao lưu, tác nghiệp và thể hiện ý tưởng thông qua tương tác?",
+    "options": [
+      "A. Phương thức khám phá",
+      "B. Phương thức nghiên cứu",
+      "C. Phương thức cống hiến",
+      "D. Phương thức thể nghiệm và tương tác"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hình thức (phương thức) thể nghiệm, tương tác là cách tổ chức hoạt động tạo cơ hội cho học sinh giao lưu, tác nghiệp và thể hiện ý tưởng như tọa đàm, hội thảo, diễn đàn, sân khấu tương tác, trò chơi, hội thi.",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-006",
+    "type": "ly-thuyet",
+    "question": "Phương thức nào tạo cơ hội học sinh trải nghiệm thế giới tự nhiên, thực tế cuộc sống và công việc?",
+    "options": [
+      "A. Phương thức khám phá",
+      "B. Phương thức nghiên cứu",
+      "C. Phương thức cống hiến",
+      "D. Phương thức thể nghiệm và tương tác"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hình thức (phương thức) khám phá tạo cơ hội cho học sinh trực tiếp trải nghiệm thế giới tự nhiên, thực tế cuộc sống và công việc thông qua tham quan, cắm trại, thực địa, dã ngoại.",
+    "ref": "Mục 5.3.2"
+  },
+  {
+    "id": "gdh-d250-007",
+    "type": "ly-thuyet",
+    "question": "Khi mục tiêu là cùng phân tích một vấn đề, trao đổi lập luận và đi đến nhận thức chung, phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Phương pháp tổ chức diễn đàn và giao lưu",
+      "B. Phương pháp tổ chức trò chơi",
+      "C. Phương pháp tổ chức tọa đàm, hội nghị hoặc hội thảo chuyên đề",
+      "D. Phương pháp tổ chức sân khấu tương tác"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phương pháp tổ chức tọa đàm, hội nghị, hội thảo chuyên đề hướng dẫn học sinh cùng trao đổi, thảo luận, tranh luận và chia sẻ về một vấn đề giáo dục để đi đến nhận thức chung và thái độ phù hợp.",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-008",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu nào đặc trưng nhất cho cấp THCS?",
+    "options": [
+      "A. Hoàn thiện học vấn phổ thông, lựa chọn nghề nghiệp và phát triển học tập suốt đời",
+      "B. Đặt nền móng về thói quen, nền nếp và giá trị bản thân, gia đình, cộng đồng",
+      "C. Đào tạo chuyên môn nghề nghiệp ban đầu để học sinh tham gia lao động trực tiếp",
+      "D. Củng cố kết quả tiểu học, hoàn chỉnh tri thức nền tảng và bước đầu hình thành ý thức hướng nghiệp"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Giáo dục THCS nhằm củng cố và phát triển kết quả tiểu học, hoàn chỉnh tri thức và kĩ năng phổ thông nền tảng, có hiểu biết ban đầu về kĩ thuật, ngành nghề và ý thức hướng nghiệp để tiếp tục học THPT, học nghề hoặc lao động.",
+    "ref": "Mục 3.1.2"
+  },
+  {
+    "id": "gdh-d250-009",
+    "type": "ly-thuyet",
+    "question": "Vì sao không thể lấy điểm số cuối học kì làm biểu hiện đầy đủ nhất của sản phẩm lao động sư phạm?",
+    "options": [
+      "A. Vì điểm số phản ánh chủ yếu kết quả học tập trong phạm vi nội dung được đánh giá",
+      "B. Vì sản phẩm chủ yếu là sự phát triển toàn diện nhân cách, rộng hơn kết quả học tập được lượng hóa",
+      "C. Vì kết quả học tập chịu ảnh hưởng đáng kể của công cụ và thời điểm đánh giá",
+      "D. Vì sản phẩm sư phạm còn được biểu hiện qua thái độ và hành vi trong các hoạt động khác nhau"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sản phẩm đặc thù của hoạt động sư phạm là nhân cách toàn diện của người học (biến đổi sâu xa về phẩm chất, năng lực, thể chất), rộng hơn nhiều so với điểm số học tập được lượng hóa trong một học kì.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-010",
+    "type": "ly-thuyet",
+    "question": "GVCN hướng dẫn ban cán sự tự lập kế hoạch, tự điều hành và tự đánh giá hoạt động lớp. Chức năng nào nổi bật nhất?",
+    "options": [
+      "A. Chức năng quản lí và giáo dục toàn diện học sinh một lớp",
+      "B. Cầu nối giữa lớp với nhà trường",
+      "C. Cố vấn cho hoạt động tự quản của tập thể học sinh",
+      "D. Chức năng tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng cố vấn cho hoạt động tự quản của tập thể học sinh thể hiện ở việc GVCN định hướng, hướng dẫn, bồi dưỡng để cán bộ lớp và học sinh tự lập kế hoạch, tự điều hành và tự đánh giá hoạt động của lớp.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-011",
+    "type": "ly-thuyet",
+    "question": "Doanh nghiệp tổ chức bồi dưỡng giúp người lao động nâng tay nghề và tăng năng suất. Chức năng nào của giáo dục nổi bật nhất?",
+    "options": [
+      "A. Chức năng định hướng nhân cách",
+      "B. Chức năng chính trị - tư tưởng",
+      "C. Chức năng kinh tế - sản xuất",
+      "D. Chức năng văn hóa - xã hội"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng kinh tế – sản xuất của giáo dục thể hiện tập trung qua việc đào tạo, bồi dưỡng người lao động nâng cao trình độ chuyên môn, tay nghề, tái sản xuất sức lao động chất lượng cao và tăng năng suất lao động.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-012",
+    "type": "ly-thuyet",
+    "question": "Một nền giáo dục được tổ chức chủ yếu để bảo vệ lợi ích và duy trì địa vị của lực lượng cầm quyền. Tính chất nào thể hiện rõ nhất?",
+    "options": [
+      "A. Tính phổ biến và vĩnh hằng của giáo dục",
+      "B. Tính xã hội - lịch sử của giáo dục",
+      "C. Tính giai cấp của giáo dục",
+      "D. Tính nhân văn của giáo dục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong xã hội có giai cấp đối kháng, giai cấp cầm quyền dùng giáo dục làm công cụ truyền bá hệ tư tưởng, bảo vệ lợi ích và duy trì địa vị thống trị của mình; điều này phản ánh rõ nhất tính giai cấp của giáo dục.",
+    "ref": "Mục 2.1.2"
+  },
+  {
+    "id": "gdh-d250-013",
+    "type": "ly-thuyet",
+    "question": "Hoạt động chăm sóc gia đình, xây dựng nhà trường và cộng đồng thuộc mạch nào?",
+    "options": [
+      "A. Hoạt động hướng nghiệp",
+      "B. Hoạt động hướng đến tự nhiên",
+      "C. Hoạt động hướng vào bản thân",
+      "D. Hoạt động hướng đến xã hội"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo CT HĐTN, HN (2018), mạch nội dung Hoạt động hướng đến xã hội gồm ba nhóm hoạt động: chăm sóc gia đình, xây dựng nhà trường và xây dựng cộng đồng.",
+    "ref": "Mục 5.2.2"
+  },
+  {
+    "id": "gdh-d250-014",
+    "type": "ly-thuyet",
+    "question": "Nhận định nào thể hiện đúng bản chất của Hoạt động trải nghiệm/HĐTN-HN?",
+    "options": [
+      "A. Giáo viên truyền đạt kinh nghiệm sống để học sinh ghi nhớ và áp dụng khi cần",
+      "B. Hoạt động ngoại khóa tự chọn nhằm bổ sung kiến thức ngoài chương trình chính khóa",
+      "C. Hoạt động tập thể chủ yếu giúp học sinh thư giãn và tăng hứng thú đến trường",
+      "D. Học sinh trực tiếp tham gia, huy động kiến thức và kinh nghiệm để hình thành kinh nghiệm, phẩm chất, năng lực mới"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bản chất của HĐTN/HĐTN-HN là hoạt động của học sinh, do học sinh, vì học sinh dưới vai trò chủ đạo của nhà giáo dục; học sinh trực tiếp tham gia, huy động kiến thức và kinh nghiệm sẵn có để chuyển hóa thành kinh nghiệm, phẩm chất, năng lực mới.",
+    "ref": "Mục 5.1"
+  },
+  {
+    "id": "gdh-d250-015",
+    "type": "ly-thuyet",
+    "question": "Một chương trình giáo dục hướng đến phẩm giá con người, tạo cơ hội phát triển và khơi dậy điều tốt đẹp ở mỗi cá nhân. Tính chất nổi bật nhất là gì?",
+    "options": [
+      "A. Tính nhân văn của giáo dục",
+      "B. Tính xã hội - lịch sử của giáo dục",
+      "C. Tính phổ biến và vĩnh hằng của giáo dục",
+      "D. Tính giai cấp của giáo dục"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tính nhân văn của giáo dục thể hiện ở việc giáo dục luôn hướng con người tới phẩm giá, hạnh phúc, những giá trị cái hay, cái đẹp, cái tốt và khơi dậy, phát huy các yếu tố tích cực ở mỗi cá nhân.",
+    "ref": "Mục 2.1.2"
+  },
+  {
+    "id": "gdh-d250-016",
+    "type": "ly-thuyet",
+    "question": "Điểm đặc trưng nhất của giai đoạn giáo dục định hướng nghề nghiệp là gì?",
+    "options": [
+      "A. Tạo điều kiện phân hóa, lựa chọn nội dung và định hướng con đường học tập, nghề nghiệp phù hợp",
+      "B. Thay thế giáo dục phẩm chất bằng hoạt động tư vấn và tuyển chọn nghề nghiệp",
+      "C. Tập trung chủ yếu vào việc hình thành thói quen, nền nếp học tập và sinh hoạt",
+      "D. Bảo đảm học vấn phổ thông nền tảng giống nhau cho mọi học sinh đến hết lớp 9"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giai đoạn giáo dục định hướng nghề nghiệp (lớp 10–12) thực hiện nội dung giáo dục phân hóa, tạo điều kiện cho học sinh lựa chọn môn học, chuyên đề phù hợp sở trường, nguyện vọng và định hướng nghề nghiệp tương lai.",
+    "ref": "Mục 3.3.2"
+  },
+  {
+    "id": "gdh-d250-017",
+    "type": "ly-thuyet",
+    "question": "Phương thức nào tổ chức học sinh tìm tòi vấn đề, thu thập thông tin và tạo sản phẩm nghiên cứu?",
+    "options": [
+      "A. Phương thức thể nghiệm và tương tác",
+      "B. Phương thức nghiên cứu",
+      "C. Phương thức khám phá",
+      "D. Phương thức cống hiến"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hình thức (phương thức) nghiên cứu tạo cơ hội cho học sinh tìm tòi vấn đề thực tế, thu thập thông tin và tạo sản phẩm nghiên cứu thông qua các đề tài NCKH, làm dự án, sáng tạo công nghệ, nghệ thuật.",
+    "ref": "Mục 5.3.4"
+  },
+  {
+    "id": "gdh-d250-018",
+    "type": "ly-thuyet",
+    "question": "Khi tìm hiểu học sinh, cách làm nào phù hợp nhất để tăng độ tin cậy của thông tin?",
+    "options": [
+      "A. Kết hợp hồ sơ, quan sát, trao đổi và sản phẩm hoạt động từ nhiều nguồn",
+      "B. Ưu tiên thông tin do cha mẹ cung cấp vì gần gũi học sinh nhất",
+      "C. Sử dụng một bảng hỏi thống nhất để dễ so sánh và tránh thông tin mâu thuẫn",
+      "D. Dựa chủ yếu vào nhận xét của giáo viên bộ môn có nhiều tiết với lớp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Để thông tin về học sinh khách quan, chính xác và có độ tin cậy cao, GVCN cần phối hợp nhiều cách thức và nguồn thông tin khác nhau: nghiên cứu hồ sơ, quan sát, trao đổi với các bên liên quan và nghiên cứu sản phẩm hoạt động.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-d250-019",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu nào đặc trưng nhất cho cấp tiểu học?",
+    "options": [
+      "A. Hình thành hiểu biết ban đầu về ngành nghề để lựa chọn hướng học tập sau THCS",
+      "B. Hoàn thiện học vấn phổ thông và phát triển ý thức học tập suốt đời",
+      "C. Phát huy năng lực cá nhân để lựa chọn giáo dục đại học, nghề nghiệp hoặc lao động",
+      "D. Đặt nền móng về phẩm chất, năng lực, giá trị bản thân và thói quen học tập, sinh hoạt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mục tiêu CT GDPT cấp tiểu học nhằm hình thành những yếu tố căn bản đặt nền móng về thể chất, tinh thần, phẩm chất, năng lực; định hướng chính vào giáo dục giá trị bản thân, gia đình, cộng đồng và thói quen, nền nếp học tập, sinh hoạt.",
+    "ref": "Mục 3.3.1"
+  },
+  {
+    "id": "gdh-d250-020",
+    "type": "ly-thuyet",
+    "question": "Vai trò phù hợp nhất của nhà giáo dục trong HĐTN là gì?",
+    "options": [
+      "A. Cung cấp đầy đủ kết luận trước hoạt động để học sinh thực hành theo quy trình chuẩn",
+      "B. Quan sát độc lập, hạn chế can thiệp để kinh nghiệm của học sinh hoàn toàn tự nhiên",
+      "C. Định hướng, thiết kế, tổ chức và hỗ trợ để học sinh trở thành chủ thể trực tiếp của trải nghiệm",
+      "D. Trực tiếp hoàn thành những nhiệm vụ khó để bảo đảm sản phẩm của hoạt động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong HĐTN, nhà giáo dục giữ vai trò chủ đạo là định hướng, thiết kế, tổ chức, hướng dẫn và hỗ trợ để học sinh trở thành chủ thể trực tiếp tham gia trải nghiệm, tránh làm thay hoặc buông lỏng.",
+    "ref": "Mục 5.1"
+  },
+  {
+    "id": "gdh-d250-021",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên nghiên cứu tâm lí lứa tuổi, quy luật nhận thức và kiến thức môn học trước khi lựa chọn cách tác động. Dấu hiệu nổi bật nhất là gì?",
+    "options": [
+      "A. Hoạt động sư phạm có tính khoa học",
+      "B. Hoạt động sư phạm có tính sáng tạo",
+      "C. Hoạt động sư phạm có tính xã hội",
+      "D. Hoạt động sư phạm có tính nghệ thuật"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hoạt động sư phạm mang tính khoa học vì mọi tác động giáo dục phải dựa trên kiến thức chuyên môn vững vàng, hiểu biết tâm lí lứa tuổi và tuân theo các quy luật nhận thức, quy luật hình thành và phát triển nhân cách.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-022",
+    "type": "xu-ly-tinh-huong",
+    "question": "Sau nhiều lần áp dụng một cách dạy không hiệu quả, giáo viên thiết kế một hình thức học mới phù hợp với đặc điểm riêng của lớp. Tính chất nào được thể hiện rõ nhất?",
+    "options": [
+      "A. Tính ổn định của môi trường sư phạm",
+      "B. Tính sáng tạo của hoạt động sư phạm",
+      "C. Tính nghệ thuật của giao tiếp sư phạm",
+      "D. Tính khoa học của nội dung chuyên môn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Thiết kế hình thức học tập mới khi cách cũ không hiệu quả để phù hợp đặc điểm riêng của lớp thể hiện tính sáng tạo không ngừng của hoạt động sư phạm, tránh rập khuôn, máy móc.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-023",
+    "type": "ly-thuyet",
+    "question": "Dù ở chế độ xã hội nào, giáo dục vẫn thực hiện việc truyền kinh nghiệm và chuẩn bị thế hệ trẻ tham gia đời sống. Điều này thể hiện tính chất nào?",
+    "options": [
+      "A. Tính phổ biến và vĩnh hằng của giáo dục",
+      "B. Tính nhân văn của giáo dục",
+      "C. Tính giai cấp của giáo dục",
+      "D. Tính xã hội - lịch sử của giáo dục"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tính phổ biến và vĩnh hằng khẳng định giáo dục hiện diện ở mọi chế độ xã hội, mọi thời kì lịch sử và luôn thực hiện chức năng truyền thụ kinh nghiệm xã hội, chuẩn bị thế hệ trẻ tham gia đời sống.",
+    "ref": "Mục 2.1.2"
+  },
+  {
+    "id": "gdh-d250-024",
+    "type": "ly-thuyet",
+    "question": "Căn cứ nào sau đây cần được kết hợp khi xây dựng kế hoạch giáo dục lớp?",
+    "options": [
+      "A. Mục tiêu thi đua, nguyện vọng cha mẹ và các hoạt động có sẵn của địa phương",
+      "B. Kế hoạch tổ chuyên môn, điều kiện cơ sở vật chất và lịch hoạt động của giáo viên",
+      "C. Sở trường của GVCN, kết quả năm trước và mong muốn của ban cán sự lớp",
+      "D. Mục tiêu cấp học, kế hoạch nhà trường, đặc điểm lớp, hoạt động đoàn thể, địa phương và dự báo của GVCN"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Việc xây dựng kế hoạch giáo dục lớp chủ nhiệm dựa trên 6 căn cứ: mục tiêu ngành/cấp học; kế hoạch nhà trường; đặc điểm lớp; kế hoạch các tổ chức đoàn thể trong trường; tình hình địa phương; và dự báo của GVCN.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-025",
+    "type": "ly-thuyet",
+    "question": "Trong hai tình huống sau, đâu là dấu hiệu quyết định để nhận diện tính giai cấp thay vì tính xã hội - lịch sử?",
+    "options": [
+      "A. Giáo dục có nội dung khác nhau giữa các quốc gia và các giai đoạn phát triển",
+      "B. Giáo dục phản ánh trực tiếp lợi ích, hệ tư tưởng và mục tiêu của lực lượng nắm quyền",
+      "C. Giáo dục điều chỉnh hình thức tổ chức để phù hợp với nhu cầu xã hội mới",
+      "D. Giáo dục thay đổi theo trình độ phát triển kinh tế và khoa học của từng thời kì"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tính xã hội – lịch sử phản ánh sự biến đổi của giáo dục theo điều kiện kinh tế, khoa học, thời đại; còn dấu hiệu quyết định của tính giai cấp là giáo dục phản ánh trực tiếp lợi ích, hệ tư tưởng và mục tiêu của lực lượng nắm quyền.",
+    "ref": "Mục 2.1.2"
+  },
+  {
+    "id": "gdh-d250-026",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN giao hết công việc cho lớp rồi không theo dõi, hỗ trợ hay phản hồi. Hạn chế này gần nhất với biểu hiện nào?",
+    "options": [
+      "A. Tôn trọng quyền tự quyết của học sinh",
+      "B. Khoán trắng hoạt động tự quản",
+      "C. Phân quyền quản lí hợp lí",
+      "D. Phát huy tính độc lập của tập thể"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Khi thực hiện chức năng cố vấn tự quản, GVCN không làm thay học sinh nhưng cũng tuyệt đối không giao hết việc rồi bỏ mặc, thiếu theo dõi và hỗ trợ — biểu hiện đó gọi là 'khoán trắng' hay thả lỏng.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-027",
+    "type": "xu-ly-tinh-huong",
+    "question": "Khi học sinh chia sẻ thông tin cá nhân nhạy cảm, GVCN nên xử lí thế nào?",
+    "options": [
+      "A. Chuyển ngay toàn bộ thông tin cho cha mẹ mà không cần trao đổi với học sinh",
+      "B. Tôn trọng tính riêng tư, chỉ chia sẻ trong phạm vi cần thiết để hỗ trợ và bảo đảm an toàn",
+      "C. Giữ bí mật tuyệt đối trong mọi trường hợp, kể cả khi có nguy cơ mất an toàn",
+      "D. Thông báo đầy đủ với tập thể lớp để tạo cơ hội cùng góp ý và giúp đỡ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xây dựng môi trường tâm lí – xã hội an toàn đòi hỏi tôn trọng phẩm giá và quyền riêng tư của học sinh, không công khai bêu tên, nhưng vẫn phải chia sẻ trong phạm vi cần thiết khi có nguy cơ mất an toàn để kịp thời hỗ trợ, bảo vệ các em.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-d250-028",
+    "type": "ly-thuyet",
+    "question": "Điểm khác nhau căn bản giữa chức năng cầu nối và chức năng phối hợp lực lượng ngoài nhà trường là gì?",
+    "options": [
+      "A. Cầu nối gắn với đại diện tiếng nói của lớp; phối hợp ngoài trường gắn với huy động nguồn lực giáo dục",
+      "B. Cầu nối diễn ra thường xuyên; phối hợp ngoài trường thường xuất hiện khi có nhu cầu hoặc vấn đề cụ thể",
+      "C. Cầu nối chủ yếu trao đổi thông tin hai chiều; phối hợp ngoài trường chủ yếu tổ chức hoạt động chung",
+      "D. Cầu nối tập trung quan hệ lớp - nhà trường; phối hợp ngoài trường huy động gia đình và xã hội cùng giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chức năng cầu nối tập trung kết nối hai chiều giữa tập thể học sinh với ban giám hiệu và các lực lượng giáo dục trong nhà trường; còn chức năng phối hợp lực lượng ngoài nhà trường nhằm huy động gia đình, ban đại diện CMHS và các tổ chức xã hội cùng giáo dục học sinh.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-029",
+    "type": "ly-thuyet",
+    "question": "Hoạt động tìm hiểu, bảo tồn cảnh quan và bảo vệ môi trường thuộc mạch nào?",
+    "options": [
+      "A. Hoạt động hướng đến tự nhiên",
+      "B. Hoạt động hướng nghiệp",
+      "C. Hoạt động hướng vào bản thân",
+      "D. Hoạt động hướng đến xã hội"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mạch nội dung Hoạt động hướng đến tự nhiên trong CT HĐTN, HN (2018) gồm hai hoạt động: tìm hiểu và bảo tồn cảnh quan thiên nhiên; tìm hiểu và bảo vệ môi trường.",
+    "ref": "Mục 5.2.2"
+  },
+  {
+    "id": "gdh-d250-030",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên nhận thấy học sinh đang mất bình tĩnh nên tạm hoãn phê bình, lựa chọn thời điểm trao đổi riêng và dùng lời nói giữ được thể diện cho em. Tính chất nào nổi bật nhất?",
+    "options": [
+      "A. Tính độc lập trong thực hiện nhiệm vụ nghề nghiệp",
+      "B. Tính nghệ thuật trong ứng xử sư phạm",
+      "C. Tính khoa học trong xác định quy luật tâm lí",
+      "D. Tính sáng tạo trong thiết kế nội dung mới"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tính nghệ thuật trong ứng xử sư phạm thể hiện ở sự khéo léo, tinh tế, linh hoạt chọn thời điểm và lời nói phù hợp tâm lí học sinh để góp ý mà vẫn tôn trọng nhân cách, giữ thể diện cho các em.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-031",
+    "type": "ly-thuyet",
+    "question": "Hoạt động học sinh khám phá tính cách, khả năng và rèn thói quen tự phục vụ thuộc mạch nào?",
+    "options": [
+      "A. Hoạt động hướng đến xã hội",
+      "B. Hoạt động hướng đến tự nhiên",
+      "C. Hoạt động hướng vào bản thân",
+      "D. Hoạt động hướng nghiệp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mạch nội dung Hoạt động hướng vào bản thân gồm hoạt động khám phá bản thân (tính cách, khả năng) và hoạt động rèn luyện bản thân (nền nếp, thói quen tự phục vụ, kĩ năng thích ứng).",
+    "ref": "Mục 5.2.2"
+  },
+  {
+    "id": "gdh-d250-032",
+    "type": "ly-thuyet",
+    "question": "Hoạt động tìm hiểu nghề, rèn phẩm chất phù hợp và lập kế hoạch học tập theo định hướng nghề thuộc mạch nào?",
+    "options": [
+      "A. Hoạt động hướng vào bản thân",
+      "B. Hoạt động hướng nghiệp",
+      "C. Hoạt động hướng đến xã hội",
+      "D. Hoạt động hướng đến tự nhiên"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mạch nội dung Hoạt động hướng nghiệp gồm 3 hoạt động: tìm hiểu nghề nghiệp; rèn luyện phẩm chất, năng lực phù hợp định hướng nghề; lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp.",
+    "ref": "Mục 5.2.2"
+  },
+  {
+    "id": "gdh-d250-033",
+    "type": "ly-thuyet",
+    "question": "Điểm nào làm giáo dục trở thành một hiện tượng xã hội đặc biệt?",
+    "options": [
+      "A. Giáo dục nảy sinh trong xã hội loài người và thực hiện chức năng truyền thụ, lĩnh hội kinh nghiệm xã hội",
+      "B. Giáo dục chủ yếu là kết quả của sự trưởng thành sinh học và di truyền của cá nhân",
+      "C. Giáo dục tồn tại độc lập với nhu cầu duy trì và phát triển của đời sống xã hội",
+      "D. Giáo dục xuất hiện tự nhiên ở mọi loài có khả năng thích nghi với môi trường sống"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giáo dục là hiện tượng xã hội đặc biệt vì chỉ nảy sinh, phát triển và tồn tại vĩnh hằng trong xã hội loài người với chức năng đặc trưng là truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội giữa các thế hệ.",
+    "ref": "Mục 2.1.1"
+  },
+  {
+    "id": "gdh-d250-034",
+    "type": "ly-thuyet",
+    "question": "Khi nói đối tượng của hoạt động sư phạm là con người đang phát triển, kết luận nào có ý nghĩa trực tiếp nhất đối với giáo viên?",
+    "options": [
+      "A. Phải ưu tiên chuẩn hóa toàn bộ tác động để mọi học sinh được giáo dục giống nhau",
+      "B. Phải lấy kết quả cuối cùng làm căn cứ duy nhất để đánh giá tác động sư phạm",
+      "C. Phải xem học sinh là chủ thể có đặc điểm riêng và điều chỉnh tác động theo sự phát triển của các em",
+      "D. Phải hạn chế sự tham gia của các lực lượng khác để tránh tác động không đồng nhất"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đối tượng của hoạt động sư phạm là thế hệ trẻ đang hình thành, phát triển nhân cách và là chủ thể có ý thức, đặc điểm riêng; do đó giáo viên phải tôn trọng tính chủ thể và điều chỉnh tác động phù hợp với sự phát triển của từng em.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-035",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN muốn hiểu động cơ của một hành vi bất thường ở học sinh. Biện pháp nào nên ưu tiên?",
+    "options": [
+      "A. Hỏi ngay bạn thân của học sinh và lấy đó làm căn cứ kết luận",
+      "B. Kiểm tra toàn bộ hồ sơ gia đình trước khi tiếp xúc trực tiếp với học sinh",
+      "C. Trao đổi riêng trong không khí tin cậy, kết hợp đối chiếu với quan sát và các nguồn thông tin khác",
+      "D. Yêu cầu học sinh viết bản tường trình chi tiết trước tập thể lớp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Khi tìm hiểu động cơ hành vi bất thường, GVCN cần đàm thoại riêng khéo léo, tế nhị trong không khí tin cậy, tôn trọng nhân cách học sinh, đồng thời đối chiếu với quan sát và các nguồn thông tin khác để đánh giá khách quan.",
+    "ref": "Mục 4.2.1"
+  },
+  {
+    "id": "gdh-d250-036",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu và nội dung giáo dục thay đổi khi điều kiện kinh tế, khoa học và nhu cầu xã hội thay đổi. Điều này phản ánh rõ nhất tính chất nào?",
+    "options": [
+      "A. Tính xã hội - lịch sử của giáo dục",
+      "B. Tính giai cấp của giáo dục",
+      "C. Tính nhân văn của giáo dục",
+      "D. Tính phổ biến và vĩnh hằng của giáo dục"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tính xã hội – lịch sử khẳng định giáo dục luôn chịu sự quy định của cơ sở kinh tế, khoa học và nhu cầu xã hội từng thời kì nên mục tiêu, nội dung giáo dục tất yếu biến đổi theo lịch sử.",
+    "ref": "Mục 2.1.2"
+  },
+  {
+    "id": "gdh-d250-037",
+    "type": "ly-thuyet",
+    "question": "GVCN thay mặt hiệu trưởng theo dõi toàn diện tình hình một lớp, xây dựng kế hoạch và tổ chức giáo dục học sinh. Chức năng nào nổi bật nhất?",
+    "options": [
+      "A. Chức năng cố vấn cho hoạt động tự quản của tập thể học sinh",
+      "B. Cầu nối giữa lớp với các lực lượng trong trường",
+      "C. Quản lí - giáo dục học sinh một lớp",
+      "D. Tổ chức phối hợp các lực lượng ngoài trường"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng quản lí – giáo dục toàn diện học sinh một lớp thể hiện ở việc GVCN thay mặt hiệu trưởng theo dõi toàn diện tình hình lớp, xây dựng kế hoạch, tổ chức chỉ đạo hoạt động giáo dục và đánh giá kết quả rèn luyện của học sinh.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-038",
+    "type": "ly-thuyet",
+    "question": "Khi cố vấn tự quản, GVCN nên hành động như thế nào?",
+    "options": [
+      "A. Phân công nhiệm vụ rõ ràng và kiểm tra thường xuyên để bảo đảm hoạt động đúng tiến độ",
+      "B. Định hướng, hỗ trợ và bồi dưỡng để học sinh tự tổ chức, không làm thay công việc của lớp",
+      "C. Luân phiên nhiều học sinh điều hành để mọi em đều có trải nghiệm tự quản như nhau",
+      "D. Để cán bộ lớp tự lựa chọn cách thực hiện, GVCN chủ yếu đánh giá kết quả cuối cùng"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong vai trò cố vấn cho hoạt động tự quản, GVCN định hướng, hướng dẫn, hỗ trợ và bồi dưỡng kĩ năng cho cán bộ lớp để học sinh tự tổ chức công việc, không làm thay và cũng không khoán trắng.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-039",
+    "type": "ly-thuyet",
+    "question": "Khi có khách mời, học sinh công khai bày tỏ quan điểm, hỏi đáp và chia sẻ trải nghiệm, phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Phương pháp tổ chức sân khấu tương tác",
+      "B. Phương pháp tổ chức tọa đàm, hội nghị hoặc hội thảo chuyên đề",
+      "C. Phương pháp tổ chức diễn đàn và giao lưu",
+      "D. Phương pháp tổ chức trò chơi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phương pháp tổ chức diễn đàn, giao lưu có đặc trưng là học sinh được tiếp xúc, trò chuyện, công khai bày tỏ quan điểm, hỏi đáp và tương tác trực tiếp với khách mời, chuyên gia hoặc nhân vật điển hình.",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-040",
+    "type": "ly-thuyet",
+    "question": "Nhận định nào phân biệt đúng Chương trình giáo dục phổ thông với Chương trình giáo dục phổ thông tổng thể?",
+    "options": [
+      "A. Chương trình GDPT là văn bản quản lí; chương trình tổng thể là tài liệu hướng dẫn chuyên môn",
+      "B. Chương trình GDPT tổng thể tập trung mục tiêu và năng lực; chương trình GDPT tập trung kế hoạch giáo dục",
+      "C. Chương trình GDPT gồm chương trình tổng thể cùng các chương trình môn học và hoạt động giáo dục",
+      "D. Chương trình GDPT tổng thể áp dụng toàn quốc; chương trình GDPT được địa phương hóa ở từng tỉnh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo Luật Giáo dục 2019 và Thông tư 14/2017/TT-BGDĐT, Chương trình giáo dục phổ thông bao gồm Chương trình tổng thể (khung chương trình) cùng các chương trình môn học và hoạt động giáo dục.",
+    "ref": "Mục 3.1.3"
+  },
+  {
+    "id": "gdh-d250-041",
+    "type": "ly-thuyet",
+    "question": "Một thế hệ tiếp nhận kinh nghiệm lịch sử - xã hội từ thế hệ trước, biến chúng thành vốn sống và tiếp tục phát triển các giá trị ấy. Hiện tượng này phản ánh trực tiếp điều gì?",
+    "options": [
+      "A. Quá trình truyền thụ và lĩnh hội kinh nghiệm lịch sử - xã hội giữa các thế hệ nhằm hình thành nhân cách",
+      "B. Quá trình điều chỉnh hành vi cá nhân theo các nội quy của từng tổ chức xã hội",
+      "C. Quá trình cung cấp tri thức khoa học để người học hoàn thành yêu cầu của chương trình",
+      "D. Quá trình phát triển tự nhiên những năng lực đã có sẵn trong mỗi con người"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hiện tượng thế hệ sau tiếp nhận, biến kinh nghiệm xã hội của thế hệ trước thành vốn sống và sáng tạo phát triển thêm phản ánh trực tiếp bản chất của giáo dục: quá trình truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội giữa các thế hệ nhằm hình thành nhân cách.",
+    "ref": "Mục 2.1.1"
+  },
+  {
+    "id": "gdh-d250-042",
+    "type": "ly-thuyet",
+    "question": "GVCN thống nhất biện pháp hỗ trợ một học sinh với cha mẹ, tổ chức xã hội và chuyên gia địa phương. Chức năng nào nổi bật nhất?",
+    "options": [
+      "A. Quản lí hành chính của lớp",
+      "B. Cầu nối giữa lớp với các lực lượng trong nhà trường",
+      "C. Chức năng tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường",
+      "D. Chức năng cố vấn cho hoạt động tự quản của tập thể học sinh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Việc GVCN chủ động liên kết, thống nhất biện pháp hỗ trợ học sinh với cha mẹ, tổ chức xã hội và chuyên gia địa phương là biểu hiện trực tiếp của chức năng tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-043",
+    "type": "ly-thuyet",
+    "question": "GVCN tổng hợp nguyện vọng của lớp để phản ánh với ban giám hiệu, đồng thời truyền đạt chủ trương của trường đến học sinh. Chức năng nào nổi bật nhất?",
+    "options": [
+      "A. Tổ chức phối hợp các lực lượng ngoài nhà trường",
+      "B. Chức năng quản lí và giáo dục toàn diện học sinh một lớp",
+      "C. Cố vấn cho hoạt động tự quản của lớp",
+      "D. Cầu nối giữa tập thể học sinh với các lực lượng giáo dục trong nhà trường"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chức năng 'cầu nối' có hai chiều: GVCN vừa đại diện nhà trường truyền đạt chủ trương, kế hoạch đến học sinh, vừa đại diện lớp lắng nghe, tập hợp nguyện vọng của học sinh phản ánh với ban giám hiệu và các lực lượng trong trường.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-044",
+    "type": "ly-thuyet",
+    "question": "Giáo dục từ lớp 1 đến lớp 9 được gọi là giai đoạn giáo dục cơ bản vì lí do nào phù hợp nhất?",
+    "options": [
+      "A. Tập trung hình thành nền tảng phẩm chất, năng lực và học vấn phổ thông thiết yếu cho mọi học sinh",
+      "B. Hoàn thiện định hướng nghề nghiệp và chuẩn bị trực tiếp cho giáo dục đại học",
+      "C. Cung cấp chuyên môn nghề nghiệp ban đầu để học sinh tham gia thị trường lao động",
+      "D. Bảo đảm học sinh lựa chọn được ngành học theo sở thích và năng lực cá nhân"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giai đoạn giáo dục cơ bản (từ lớp 1 đến lớp 9) thực hiện nội dung giáo dục toàn diện, tích hợp nhằm trang bị nền tảng phẩm chất chủ yếu, năng lực cốt lõi và học vấn phổ thông thiết yếu cho mọi học sinh.",
+    "ref": "Mục 3.3.2"
+  },
+  {
+    "id": "gdh-d250-045",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên dùng kiến thức chuyên môn, phẩm chất, thái độ và cách ứng xử của chính mình để ảnh hưởng đến học sinh. Tình huống này nhấn mạnh đặc điểm nào?",
+    "options": [
+      "A. Mục đích giáo dục quyết định nội dung hoạt động sư phạm",
+      "B. Sản phẩm sư phạm chỉ bộc lộ sau một thời gian dài",
+      "C. Môi trường sư phạm quy định mức độ tham gia của người học",
+      "D. Nhân cách giáo viên là công cụ chủ yếu của hoạt động sư phạm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nhân cách của giáo viên (gồm kiến thức chuyên môn, phẩm chất đạo đức, thái độ, phong cách ứng xử) là công cụ quan trọng nhất và chủ yếu nhất mà giáo viên dùng để tác động vào nhân cách người học.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-046",
+    "type": "ly-thuyet",
+    "question": "Phương thức nào hướng học sinh đóng góp giá trị cho cộng đồng bằng hành động thực tế?",
+    "options": [
+      "A. Phương thức thể nghiệm và tương tác",
+      "B. Phương thức nghiên cứu",
+      "C. Phương thức khám phá",
+      "D. Phương thức cống hiến"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hình thức (phương thức) cống hiến tạo cơ hội cho học sinh trải nghiệm các giá trị xã hội thông qua những đóng góp thiết thực cho cộng đồng như hoạt động tình nguyện nhân đạo, lao động công ích, tuyên truyền.",
+    "ref": "Mục 5.3.3"
+  },
+  {
+    "id": "gdh-d250-047",
+    "type": "ly-thuyet",
+    "question": "Khi hỏi môn nào bắt buộc, lựa chọn hoặc tự chọn và có thời lượng bao nhiêu, cần tìm ở phần nào?",
+    "options": [
+      "A. Quan điểm xây dựng Chương trình GDPT tổng thể",
+      "B. Kế hoạch giáo dục trong Chương trình GDPT tổng thể",
+      "C. Yêu cầu cần đạt về phẩm chất, năng lực cốt lõi",
+      "D. Định hướng về phương pháp giáo dục và kiểm tra đánh giá"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch giáo dục trong Chương trình GDPT tổng thể quy định rõ hệ thống môn học và hoạt động giáo dục bắt buộc, môn học lựa chọn, môn học tự chọn cùng thời lượng (số tiết/năm học) cho từng cấp lớp.",
+    "ref": "Mục 3.1.3"
+  },
+  {
+    "id": "gdh-d250-048",
+    "type": "ly-thuyet",
+    "question": "Ý nghĩa quan trọng nhất của kế hoạch giáo dục lớp chủ nhiệm là gì?",
+    "options": [
+      "A. Liệt kê đầy đủ mọi hoạt động để chứng minh GVCN đã hoàn thành hồ sơ",
+      "B. Định hướng và tổ chức các hoạt động giáo dục thống nhất, chủ động, có hiệu quả",
+      "C. Ấn định trước toàn bộ tình huống để hạn chế việc điều chỉnh trong quá trình thực hiện",
+      "D. Phân chia trách nhiệm giữa các lực lượng để giảm vai trò trực tiếp của GVCN"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch giáo dục lớp chủ nhiệm có ý nghĩa vạch phương hướng phát triển tập thể, giúp các hoạt động diễn ra theo chương trình thống nhất, giúp GVCN và học sinh chủ động, tiết kiệm công sức và nâng cao hiệu quả giáo dục.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-049",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên dạy đúng kiến thức nhưng mọi quyết định giáo dục chỉ nhằm hoàn tất nội dung môn học. Điểm hạn chế căn bản nhất là gì?",
+    "options": [
+      "A. Chưa khai thác đầy đủ các phương tiện hỗ trợ dạy học hiện có",
+      "B. Chưa hướng hoạt động sư phạm tới sự hình thành và phát triển toàn diện nhân cách người học",
+      "C. Chưa dành đủ thời lượng cho các nội dung giáo dục ngoài môn học",
+      "D. Chưa tạo được sự thống nhất giữa kế hoạch cá nhân và kế hoạch tổ chuyên môn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục đích cốt lõi của hoạt động sư phạm là hình thành và phát triển toàn diện nhân cách người học; nếu mọi quyết định chỉ nhằm hoàn tất nội dung môn học thì giáo viên đã tách rời dạy học khỏi mục đích phát triển nhân cách toàn diện.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-050",
+    "type": "ly-thuyet",
+    "question": "'Tính chất hai mặt' của quá trình giáo dục được biểu hiện đúng nhất ở đâu?",
+    "options": [
+      "A. Sự phối hợp giữa nội dung giáo dục và phương pháp giáo dục trong cùng một hoạt động",
+      "B. Sự tồn tại đồng thời của quá trình dạy học và quá trình giáo dục theo nghĩa hẹp",
+      "C. Sự kết hợp giữa giáo dục nhà trường với giáo dục gia đình và giáo dục xã hội",
+      "D. Sự thống nhất giữa hoạt động chủ đạo của nhà giáo dục và hoạt động tích cực, tự giáo dục của người học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hoạt động giáo dục có tính hai mặt, biểu hiện ở sự thống nhất biện chứng giữa hoạt động chủ đạo của nhà giáo dục và hoạt động tự giác, tích cực, tự giáo dục của người học.",
+    "ref": "Mục 3.2.1"
+  },
+  {
+    "id": "gdh-d250-051",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên phê bình học sinh bằng lời lẽ xúc phạm dù mục đích là sửa lỗi. Nguyên tắc nào bị vi phạm trực tiếp nhất?",
+    "options": [
+      "A. Gắn giáo dục với thực tiễn đời sống",
+      "B. Nguyên tắc giáo dục trong tập thể và bằng tập thể",
+      "C. Nguyên tắc tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh",
+      "D. Nguyên tắc bảo đảm tính hệ thống và liên tục trong giáo dục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên tắc tôn trọng nhân cách kết hợp yêu cầu hợp lí đòi hỏi giáo viên nghiêm khắc nhưng tuyệt đối không xúc phạm thân thể, nhân phẩm hay dùng lời lẽ thô bạo đối với học sinh.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-052",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một hoạt động hấp dẫn nhưng không xác định rõ phẩm chất, năng lực cần hình thành. Nguyên tắc nào bị xem nhẹ nhất?",
+    "options": [
+      "A. Đảm bảo phù hợp đặc điểm lứa tuổi và cá nhân",
+      "B. Đảm bảo tính mục đích của hoạt động giáo dục",
+      "C. Nguyên tắc bảo đảm tính hệ thống và liên tục trong giáo dục",
+      "D. Đảm bảo giáo dục trong tập thể và bằng tập thể"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nguyên tắc đảm bảo tính mục đích đòi hỏi mọi hoạt động giáo dục đều phải xác định rõ mục tiêu, yêu cầu cần đạt về phẩm chất, năng lực học sinh, tránh tổ chức hoạt động chỉ vì hình thức hấp dẫn mà xa rời mục đích.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-053",
+    "type": "ly-thuyet",
+    "question": "Giáo viên thiết kế kế hoạch, tổ chức hoạt động và đánh giá kết quả phát triển phẩm chất, năng lực của học sinh. Đây chủ yếu là biểu hiện của nhóm năng lực nào?",
+    "options": [
+      "A. Năng lực tìm hiểu đặc điểm học sinh",
+      "B. Năng lực tự học và phát triển bản thân",
+      "C. Năng lực thiết kế, tổ chức dạy học và giáo dục",
+      "D. Năng lực phối hợp và hoạt động xã hội"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nhóm năng lực tổ chức dạy học và giáo dục của giáo viên phổ thông gồm 3 thành tố: thiết kế kế hoạch dạy học và giáo dục; tổ chức hoạt động theo kế hoạch; đánh giá kết quả dạy học và giáo dục học sinh.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-054",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên có kiến thức chuyên môn tốt nhưng thường xuyên thiếu trách nhiệm và không gương mẫu. Nhận xét nào chính xác nhất?",
+    "options": [
+      "A. Năng lực chuyên môn không thể thay thế cho sự thiếu hụt phẩm chất nghề nghiệp",
+      "B. Phẩm chất nghề nghiệp chỉ cần thiết khi giáo viên thực hiện công tác chủ nhiệm",
+      "C. Kết quả dạy học tốt có thể bù đắp đầy đủ những hạn chế trong lối sống nghề nghiệp",
+      "D. Yêu cầu về đạo đức chủ yếu thuộc về chuẩn mực cá nhân, không thuộc năng lực nghề"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nhân cách nhà giáo là sự thống nhất biện chứng giữa phẩm chất và năng lực; trong đó phẩm chất (trách nhiệm, đạo đức, gương mẫu) định hướng việc sử dụng năng lực nên năng lực chuyên môn không thể thay thế sự thiếu hụt phẩm chất nghề nghiệp.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-055",
+    "type": "ly-thuyet",
+    "question": "Bước đầu tiên trong xây dựng kế hoạch giáo dục lớp chủ nhiệm là gì?",
+    "options": [
+      "A. Phân tích, đánh giá tình hình và đặc điểm của lớp",
+      "B. Xây dựng nội dung hoạt động cụ thể",
+      "C. Phân công lực lượng và tiến độ thực hiện",
+      "D. Xác định mục tiêu, chỉ tiêu cần đạt"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong quy trình 6 bước xây dựng kế hoạch giáo dục lớp chủ nhiệm, Bước 1 là phân tích, đánh giá tình hình, đặc điểm lớp học (thuận lợi, khó khăn, mặt mạnh, mặt yếu) làm căn cứ đặt mục tiêu.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-056",
+    "type": "xu-ly-tinh-huong",
+    "question": "Cùng một mục tiêu nhưng giáo viên lựa chọn cách tác động khác nhau cho hai học sinh có hoàn cảnh và tính cách khác nhau. Đặc điểm nào nổi bật nhất?",
+    "options": [
+      "A. Tính lâu dài",
+      "B. Tính cá biệt",
+      "C. Tính phức hợp",
+      "D. Tính mục đích"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tính cá biệt của hoạt động giáo dục xuất phát từ sự khác nhau về tâm sinh lí, hoàn cảnh, tính cách của từng học sinh, đòi hỏi giáo viên lựa chọn cách tác động riêng phù hợp cho mỗi em dù cùng hướng tới một mục tiêu.",
+    "ref": "Mục 3.2.2"
+  },
+  {
+    "id": "gdh-d250-057",
+    "type": "ly-thuyet",
+    "question": "Một nhóm lập kế hoạch giảm rác nhựa, thiết kế thùng phân loại, truyền thông và công bố sản phẩm. Phương pháp nào nổi bật nhất?",
+    "options": [
+      "A. Phương pháp tổ chức hoạt động tình nguyện",
+      "B. Phương pháp tổ chức nghiên cứu khoa học",
+      "C. Phương pháp tổ chức hội thi",
+      "D. Phương pháp tổ chức dự án"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương pháp tổ chức dự án hướng dẫn học sinh tự lực thực hiện nhiệm vụ phức hợp gắn thực tiễn (lập kế hoạch, thiết kế thùng phân loại, truyền thông) và tạo ra, công bố sản phẩm cụ thể.",
+    "ref": "Mục 5.3.4"
+  },
+  {
+    "id": "gdh-d250-058",
+    "type": "ly-thuyet",
+    "question": "Một nhóm khảo sát số lượng rác nhựa, xử lí dữ liệu và rút ra kết luận về nguyên nhân. Phương pháp nào nổi bật nhất?",
+    "options": [
+      "A. Phương pháp tổ chức dự án",
+      "B. Phương pháp tổ chức lao động công ích",
+      "C. Phương pháp tổ chức tham quan",
+      "D. Phương pháp tổ chức nghiên cứu khoa học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương pháp tổ chức hoạt động nghiên cứu khoa học tổ chức học sinh tìm tòi vấn đề, thu thập và xử lí dữ liệu thực tiễn (khảo sát số lượng rác nhựa) để phân tích và rút ra kết luận khoa học về nguyên nhân.",
+    "ref": "Mục 5.3.4"
+  },
+  {
+    "id": "gdh-d250-059",
+    "type": "ly-thuyet",
+    "question": "Giáo viên phối hợp cha mẹ học sinh, tư vấn cho học sinh và xử lí mâu thuẫn giữa các lực lượng giáo dục. Đây chủ yếu thuộc nhóm năng lực nào?",
+    "options": [
+      "A. Năng lực phối hợp và hoạt động xã hội",
+      "B. Năng lực tự học, tự bồi dưỡng",
+      "C. Năng lực thiết kế, tổ chức dạy học và giáo dục",
+      "D. Năng lực nghiên cứu khoa học sư phạm ứng dụng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nhóm năng lực hoạt động xã hội của giáo viên phổ thông gồm: phối hợp các lực lượng giáo dục; giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội; và xử lí tình huống giáo dục.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-060",
+    "type": "ly-thuyet",
+    "question": "Ở giai đoạn tập thể mới hình thành, dấu hiệu nào phù hợp nhất?",
+    "options": [
+      "A. Cán bộ lớp tự tổ chức hiệu quả và cả lớp có kỉ luật tự giác",
+      "B. Dư luận tập thể lành mạnh đã điều chỉnh hành vi từng thành viên",
+      "C. Quan hệ và kỉ luật còn rời rạc, yêu cầu chủ yếu do giáo viên đặt ra",
+      "D. Các nhóm tích cực, thụ động và cá biệt đã phân hóa tương đối rõ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Giai đoạn tập thể hình thành (thường ở đầu cấp) có đặc trưng là tính tổ chức, kỉ luật còn rời rạc, học sinh chưa hiểu nhau, chưa có hoạt động chung bền vững và yêu cầu chủ yếu do giáo viên đặt ra.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-061",
+    "type": "ly-thuyet",
+    "question": "Trong nhà trường, vì sao giáo viên được xem là lực lượng nòng cốt của quá trình giáo dục?",
+    "options": [
+      "A. Vì giáo viên là người thường xuyên tiếp xúc, theo dõi và nắm thông tin về học sinh",
+      "B. Vì giáo viên trực tiếp tổ chức, định hướng và thực hiện các tác động dạy học, giáo dục đối với người học",
+      "C. Vì giáo viên tham gia xây dựng và triển khai các kế hoạch giáo dục của nhà trường",
+      "D. Vì giáo viên chịu trách nhiệm trực tiếp về chất lượng dạy học và giáo dục ở lớp mình phụ trách"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong nhà trường, giáo viên là lực lượng nòng cốt giữ vai trò chủ đạo vì trực tiếp tổ chức, định hướng, hướng dẫn và thực hiện các tác động dạy học, giáo dục có mục đích, kế hoạch khoa học đối với người học.",
+    "ref": "Mục 1.1.1"
+  },
+  {
+    "id": "gdh-d250-062",
+    "type": "ly-thuyet",
+    "question": "Nhận định nào giải thích thuyết phục nhất vì sao công nghệ khó thay thế hoàn toàn vai trò của giáo viên?",
+    "options": [
+      "A. Công nghệ chưa có khả năng cung cấp đủ nội dung kiến thức của mọi môn học",
+      "B. Học sinh chỉ tiếp nhận tri thức khi người truyền đạt có mặt trực tiếp trong lớp",
+      "C. Nhà trường cần giáo viên chủ yếu để kiểm soát thời gian và duy trì trật tự học tập",
+      "D. Giáo dục còn tác động bằng nhân cách, niềm tin, giá trị và quan hệ người với người"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Khoa học công nghệ không thể thay thế hoàn toàn giáo viên vì giáo viên không chỉ truyền đạt tri thức mà còn giáo dục nhân cách học sinh bằng chính nhân cách mẫu mực, niềm tin, giá trị và quan hệ giao tiếp người với người.",
+    "ref": "Mục 1.1.1"
+  },
+  {
+    "id": "gdh-d250-063",
+    "type": "ly-thuyet",
+    "question": "Trong hội thi/cuộc thi, yêu cầu nào giúp hoạt động có giá trị giáo dục thay vì chỉ chạy theo thành tích?",
+    "options": [
+      "A. Giảm tiêu chí chuyên môn để mọi học sinh đều có khả năng đạt thành tích",
+      "B. Tập trung truyền thông rộng để tạo động lực cạnh tranh giữa các cá nhân, tập thể",
+      "C. Ưu tiên phần thưởng có giá trị để thu hút số lượng người tham gia lớn",
+      "D. Mục tiêu, thể lệ và tiêu chí rõ ràng; theo dõi quá trình, khích lệ và đánh giá công bằng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Trong tổ chức hội thi/cuộc thi, giá trị giáo dục được bảo đảm khi kế hoạch nêu rõ mục tiêu, thể lệ, tiêu chí đánh giá ngay từ bước chuẩn bị, theo dõi hỗ trợ kích thích động cơ trong quá trình và đánh giá, khen thưởng công bằng.",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-064",
+    "type": "ly-thuyet",
+    "question": "Dấu hiệu phân biệt rõ nhất hoạt động tình nguyện với lao động công ích là gì?",
+    "options": [
+      "A. Tình nguyện do học sinh tự tổ chức; lao động công ích do giáo viên trực tiếp điều hành",
+      "B. Tình nguyện không tạo sản phẩm; lao động công ích luôn phải tạo sản phẩm vật chất",
+      "C. Tình nguyện nhấn mạnh hỗ trợ, chia sẻ tự nguyện; lao động công ích nhấn mạnh lao động vì lợi ích chung",
+      "D. Tình nguyện diễn ra ngoài trường; lao động công ích chỉ diễn ra trong khuôn viên trường"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cả hai đều thuộc hình thức cống hiến, nhưng hoạt động tình nguyện nhấn mạnh sự giúp đỡ, hỗ trợ, chia sẻ tự nguyện cho cộng đồng vì mục đích nhân đạo; còn lao động công ích nhấn mạnh trực tiếp thực hiện hoạt động lao động vì lợi ích chung.",
+    "ref": "Mục 5.3.3"
+  },
+  {
+    "id": "gdh-d250-065",
+    "type": "xu-ly-tinh-huong",
+    "question": "Kế hoạch ghi 'nâng cao tinh thần học tập' nhưng không có chỉ tiêu, thời gian hay biểu hiện cần đạt. Hạn chế nổi bật nhất là gì?",
+    "options": [
+      "A. Thiếu tính ổn định",
+      "B. Thiếu tính cụ thể",
+      "C. Thiếu tính trọng tâm",
+      "D. Thiếu tính toàn diện"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kế hoạch giáo dục phải bảo đảm tính cụ thể (rõ mục tiêu, chỉ tiêu đo lường được, thời gian, nội dung, biện pháp, kết quả dự kiến); ghi chung chung 'nâng cao tinh thần học tập' là thiếu tính cụ thể.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-066",
+    "type": "ly-thuyet",
+    "question": "Một học sinh chịu ảnh hưởng đồng thời từ gia đình, thầy cô, bạn bè, mạng xã hội và cộng đồng. Đặc điểm nào nổi bật nhất?",
+    "options": [
+      "A. Tính phức hợp của hoạt động giáo dục",
+      "B. Tính thống nhất của hoạt động giáo dục",
+      "C. Tính cá biệt của hoạt động giáo dục",
+      "D. Tính mục đích của hoạt động giáo dục"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tính phức hợp của hoạt động giáo dục thể hiện ở việc học sinh đồng thời chịu tác động nhiều chiều từ nhiều nhân tố: gia đình, nhà trường, thầy cô, bạn bè, mạng xã hội và cộng đồng.",
+    "ref": "Mục 3.2.2"
+  },
+  {
+    "id": "gdh-d250-067",
+    "type": "ly-thuyet",
+    "question": "Vì sao hoạt động và giao tiếp của cá nhân được xem là yếu tố trực tiếp của sự phát triển nhân cách?",
+    "options": [
+      "A. Vì hoạt động và giao tiếp giúp cá nhân thích nghi với yêu cầu của nhóm và cộng đồng",
+      "B. Vì thông qua đó cá nhân lĩnh hội, chuyển hóa các tác động bên ngoài thành phẩm chất của bản thân",
+      "C. Vì qua hoạt động và giao tiếp, cá nhân nhận được phản hồi từ những người xung quanh",
+      "D. Vì hoạt động và giao tiếp tạo môi trường để cá nhân bộc lộ những khả năng đã có"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hoạt động và giao tiếp của cá nhân giữ vai trò quyết định trực tiếp vì chỉ thông qua sự tham gia tích cực của chính mình, cá nhân mới lĩnh hội và chuyển hóa các tác động bên ngoài thành phẩm chất, năng lực của bản thân.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-068",
+    "type": "ly-thuyet",
+    "question": "Điểm khác nhau cốt lõi giữa nghiên cứu khoa học và dự án là gì?",
+    "options": [
+      "A. Nghiên cứu hướng đến kết luận dựa trên chứng cứ; dự án hướng đến giải quyết nhiệm vụ thực tiễn và tạo sản phẩm",
+      "B. Nghiên cứu chú trọng quy trình tạo chứng cứ; dự án chú trọng quy trình phối hợp và hoàn thành nhiệm vụ",
+      "C. Nghiên cứu thường có báo cáo kết luận; dự án thường có sản phẩm truyền thông hoặc vật chất",
+      "D. Nghiên cứu thường bắt đầu từ câu hỏi; dự án thường bắt đầu từ chủ đề và kế hoạch hành động"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cùng thuộc hình thức nghiên cứu, nhưng NCKH hướng đến thu thập, xử lí thông tin để rút ra kết luận hoặc giải pháp dựa trên chứng cứ; còn dự án hướng đến giải quyết một nhiệm vụ thực tiễn phức hợp và tạo ra sản phẩm cụ thể.",
+    "ref": "Mục 5.3.4"
+  },
+  {
+    "id": "gdh-d250-069",
+    "type": "ly-thuyet",
+    "question": "Giáo viên xác định nội dung tìm hiểu học sinh, lựa chọn nguồn thông tin, lập kế hoạch và vận dụng biện pháp tác động phù hợp. Đây chủ yếu thuộc nhóm năng lực nào?",
+    "options": [
+      "A. Năng lực tìm hiểu và nắm vững đặc điểm học sinh",
+      "B. Năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "C. Năng lực phối hợp và hoạt động xã hội",
+      "D. Năng lực thiết kế, tổ chức dạy học và giáo dục"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh gồm 5 thành tố: xác định nội dung tìm hiểu; xác định cách thức tìm hiểu; lập kế hoạch; thu thập và xử lí thông tin; vận dụng phương pháp tác động phù hợp.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-070",
+    "type": "ly-thuyet",
+    "question": "Nhà trường duy trì hoạt động rèn trách nhiệm trong nhiều năm học, theo dõi và củng cố thường xuyên. Dấu hiệu nào nổi bật nhất?",
+    "options": [
+      "A. Tính thống nhất của dạy học và giáo dục",
+      "B. Tính mục đích",
+      "C. Tính cá biệt",
+      "D. Tính lâu dài và liên tục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sự hình thành phẩm chất như tinh thần trách nhiệm là quá trình lâu dài, cần được duy trì, theo dõi và củng cố thường xuyên qua nhiều năm học; điều này phản ánh tính lâu dài và liên tục của hoạt động giáo dục.",
+    "ref": "Mục 3.2.2"
+  },
+  {
+    "id": "gdh-d250-071",
+    "type": "ly-thuyet",
+    "question": "Điểm cốt lõi phân biệt sân khấu tương tác với sân khấu biểu diễn thông thường là gì?",
+    "options": [
+      "A. Khán giả được tham gia đề xuất, thay đổi hoặc tiếp tục diễn biến để cùng giải quyết tình huống",
+      "B. Kịch bản được chuẩn bị trước và người diễn phải thể hiện đúng vai đã phân công",
+      "C. Hoạt động có phần nhận xét và đánh giá sau khi kết thúc biểu diễn",
+      "D. Nội dung sân khấu phải gắn với một thông điệp giáo dục cụ thể"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Điểm cốt lõi của sân khấu tương tác là diễn viên dừng lại ở thời điểm xuất hiện tình huống có vấn đề để tương tác với khán giả (lắng nghe đề xuất diễn tiếp hoặc mời khán giả lên sân khấu trực tiếp giải quyết tình huống).",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-072",
+    "type": "ly-thuyet",
+    "question": "Học sinh tìm hiểu di sản địa phương, thực hành lễ hội truyền thống và giới thiệu giá trị văn hóa cho cộng đồng. Chức năng nào nổi bật nhất?",
+    "options": [
+      "A. Chức năng kinh tế - sản xuất",
+      "B. Chức năng chính trị - tư tưởng",
+      "C. Chức năng văn hóa - xã hội",
+      "D. Chức năng định hướng nghề nghiệp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng văn hóa – xã hội của giáo dục thể hiện ở sứ mệnh bảo tồn, truyền tải và phát triển các giá trị văn hóa, di sản, lễ hội truyền thống của dân tộc và nhân loại qua các thế hệ.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-073",
+    "type": "ly-thuyet",
+    "question": "Môi trường có vai trò phù hợp nhất như thế nào đối với sự phát triển cá nhân?",
+    "options": [
+      "A. Chỉ ảnh hưởng đến hành vi bề ngoài, không liên quan đến sự hình thành nhân cách",
+      "B. Thay thế vai trò của giáo dục khi cá nhân sống trong môi trường thuận lợi",
+      "C. Quyết định sẵn giới hạn phát triển mà giáo dục và hoạt động không thể thay đổi",
+      "D. Tạo điều kiện và cung cấp các tác động xã hội có thể thúc đẩy hoặc hạn chế sự phát triển"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo quan điểm duy vật biện chứng, môi trường không quyết định sẵn hay thay thế giáo dục mà đóng vai trò tạo điều kiện và cung cấp các tác động tự nhiên, xã hội có thể thúc đẩy hoặc hạn chế sự phát triển nhân cách.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-074",
+    "type": "ly-thuyet",
+    "question": "Hoạt động quyên góp, thăm hỏi và hỗ trợ người gặp khó khăn thuộc phương pháp nào?",
+    "options": [
+      "A. Phương pháp tổ chức lao động công ích",
+      "B. Phương pháp tổ chức dự án",
+      "C. Phương pháp tổ chức hoạt động tình nguyện",
+      "D. Phương pháp tổ chức tham quan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phương pháp tổ chức hoạt động tình nguyện tổ chức học sinh trực tiếp giúp đỡ, hỗ trợ, chia sẻ (quyên góp, thăm hỏi người khó khăn) một cách tự nguyện vì mục đích tốt đẹp, không đòi hỏi lợi ích cá nhân.",
+    "ref": "Mục 5.3.3"
+  },
+  {
+    "id": "gdh-d250-075",
+    "type": "ly-thuyet",
+    "question": "Nhà trường tổ chức hoạt động giúp học sinh hiểu và thực hiện các chủ trương, trách nhiệm công dân. Chức năng nào nổi bật nhất?",
+    "options": [
+      "A. Chức năng văn hóa - xã hội",
+      "B. Chức năng kinh tế - sản xuất",
+      "C. Chức năng chính trị - tư tưởng",
+      "D. Chức năng tái sản xuất sức lao động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng chính trị – tư tưởng của giáo dục là phương thức tuyên truyền, phổ biến chủ trương, đường lối, chính sách, hình thành ý thức chính trị, trách nhiệm công dân và chuẩn mực xã hội cho thế hệ trẻ.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-076",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một học sinh có tiềm năng tốt nhưng chỉ tiến bộ rõ khi được tổ chức hoạt động phù hợp và bản thân tích cực rèn luyện. Tình huống này minh họa cách hiểu nào về vai trò của giáo dục?",
+    "options": [
+      "A. Giáo dục và môi trường có vai trò như nhau nên không thể xác định yếu tố chủ đạo",
+      "B. Giáo dục quyết định tuyệt đối kết quả phát triển, không phụ thuộc di truyền và môi trường",
+      "C. Giáo dục giữ vai trò chủ đạo nhưng phải thông qua hoạt động của cá nhân và phối hợp với các yếu tố khác",
+      "D. Giáo dục chỉ tạo điều kiện bên ngoài, còn sự phát triển hoàn toàn do yếu tố bẩm sinh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo quan điểm duy vật biện chứng, giáo dục không 'vạn năng' mà giữ vai trò chủ đạo: định hướng, tổ chức hoạt động phù hợp, phát huy tiềm năng di truyền và chỉ đạt kết quả khi thông qua hoạt động tích cực của cá nhân.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-077",
+    "type": "ly-thuyet",
+    "question": "Một kế hoạch bao quát học tập, đạo đức, trải nghiệm và phối hợp lực lượng nhưng xác định rõ ưu tiên của từng giai đoạn. Yêu cầu nào được thể hiện?",
+    "options": [
+      "A. Kết hợp tính toàn diện với tính trọng tâm",
+      "B. Kết hợp tính đại trà với tính cá biệt",
+      "C. Kết hợp tính cụ thể với tính ổn định",
+      "D. Kết hợp tính hệ thống với tính đồng loạt"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Yêu cầu xây dựng kế hoạch giáo dục là đảm bảo tính toàn diện (bao quát mọi mặt giáo dục, không xem nhẹ mặt nào) kết hợp tính trọng tâm (xác định rõ ưu tiên của từng giai đoạn, từng lớp).",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-078",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên giao cùng một nhiệm vụ cho mọi học sinh dù năng lực và hoàn cảnh rất khác nhau. Nguyên tắc nào bị xem nhẹ nhất?",
+    "options": [
+      "A. Đảm bảo giáo dục trong tập thể và bằng tập thể",
+      "B. Đảm bảo phối hợp nhà trường, gia đình và xã hội",
+      "C. Đảm bảo phù hợp đặc điểm lứa tuổi và đặc điểm cá nhân",
+      "D. Đảm bảo tính mục đích của hoạt động giáo dục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên tắc phù hợp đặc điểm lứa tuổi và đặc điểm cá nhân đòi hỏi phối hợp tính vừa sức chung với vừa sức riêng, đại trà với cá biệt; giao cùng một nhiệm vụ bất chấp sự khác biệt năng lực và hoàn cảnh là xem nhẹ nguyên tắc này.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-079",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên phát hiện vấn đề trong lớp, xây dựng kế hoạch khảo sát, thu thập dữ liệu và công bố kết quả cải tiến. Năng lực nào được thể hiện rõ nhất?",
+    "options": [
+      "A. Năng lực phối hợp và hoạt động xã hội",
+      "B. Năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "C. Năng lực tìm hiểu và nắm vững đặc điểm học sinh",
+      "D. Năng lực thiết kế, tổ chức dạy học và giáo dục"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng gồm: phát hiện vấn đề nghiên cứu; lập đề cương, kế hoạch; tổ chức nghiên cứu (khảo sát, thu thập dữ liệu); trình bày, công bố và đánh giá kết quả.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-080",
+    "type": "ly-thuyet",
+    "question": "Giáo viên xác định rõ phẩm chất, năng lực học sinh cần hình thành trước khi chọn nội dung và phương pháp. Đặc điểm nào nổi bật nhất?",
+    "options": [
+      "A. Tính cá biệt",
+      "B. Tính thống nhất của các hoạt động thành phần",
+      "C. Tính mục đích",
+      "D. Tính phức hợp, lâu dài và liên tục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tính mục đích là đặc điểm hàng đầu của hoạt động giáo dục: nhà giáo dục luôn xác định rõ mục tiêu, yêu cầu cần đạt về phẩm chất, năng lực học sinh trước khi lựa chọn nội dung và phương pháp tổ chức.",
+    "ref": "Mục 3.2.2"
+  },
+  {
+    "id": "gdh-d250-081",
+    "type": "ly-thuyet",
+    "question": "Dấu hiệu đặc trưng của giai đoạn tập thể phát triển là gì?",
+    "options": [
+      "A. Mọi thành viên đã tự đề ra yêu cầu cao hơn yêu cầu của giáo viên",
+      "B. Tập thể bắt đầu phân hóa thành các nhóm, đã có hoạt động chung nhưng tổ chức còn hạn chế",
+      "C. Dư luận tập thể ổn định, kỉ luật tự giác và tinh thần hợp tác vững chắc",
+      "D. Tập thể hoàn toàn phụ thuộc vào yêu cầu trực tiếp của giáo viên"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ở giai đoạn tập thể phát triển (giai đoạn 2), tập thể phân hóa thành 3 nhóm (tích cực làm nòng cốt, thụ động, chậm tiến/cá biệt), đã có hoạt động và quan hệ chung nhưng tổ chức, kỉ luật chung còn yếu.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-082",
+    "type": "ly-thuyet",
+    "question": "Yếu tố quyết định lớn đến hiệu quả của một chuyến tham quan giáo dục là gì?",
+    "options": [
+      "A. Kéo dài thời gian trải nghiệm để học sinh tự do khám phá đầy đủ",
+      "B. Tăng số lượng người hướng dẫn để cung cấp thật nhiều thông tin",
+      "C. Lựa chọn địa điểm nổi tiếng và có nhiều hoạt động giải trí",
+      "D. Chuẩn bị mục tiêu, nội dung, điều kiện và nhiệm vụ quan sát rõ ràng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Giáo trình nhấn mạnh hiệu quả của hoạt động tham quan phụ thuộc rất lớn vào bước chuẩn bị: xác định rõ mục tiêu, yêu cầu, nội dung, đi tiền trạm, lập kế hoạch và giao nhiệm vụ quan sát cụ thể cho học sinh.",
+    "ref": "Mục 5.3.2"
+  },
+  {
+    "id": "gdh-d250-083",
+    "type": "ly-thuyet",
+    "question": "Giáo viên tự đánh giá hạn chế, đặt mục tiêu cải thiện, học thêm công nghệ và điều chỉnh kế hoạch nghề nghiệp. Đây là biểu hiện trực tiếp của nhóm năng lực nào?",
+    "options": [
+      "A. Năng lực phối hợp và hoạt động xã hội",
+      "B. Năng lực tự học, tự bồi dưỡng và phát triển bản thân",
+      "C. Năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "D. Năng lực thiết kế, tổ chức dạy học và giáo dục"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhóm năng lực tự học, tự bồi dưỡng, phát triển bản thân bao gồm tự đánh giá, lập kế hoạch cải thiện, tự bồi dưỡng chuyên môn, thích ứng đổi mới và ứng dụng CNTT, ngoại ngữ.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-084",
+    "type": "ly-thuyet",
+    "question": "Việc lựa chọn hình thức, phương pháp, điều kiện thực hiện thuộc bước nào của kế hoạch?",
+    "options": [
+      "A. Xây dựng các biện pháp và điều kiện phù hợp với nội dung",
+      "B. Định hướng kiểm tra, đánh giá và điều chỉnh",
+      "C. Phân tích đặc điểm tình hình của lớp",
+      "D. Xác định mục tiêu và chỉ tiêu cần đạt"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong quy trình 6 bước lập kế hoạch giáo dục lớp chủ nhiệm, Bước 4 là xây dựng các biện pháp, hình thức, phương pháp và điều kiện, phương tiện phù hợp với từng nội dung hoạt động.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-085",
+    "type": "ly-thuyet",
+    "question": "Sau khi phân tích tình hình lớp, bước tiếp theo hợp lí nhất là gì?",
+    "options": [
+      "A. Phân công cán bộ lớp và các lực lượng tham gia",
+      "B. Lựa chọn ngay biện pháp tổ chức phù hợp",
+      "C. Xây dựng công cụ kiểm tra, đánh giá cuối kì",
+      "D. Xác định mục tiêu và chỉ tiêu cần đạt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo trình tự 6 bước lập kế hoạch giáo dục lớp chủ nhiệm, ngay sau Bước 1 (phân tích, đánh giá tình hình lớp) là Bước 2: xác định mục tiêu, chỉ tiêu cần đạt.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-086",
+    "type": "ly-thuyet",
+    "question": "Trong phương pháp trò chơi, bước nào cần thực hiện trước khi cho học sinh tham gia chính thức?",
+    "options": [
+      "A. Cho học sinh chơi thử rồi mới xác định tiêu chí đánh giá",
+      "B. Xác định mục đích, đối tượng, luật chơi và chuẩn bị điều kiện",
+      "C. Tổ chức nhận xét, rút kinh nghiệm về cách chơi",
+      "D. Chia nhóm và công bố kết quả mong đợi sau hoạt động"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong phương pháp tổ chức trò chơi, Bước 1 (Chuẩn bị) và phần đầu Bước 2 trước khi chơi thật yêu cầu xác định rõ đối tượng, mục đích, luật chơi, chuẩn bị điều kiện phương tiện và cho học sinh chơi thử nếu cần.",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-087",
+    "type": "ly-thuyet",
+    "question": "Khi mục tiêu và chỉ tiêu đã rõ, GVCN cần làm gì tiếp theo?",
+    "options": [
+      "A. Phân công lực lượng và xác định tiến độ",
+      "B. Xây dựng nội dung hoạt động giáo dục cụ thể",
+      "C. Phân tích lại toàn bộ đặc điểm của lớp",
+      "D. Định hướng kiểm tra và điều chỉnh kế hoạch"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong quy trình 6 bước xây dựng kế hoạch giáo dục lớp chủ nhiệm, sau Bước 2 (xác định mục tiêu, chỉ tiêu cần đạt) là Bước 3: xây dựng nội dung hoạt động giáo dục cụ thể.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-088",
+    "type": "ly-thuyet",
+    "question": "GVCN biến chuẩn mực chung thành truyền thống lớp, dùng ý kiến tập thể và mạng lưới tự quản để hỗ trợ từng học sinh điều chỉnh hành vi. Nguyên tắc nào nổi bật nhất?",
+    "options": [
+      "A. Đảm bảo tính mục đích của hoạt động giáo dục",
+      "B. Tôn trọng nhân cách kết hợp yêu cầu hợp lí",
+      "C. Nguyên tắc giáo dục trong tập thể và bằng tập thể",
+      "D. Phù hợp đặc điểm lứa tuổi và cá nhân"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên tắc giáo dục trong tập thể và bằng tập thể sử dụng truyền thống lớp, dư luận tập thể lành mạnh và mạng lưới tự quản như môi trường và phương tiện để điều chỉnh hành vi từng học sinh.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-089",
+    "type": "ly-thuyet",
+    "question": "Trong sự phát triển cá nhân, di truyền được xem là gì?",
+    "options": [
+      "A. Tiền đề vật chất ban đầu cung cấp những khả năng nhất định cho sự phát triển",
+      "B. Điều kiện xã hội tạo cơ hội để cá nhân tham gia các quan hệ và hoạt động",
+      "C. Yếu tố chủ đạo định hướng và tổ chức quá trình hình thành nhân cách",
+      "D. Yếu tố quyết định trực tiếp nội dung và hướng phát triển nhân cách"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong sự phát triển cá nhân, bẩm sinh – di truyền là tiền đề vật chất ban đầu cung cấp những tư chất, khả năng nhất định, không quyết định trước toàn bộ nhân cách.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-090",
+    "type": "ly-thuyet",
+    "question": "Giáo dục được xem là động lực phát triển xã hội nhưng không phải lực lượng duy nhất quyết định xã hội. Nhận định nào phù hợp nhất?",
+    "options": [
+      "A. Giáo dục chỉ phát huy vai trò sau khi kinh tế và khoa học đã phát triển hoàn chỉnh",
+      "B. Giáo dục chủ yếu phản ánh xã hội nên không có khả năng tác động trở lại xã hội",
+      "C. Giáo dục có thể tự tạo ra mọi điều kiện phát triển mà không phụ thuộc các lĩnh vực khác",
+      "D. Giáo dục tác động tích cực trong mối quan hệ biện chứng với kinh tế, chính trị và văn hóa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Giáo dục và xã hội có quan hệ biện chứng hai chiều: xã hội quy định giáo dục, đồng thời giáo dục là động lực tác động tích cực trở lại kinh tế, chính trị, văn hóa chứ không tách rời hay quyết định đơn lẻ.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-091",
+    "type": "ly-thuyet",
+    "question": "Nếu chuyên đề 'Ứng phó với căng thẳng' có chuyên gia tâm lí để học sinh hỏi đáp trực tiếp, phương pháp nào nổi bật hơn?",
+    "options": [
+      "A. Phương pháp tổ chức trò chơi giáo dục theo chủ đề",
+      "B. Phương pháp tổ chức diễn đàn và giao lưu",
+      "C. Phương pháp tổ chức sân khấu tương tác",
+      "D. Phương pháp tổ chức tọa đàm trong phạm vi nội bộ lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Khi có chuyên gia tâm lí làm đối tượng giao lưu để học sinh trực tiếp hỏi đáp, bày tỏ ý kiến và nhận tư vấn định hướng, phương pháp nổi bật nhất là tổ chức diễn đàn và giao lưu.",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-092",
+    "type": "ly-thuyet",
+    "question": "Cụm 'nâng cao dân trí' được xem là mục đích giáo dục khi câu hỏi đang nhấn mạnh điều gì?",
+    "options": [
+      "A. Tác động bảo tồn và chuyển giao văn hóa của giáo dục đối với cộng đồng",
+      "B. Cơ chế giáo dục trực tiếp tạo ra năng suất lao động và của cải vật chất",
+      "C. Đích lớn mà hệ thống giáo dục cần đạt trên bình diện xã hội",
+      "D. Mức độ phát triển nhận thức của một cá nhân sau một hoạt động cụ thể"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo Luật Giáo dục 2019, 'nâng cao dân trí, phát triển nguồn nhân lực, bồi dưỡng nhân tài' là mục đích giáo dục trên bình diện xã hội (đích lớn cấp vĩ mô mà hệ thống giáo dục quốc dân hướng tới).",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-093",
+    "type": "ly-thuyet",
+    "question": "Đặc trưng nào không thể thiếu để một nhóm học sinh trở thành tập thể?",
+    "options": [
+      "A. Có nội quy, không gian sinh hoạt riêng và cơ chế khen thưởng",
+      "B. Có số lượng thành viên ổn định, thành tích chung và giáo viên phụ trách",
+      "C. Có nhiều nhóm sở thích, sự cạnh tranh và phân công nhiệm vụ rõ ràng",
+      "D. Có mục đích chung, hoạt động chung, hệ thống quan hệ và tổ chức tự quản"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tập thể học sinh có 4 đặc trưng cơ bản không thể thiếu: có mục đích chung; có hoạt động chung; có hệ thống các quan hệ phức hợp; và có đội ngũ cán bộ tự quản do tập thể bầu chọn.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-094",
+    "type": "ly-thuyet",
+    "question": "Trong một chủ đề, học sinh học kiến thức, tham gia trải nghiệm, tự phản tỉnh và điều chỉnh hành vi. Đặc điểm nào nổi bật nhất?",
+    "options": [
+      "A. Tính mục đích do hoạt động được tổ chức theo một kế hoạch xác định",
+      "B. Tính cá biệt do mỗi học sinh có mức độ tham gia khác nhau",
+      "C. Tính phức hợp do có nhiều lực lượng giáo dục cùng tham gia",
+      "D. Tính thống nhất của dạy học, giáo dục, trải nghiệm và tự giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Đặc điểm thứ 4 của hoạt động giáo dục khẳng định hoạt động giáo dục tổng thể là sự thống nhất biện chứng giữa hoạt động dạy học, hoạt động giáo dục, trải nghiệm và hoạt động tự giáo dục của học sinh.",
+    "ref": "Mục 3.2.2"
+  },
+  {
+    "id": "gdh-d250-095",
+    "type": "ly-thuyet",
+    "question": "Sau khi xác định biện pháp, việc nào cần thực hiện trước khi hoàn thiện kế hoạch?",
+    "options": [
+      "A. Phân công lực lượng tham gia và thể hiện tiến độ thực hiện",
+      "B. Điều chỉnh lại mục tiêu giáo dục của cấp học",
+      "C. Tổ chức ngay hoạt động thử nghiệm trên toàn lớp",
+      "D. Đánh giá kết quả cuối cùng và rút kinh nghiệm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong quy trình 6 bước xây dựng kế hoạch giáo dục lớp chủ nhiệm, sau Bước 4 (xây dựng biện pháp, điều kiện) là Bước 5: phân công lực lượng tham gia và thể hiện tiến độ thực hiện.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-096",
+    "type": "ly-thuyet",
+    "question": "Bước cuối của quy trình xây dựng kế hoạch giáo dục lớp chủ nhiệm là gì?",
+    "options": [
+      "A. Định hướng kiểm tra, đánh giá và điều chỉnh việc thực hiện",
+      "B. Lựa chọn phương pháp và điều kiện tổ chức",
+      "C. Phân công nhiệm vụ cho các lực lượng tham gia",
+      "D. Xác định nội dung hoạt động theo từng giai đoạn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bước cuối cùng (Bước 6) trong quy trình xây dựng kế hoạch giáo dục lớp chủ nhiệm là định hướng kiểm tra, đánh giá và điều chỉnh việc thực hiện kế hoạch.",
+    "ref": "Mục 4.2.2"
+  },
+  {
+    "id": "gdh-d250-097",
+    "type": "ly-thuyet",
+    "question": "Học sinh dọn vệ sinh công viên, trồng cây và chăm sóc công trình chung thuộc phương pháp nào?",
+    "options": [
+      "A. Phương pháp tổ chức nghiên cứu khoa học",
+      "B. Phương pháp tổ chức lao động công ích",
+      "C. Phương pháp tổ chức dự án",
+      "D. Phương pháp tổ chức hoạt động tình nguyện"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phương pháp tổ chức lao động công ích tổ chức học sinh trực tiếp thực hiện các hoạt động lao động vì lợi ích chung của nhà trường, cộng đồng và xã hội như dọn vệ sinh công viên, trồng cây, chăm sóc công trình chung.",
+    "ref": "Mục 5.3.3"
+  },
+  {
+    "id": "gdh-d250-098",
+    "type": "ly-thuyet",
+    "question": "Chuyên đề 'Ứng phó với căng thẳng' chủ yếu để học sinh thảo luận nguyên nhân, biểu hiện và giải pháp nên dùng phương pháp nào?",
+    "options": [
+      "A. Phương pháp tổ chức tọa đàm hoặc hội thảo chuyên đề",
+      "B. Phương pháp tổ chức tham quan",
+      "C. Phương pháp tổ chức diễn đàn và giao lưu",
+      "D. Phương pháp tổ chức dự án"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Khi mục tiêu chủ yếu là để học sinh cùng thảo luận, phân tích nguyên nhân, biểu hiện và giải pháp cho một chủ đề nhằm đi đến nhận thức chung, phương pháp tổ chức tọa đàm hoặc hội thảo chuyên đề là phù hợp nhất.",
+    "ref": "Mục 5.3.1"
+  },
+  {
+    "id": "gdh-d250-099",
+    "type": "ly-thuyet",
+    "question": "Nhà trường tổ chức học sinh giải quyết một vấn đề thực tế tại địa phương và phối hợp chặt với gia đình. Nguyên tắc nào nổi bật nhất?",
+    "options": [
+      "A. Nguyên tắc bảo đảm tính hệ thống và liên tục trong giáo dục",
+      "B. Nguyên tắc tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh",
+      "C. Nguyên tắc giáo dục trong tập thể và bằng tập thể",
+      "D. Nguyên tắc gắn hoạt động giáo dục với thực tiễn đời sống và phối hợp các môi trường giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nguyên tắc gắn hoạt động giáo dục với thực tiễn đời sống, phối hợp nhà trường – gia đình – xã hội đòi hỏi tổ chức cho học sinh giải quyết vấn đề thực tế tại địa phương và thống nhất tác động với gia đình.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-100",
+    "type": "ly-thuyet",
+    "question": "Dấu hiệu nào cho thấy tập thể đã phát triển vững mạnh?",
+    "options": [
+      "A. Có nhiều hoạt động chung và cán bộ lớp được giáo viên lựa chọn",
+      "B. Dư luận lành mạnh, tổ chức chặt chẽ, kỉ luật tự giác và khả năng tự đề ra yêu cầu",
+      "C. Có sự phân hóa rõ giữa nhóm tích cực, thụ động và cá biệt",
+      "D. Các yêu cầu của giáo viên được thực hiện nghiêm nhờ kiểm tra thường xuyên"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giai đoạn tập thể phát triển vững mạnh (giai đoạn 3) có đặc trưng: dư luận tập thể lành mạnh vững chắc, tổ chức chặt chẽ, kỉ luật tự giác và yêu cầu của giáo viên đã chuyển hóa thành yêu cầu tự giác của chính tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-101",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu giáo dục khác mục đích giáo dục chủ yếu ở điểm nào?",
+    "options": [
+      "A. Mục tiêu do nhà trường xác định; mục đích do từng giáo viên xác định",
+      "B. Mục tiêu chủ yếu dùng để đánh giá; mục đích chủ yếu dùng để xây dựng chương trình",
+      "C. Mục tiêu gắn với nội dung cụ thể; mục đích gắn với phương pháp tổ chức giáo dục",
+      "D. Mục tiêu cụ thể hóa mục đích cho cấp học, ngành học hoặc hoạt động xác định"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mục đích giáo dục ở cấp độ vĩ mô (tổng quát của hệ thống), còn mục tiêu giáo dục ở cấp độ vi mô — cụ thể hóa mục đích cho từng bậc học, cấp học, ngành học hoặc hoạt động xác định.",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-102",
+    "type": "ly-thuyet",
+    "question": "Hoạt động giáo dục theo chủ đề thường xuyên khác hoạt động theo chủ đề định kì chủ yếu ở đâu?",
+    "options": [
+      "A. Hoạt động thường xuyên do GVCN phụ trách; hoạt động định kì chỉ do ban giám hiệu tổ chức",
+      "B. Quy mô, tần suất và thời gian triển khai; hoạt động định kì thường rộng hơn và cần chuẩn bị kĩ hơn",
+      "C. Hoạt động thường xuyên là tự chọn; hoạt động định kì luôn bắt buộc với từng học sinh",
+      "D. Hoạt động thường xuyên diễn ra ngoài trường; hoạt động định kì diễn ra trong lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hoạt động theo chủ đề thường xuyên diễn ra hằng tuần theo quy mô lớp (3–4 tuần/chủ đề); còn hoạt động định kì có quy mô khối/trường (1–2 hoạt động/học kì), nội dung tổng hợp, không gian rộng và đòi hỏi chuẩn bị kĩ hơn.",
+    "ref": "Mục 5.3.5"
+  },
+  {
+    "id": "gdh-d250-103",
+    "type": "ly-thuyet",
+    "question": "GVCN tổ chức sinh hoạt để học sinh trao đổi, hình thành quan điểm chung và điều chỉnh hành vi bằng dư luận tích cực. Biện pháp nào nổi bật nhất?",
+    "options": [
+      "A. Biện pháp giáo dục truyền thống và xây dựng dư luận tập thể lành mạnh",
+      "B. Biện pháp tổ chức mạng lưới tự quản vững mạnh",
+      "C. Biện pháp tổ chức phong trào thi đua học tập",
+      "D. Biện pháp đề ra mục tiêu phát triển theo từng giai đoạn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Biện pháp giáo dục truyền thống tốt và xây dựng dư luận tập thể lành mạnh được thực hiện qua sinh hoạt lớp, họp lớp, diễn đàn để học sinh bàn bạc, hình thành quan điểm chung tích cực và điều chỉnh hành vi.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-104",
+    "type": "ly-thuyet",
+    "question": "Ý nghĩa định hướng của mục đích, mục tiêu giáo dục thể hiện rõ nhất ở đâu?",
+    "options": [
+      "A. Xác định duy nhất mức độ đầu vào cần thiết để tuyển chọn người học",
+      "B. Chi phối việc lựa chọn nội dung, phương pháp, hình thức và cách đánh giá giáo dục",
+      "C. Quy định chi tiết mọi hành động của giáo viên trong từng tình huống cụ thể",
+      "D. Thay thế vai trò của kế hoạch giáo dục khi mục tiêu đã được phát biểu đầy đủ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giá trị định hướng của mục đích, mục tiêu giáo dục ở cấp độ nhà trường thể hiện rõ nhất ở việc chi phối lựa chọn, sử dụng và điều chỉnh nội dung, phương pháp, hình thức tổ chức và đánh giá giáo dục.",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-105",
+    "type": "ly-thuyet",
+    "question": "Phương pháp nào phù hợp nhất để theo dõi sự tiến bộ qua nhiều sản phẩm, minh chứng và tự đánh giá của học sinh?",
+    "options": [
+      "A. Đánh giá hồ sơ hoạt động trải nghiệm",
+      "B. Quan sát hành vi tức thời",
+      "C. Đánh giá sản phẩm đơn lẻ",
+      "D. Khảo sát phản hồi sau hoạt động"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phương pháp đánh giá hồ sơ hoạt động trải nghiệm theo dõi sự tiến bộ của học sinh qua hệ thống tài liệu minh chứng, sản phẩm được lưu giữ theo thời gian kết hợp với tự đánh giá và suy ngẫm của học sinh.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-106",
+    "type": "ly-thuyet",
+    "question": "Khi xây dựng mạng lưới tự quản, cách làm nào phù hợp nhất?",
+    "options": [
+      "A. Luân phiên mọi vị trí theo tuần mà không cần căn cứ năng lực hay nhiệm vụ",
+      "B. Lựa chọn, phân công rõ chức năng, bồi dưỡng phương pháp và theo dõi hỗ trợ cán bộ lớp",
+      "C. Giao toàn bộ quyền quyết định cho lớp trưởng để tạo sự thống nhất trong điều hành",
+      "D. Chọn học sinh có thành tích cao nhất vì năng lực học tập phản ánh năng lực lãnh đạo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xây dựng mạng lưới tự quản vững mạnh đòi hỏi GVCN lựa chọn đúng, phân công rõ chức năng nhiệm vụ từng vị trí, bồi dưỡng phương pháp làm việc và thường xuyên theo dõi, hỗ trợ, bảo vệ uy tín cán bộ lớp.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-107",
+    "type": "ly-thuyet",
+    "question": "Khi phối hợp đổi mới phương pháp dạy học, vai trò phù hợp của GVCN là gì?",
+    "options": [
+      "A. Tập trung kiểm tra kết quả cuối cùng thay vì theo dõi quá trình học tập",
+      "B. Thống nhất một phương pháp chung để mọi giáo viên bộ môn áp dụng với lớp",
+      "C. Phối hợp giáo viên bộ môn, theo dõi sự tham gia và hỗ trợ hình thành tính tích cực, tự học của học sinh",
+      "D. Trực tiếp dự giờ và điều chỉnh chuyên môn của từng giáo viên bộ môn"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Để đổi mới phương pháp dạy học nâng cao kết quả học tập của lớp, GVCN phối hợp với các giáo viên bộ môn, theo dõi sự tham gia của tất cả học sinh và hỗ trợ hình thành tính tích cực, chủ động, tự học cho các em.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-d250-108",
+    "type": "ly-thuyet",
+    "question": "Các nhóm học sinh cùng thực hiện nhiệm vụ, phụ thuộc tích cực, chịu trách nhiệm cá nhân và trình bày kết quả. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Phương pháp tổ chức thi đua",
+      "B. Thuyết trình",
+      "C. Hợp tác nhóm",
+      "D. Dự án"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phương pháp hợp tác trong nhóm có đặc trưng là học sinh làm việc trong nhóm nhỏ với trách nhiệm cá nhân, sự phụ thuộc và tương tác tích cực để hoàn thành nhiệm vụ chung và trình bày kết quả.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-109",
+    "type": "ly-thuyet",
+    "question": "Khi dùng mục tiêu làm căn cứ xem xét mức độ đạt được của học sinh, mục tiêu đang thực hiện ý nghĩa nào?",
+    "options": [
+      "A. Là công cụ lựa chọn nguồn lực vật chất cho giáo dục",
+      "B. Là tiêu chuẩn, thước đo đánh giá chất lượng giáo dục",
+      "C. Là phương tiện điều chỉnh cơ cấu tổ chức nhà trường",
+      "D. Là động lực thay thế hoạt động tự giáo dục của học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Khi dùng mục tiêu làm căn cứ đối chiếu mức độ đạt được về phẩm chất, năng lực của học sinh, mục tiêu giáo dục đang thực hiện ý nghĩa là tiêu chuẩn, thước đo đánh giá chất lượng giáo dục.",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-110",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN đã áp dụng nhiều biện pháp chung nhưng một số học sinh vẫn gặp khó khăn. Cách làm phù hợp nhất là gì?",
+    "options": [
+      "A. Tổ chức thêm phong trào thi đua để học sinh tự khắc phục hạn chế",
+      "B. Chuyển hoàn toàn trách nhiệm hỗ trợ cho giáo viên bộ môn có liên quan",
+      "C. Xác định đúng đối tượng, xây dựng nội dung phụ đạo hoặc bồi dưỡng và theo dõi tiến bộ từng giai đoạn",
+      "D. Tăng mức yêu cầu chung để học sinh có động lực nỗ lực theo tập thể"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo biện pháp phụ đạo học sinh yếu kém, bồi dưỡng học sinh giỏi, khi các biện pháp chung chưa hiệu quả, GVCN cần xác định đúng đối tượng, xây dựng nội dung phụ đạo/bồi dưỡng phù hợp và theo dõi tiến bộ từng giai đoạn.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-d250-111",
+    "type": "ly-thuyet",
+    "question": "Giáo viên muốn đánh giá chất lượng poster theo các tiêu chí nội dung, tính ứng dụng và hình thức. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Trao đổi ý kiến các bên",
+      "B. Khảo sát phản hồi",
+      "C. Quan sát",
+      "D. Đánh giá sản phẩm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương pháp đánh giá sản phẩm của học sinh đánh giá kết quả trải nghiệm thông qua sản phẩm cụ thể (như poster, video, báo cáo) theo các tiêu chí về nội dung, hình thức và tính hiệu quả, ứng dụng.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-112",
+    "type": "ly-thuyet",
+    "question": "Sau mỗi giai đoạn, giáo viên củng cố nội dung cũ, liên hệ nội dung mới và duy trì yêu cầu rèn luyện ở nhiều hoàn cảnh. Nguyên tắc nào nổi bật nhất?",
+    "options": [
+      "A. Nguyên tắc giáo dục trong tập thể và bằng tập thể",
+      "B. Tôn trọng nhân cách kết hợp yêu cầu hợp lí",
+      "C. Phù hợp đặc điểm lứa tuổi và cá nhân",
+      "D. Nguyên tắc bảo đảm tính hệ thống và liên tục trong giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nguyên tắc đảm bảo tính hệ thống, tính liên tục đòi hỏi mỗi kết quả giáo dục phải được củng cố, liên hệ nâng cao theo vòng xoáy ốc và duy trì rèn luyện thường xuyên trong mọi hoàn cảnh.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-113",
+    "type": "ly-thuyet",
+    "question": "Trong nghiên cứu khoa học của học sinh, việc thu thập và xử lí thông tin thực tiễn nhằm mục đích gì?",
+    "options": [
+      "A. Tạo chứng cứ để phân tích vấn đề và đề xuất giải pháp hoặc kết luận",
+      "B. Thay thế việc thu thập thông tin lí luận từ các tài liệu có liên quan",
+      "C. Hoàn thiện hình thức trình bày trước khi lựa chọn đề tài nghiên cứu",
+      "D. Xác định sản phẩm truyền thông cần công bố sau khi nghiên cứu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong Bước 5 của quy trình NCKH học sinh (thu thập, xử lí thông tin thực tiễn), học sinh thu thập và sàng lọc số liệu khách quan, tin cậy để làm chứng cứ phân tích thực trạng và đề xuất giải pháp hoặc kết luận.",
+    "ref": "Mục 5.3.4"
+  },
+  {
+    "id": "gdh-d250-114",
+    "type": "ly-thuyet",
+    "question": "Mục đích cốt lõi của đánh giá HĐTN là gì?",
+    "options": [
+      "A. Xác định thứ hạng tham gia để lựa chọn học sinh tiêu biểu cho hoạt động tiếp theo",
+      "B. Kiểm tra mức độ ghi nhớ kiến thức đã được giáo viên cung cấp trong chủ đề",
+      "C. Thu thập thông tin về mức độ đáp ứng yêu cầu cần đạt và sự tiến bộ để điều chỉnh, hỗ trợ",
+      "D. Đo mức độ hoàn thành sản phẩm cuối cùng để quy đổi thành điểm số"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo CT HĐTN 2018, mục đích cốt lõi của đánh giá HĐTN là thu thập thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt và sự tiến bộ của học sinh để định hướng, hỗ trợ và điều chỉnh hoạt động giáo dục.",
+    "ref": "Mục 5.4.1"
+  },
+  {
+    "id": "gdh-d250-115",
+    "type": "ly-thuyet",
+    "question": "Yếu tố nào thuộc môi trường tâm lí - xã hội của lớp?",
+    "options": [
+      "A. Bầu không khí giao tiếp, mối quan hệ và cảm giác an toàn, được tôn trọng",
+      "B. Học liệu, đồ dùng dạy học và phương tiện công nghệ",
+      "C. Quy mô lớp, số lượng bàn ghế và điều kiện vệ sinh",
+      "D. Diện tích phòng học, ánh sáng và cách sắp xếp thiết bị"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Môi trường tâm lí – xã hội của lớp học bao gồm bầu không khí giao tiếp, phong cách làm việc, sự gương mẫu của giáo viên, mối quan hệ GV–HS và HS–HS tạo cảm giác an toàn, được tôn trọng.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-d250-116",
+    "type": "ly-thuyet",
+    "question": "Trong phát triển nghề nghiệp, ứng dụng công nghệ thông tin có ý nghĩa phù hợp nhất khi nào?",
+    "options": [
+      "A. Khi giúp giáo viên mở rộng nguồn học liệu, hợp tác, tự bồi dưỡng và đổi mới hoạt động nghề nghiệp",
+      "B. Khi cung cấp minh chứng cho việc giáo viên đáp ứng yêu cầu về năng lực số",
+      "C. Khi giúp chuẩn hóa cách trình bày bài dạy và theo dõi tiến độ học tập của học sinh",
+      "D. Khi hỗ trợ giáo viên tiếp cận học liệu, quản lí dữ liệu và tương tác nghề nghiệp thuận lợi hơn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ứng dụng CNTT trong phát triển nghề nghiệp có ý nghĩa thiết thực nhất khi giúp giáo viên khai thác nguồn học liệu số phong phú, chia sẻ hợp tác với đồng nghiệp, tự bồi dưỡng và đổi mới hoạt động dạy học, giáo dục.",
+    "ref": "Mục 1.2.3"
+  },
+  {
+    "id": "gdh-d250-117",
+    "type": "ly-thuyet",
+    "question": "Giáo viên muốn ghi nhận hành vi hợp tác của học sinh trong quá trình hoạt động. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Khảo sát phản hồi bằng bảng hỏi",
+      "B. Đánh giá sản phẩm bằng rubric",
+      "C. Quan sát với phiếu ghi chép hoặc bảng kiểm",
+      "D. Đánh giá hồ sơ hoạt động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phương pháp quan sát thu thập thông tin trực tiếp về hành vi, thái độ hợp tác của học sinh trong quá trình hoạt động thông qua 3 công cụ đặc trưng: phiếu ghi chép sự kiện thường nhật, thang đo và bảng kiểm.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-118",
+    "type": "ly-thuyet",
+    "question": "Học sinh được hướng dẫn thực hiện nhiều lần một thao tác giao tiếp để hình thành kĩ năng ổn định. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Phương pháp đàm thoại",
+      "B. Phương pháp thực hành và luyện tập",
+      "C. Phương pháp giải quyết vấn đề",
+      "D. Phương pháp nêu gương"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phương pháp thực hành (luyện tập) tổ chức cho học sinh thực hiện lặp lại nhiều lần thao tác, hành động theo quy tắc, mẫu hành vi trong các tình huống khác nhau để hình thành kĩ năng, kĩ xảo ổn định.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-119",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu gần và mục tiêu xa trong xây dựng tập thể khác nhau chủ yếu ở đâu?",
+    "options": [
+      "A. Mục tiêu gần do giáo viên xác định, mục tiêu xa do học sinh tự lựa chọn",
+      "B. Mục tiêu gần nhấn mạnh kỉ luật, mục tiêu xa chỉ nhấn mạnh thành tích học tập",
+      "C. Mục tiêu gần dành cho cá nhân, mục tiêu xa chỉ dành cho toàn tập thể",
+      "D. Mức độ phức tạp và khoảng thời gian thực hiện, nhưng đều phục vụ hướng phát triển chung"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mục tiêu ngắn hạn (gần) đơn giản, thực hiện trong tuần/tháng để tạo hứng thú gần; mục tiêu dài hạn (xa) phức tạp hơn, đòi hỏi thời gian dài hơn để nuôi dưỡng ý chí — cả hai đều hướng tới sự phát triển chung của tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-120",
+    "type": "xu-ly-tinh-huong",
+    "question": "Sinh hoạt tổ chuyên môn chỉ dừng ở việc thông báo công việc hành chính. Hạn chế lớn nhất đối với phát triển nghề nghiệp là gì?",
+    "options": [
+      "A. Chưa tạo điều kiện để tổ trưởng kiểm tra thường xuyên hồ sơ cá nhân của giáo viên",
+      "B. Chưa kết hợp đủ các hình thức họp trực tiếp và trực tuyến trong cùng một buổi",
+      "C. Chưa phân chia đều thời gian phát biểu cho từng thành viên trong tổ",
+      "D. Chưa tạo được môi trường cùng học tập, phân tích thực hành và hỗ trợ cải tiến chuyên môn"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tổ chuyên môn là cộng đồng học tập chuyên môn giúp giáo viên chia sẻ, nghiên cứu bài học, phân tích thực hành và hỗ trợ nhau cải tiến; nếu chỉ thông báo hành chính sẽ đánh mất giá trị phát triển nghề nghiệp cốt lõi này.",
+    "ref": "Mục 1.2.3"
+  },
+  {
+    "id": "gdh-d250-121",
+    "type": "ly-thuyet",
+    "question": "Điểm khác nhau chủ yếu giữa quan sát sản phẩm và đánh giá sản phẩm là gì?",
+    "options": [
+      "A. Quan sát thường do người tổ chức thực hiện; đánh giá sản phẩm có thể kết hợp tự đánh giá và đánh giá đồng đẳng",
+      "B. Quan sát thường sử dụng bảng kiểm hành vi; đánh giá sản phẩm thường sử dụng rubric hoặc thang đánh giá",
+      "C. Quan sát thường diễn ra trong quá trình; đánh giá sản phẩm thường nổi bật khi sản phẩm đã hoàn thành",
+      "D. Quan sát thu thập nhanh thông tin; đánh giá sản phẩm đối chiếu sản phẩm với tiêu chí để kết luận chất lượng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Quan sát giúp thu thập thông tin nhanh chóng về biểu hiện bên ngoài hoặc sản phẩm, nhưng mang tính chủ quan; còn đánh giá sản phẩm đối chiếu sản phẩm hoàn chỉnh với các tiêu chuẩn, tiêu chí rõ ràng (bảng kiểm, thang đánh giá, rubric) để kết luận chất lượng.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-122",
+    "type": "ly-thuyet",
+    "question": "Ý nghĩa quan trọng nhất của việc giáo viên tự đánh giá theo chuẩn nghề nghiệp là gì?",
+    "options": [
+      "A. Xác định khoảng cách giữa năng lực hiện có và yêu cầu nghề nghiệp để lập kế hoạch phát triển",
+      "B. Thay thế việc nhận xét, hỗ trợ và đánh giá của các lực lượng quản lí",
+      "C. Xếp hạng giáo viên trong tổ chuyên môn theo một thang điểm thống nhất",
+      "D. Chứng minh giáo viên đã hoàn thành đầy đủ mọi yêu cầu nghề nghiệp trong năm học"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tự đánh giá theo Chuẩn nghề nghiệp giúp giáo viên nhận rõ điểm mạnh, hạn chế và khoảng cách giữa năng lực hiện có với yêu cầu nghề nghiệp để đặt mục tiêu, xây dựng kế hoạch tự bồi dưỡng và phát triển bản thân.",
+    "ref": "Mục 1.2.3"
+  },
+  {
+    "id": "gdh-d250-123",
+    "type": "ly-thuyet",
+    "question": "Giáo dục kỉ luật tích cực được hiểu đúng nhất như thế nào?",
+    "options": [
+      "A. Giao tập thể quyết định hình thức xử lí để phát huy sức mạnh dư luận",
+      "B. Thống nhất một mức xử lí cho mọi học sinh để bảo đảm công bằng",
+      "C. Sử dụng hình thức xử lí đủ mạnh để học sinh không lặp lại hành vi sai",
+      "D. Giúp học sinh nhận thức giá trị, tự giác điều chỉnh và chịu trách nhiệm về hành vi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kỉ luật tích cực không phải sự cưỡng bức mà là kết quả của giáo dục ý thức, giúp học sinh nhận thức giá trị của quy định, tự giác điều chỉnh và chịu trách nhiệm về hành vi của mình vì lợi ích chung.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-124",
+    "type": "ly-thuyet",
+    "question": "Ba điều kiện tổ chức HĐTN được khái quát đúng nhất là gì?",
+    "options": [
+      "A. Mục tiêu chương trình; nội dung chủ đề; kết quả đánh giá hoạt động",
+      "B. Kế hoạch nhà trường; phương pháp giáo dục; năng lực tự quản của học sinh",
+      "C. Nguồn kinh phí; thời khóa biểu; số lượng giáo viên tham gia từng chủ đề",
+      "D. Năng lực đội ngũ; cơ sở vật chất, thiết bị; sự đồng thuận của các lực lượng xã hội"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ba điều kiện tổ chức HĐTN ở nhà trường phổ thông được trình bày ở Mục 5.5 gồm: (1) Năng lực của đội ngũ cán bộ quản lí và giáo viên; (2) Cơ sở vật chất, thiết bị, phương tiện giáo dục; (3) Sự đồng thuận từ các lực lượng xã hội.",
+    "ref": "Mục 5.5"
+  },
+  {
+    "id": "gdh-d250-125",
+    "type": "ly-thuyet",
+    "question": "Vì sao không thể xem học sinh như nguyên liệu thụ động của hoạt động sư phạm?",
+    "options": [
+      "A. Vì hiệu quả giáo dục còn chịu ảnh hưởng của tập thể và môi trường xung quanh học sinh",
+      "B. Vì kết quả giáo dục không thể tách khỏi đặc điểm tâm sinh lí của từng học sinh",
+      "C. Vì học sinh vừa tiếp nhận tác động vừa chủ động phản hồi, tự giáo dục và phát triển bản thân",
+      "D. Vì học sinh có kinh nghiệm, nhu cầu và cách phản ứng khác nhau trước cùng một tác động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong hoạt động sư phạm, học sinh không phải nguyên liệu thụ động mà là chủ thể năng động, có ý thức: vừa tiếp nhận tác động sư phạm vừa chủ động phản hồi, tự giáo dục và tự hoàn thiện nhân cách.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-126",
+    "type": "ly-thuyet",
+    "question": "Định nghĩa nào phù hợp nhất với mục đích giáo dục?",
+    "options": [
+      "A. Mô hình nhân cách của người được giáo dục đáp ứng yêu cầu xã hội trong một giai đoạn lịch sử cụ thể",
+      "B. Tập hợp những nhiệm vụ nghề nghiệp mà nhà giáo dục phải hoàn thành",
+      "C. Kết quả đánh giá cụ thể sau một bài học hoặc một hoạt động giáo dục",
+      "D. Hệ thống nội dung, phương pháp và điều kiện được lựa chọn để tổ chức giáo dục"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giáo trình định nghĩa mục đích giáo dục là mô hình nhân cách của cá nhân người được giáo dục đáp ứng yêu cầu của xã hội trong một giai đoạn lịch sử cụ thể.",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-127",
+    "type": "ly-thuyet",
+    "question": "Căn cứ nào sau đây cần được xem xét đồng thời khi lựa chọn phương pháp giáo dục?",
+    "options": [
+      "A. Tính phổ biến của phương pháp và số lượng học sinh tham gia",
+      "B. Yêu cầu kiểm tra cuối kì và khả năng tạo sản phẩm hữu hình",
+      "C. Sở trường của giáo viên, thời lượng tiết học và mức độ thuận tiện",
+      "D. Mục tiêu, nội dung, đặc điểm người học và điều kiện thực tế"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Không có phương pháp giáo dục nào là vạn năng; khi lựa chọn và vận dụng cần xem xét đồng thời các cơ sở khoa học gồm: mục tiêu, nội dung, đặc điểm phương pháp, đặc điểm người học, năng lực nhà giáo dục và điều kiện thực tế.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-128",
+    "type": "ly-thuyet",
+    "question": "Giáo viên dùng lời nói có hệ thống để giải thích một chuẩn mực, giúp học sinh hiểu và tin vào chuẩn mực đó. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Phương pháp đàm thoại",
+      "B. Giao việc",
+      "C. Giảng giải",
+      "D. Phương pháp nêu gương"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phương pháp thuyết trình – giảng giải là cách thức nhà giáo dục dùng lời nói có hệ thống để trình bày, giải thích, chứng minh tri thức và chuẩn mực xã hội giúp học sinh hiểu và tin vào chuẩn mực đó.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-129",
+    "type": "ly-thuyet",
+    "question": "Phong trào thi đua học tập có ý nghĩa giáo dục khi nào?",
+    "options": [
+      "A. Tập trung khen thưởng học sinh đứng đầu để tạo hình mẫu cho số đông",
+      "B. Dùng kết quả thi đua làm căn cứ chính để đánh giá phẩm chất học sinh",
+      "C. Xếp hạng thường xuyên để tạo áp lực cạnh tranh và duy trì động cơ phấn đấu",
+      "D. Mục tiêu rõ, tiêu chí phù hợp, khách quan và khuyến khích sự tiến bộ của mọi học sinh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương pháp thi đua chỉ có ý nghĩa giáo dục khi có mục đích cụ thể, rõ ràng, tiêu chí phù hợp, bảo đảm khách quan, trung thực và động viên, khích lệ sự tiến bộ của mọi học sinh thay vì chỉ khen nhóm đứng đầu.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-130",
+    "type": "ly-thuyet",
+    "question": "Điểm khác nhau căn bản giữa thi đua và khen thưởng là gì?",
+    "options": [
+      "A. Thi đua nhấn mạnh so sánh mức độ hoàn thành; khen thưởng nhấn mạnh biểu dương chủ thể tiêu biểu",
+      "B. Thi đua tạo động lực phấn đấu trong quá trình; khen thưởng ghi nhận thành tích đã đạt",
+      "C. Thi đua tác động mạnh đến động lực tập thể; khen thưởng tác động rõ hơn đến động cơ cá nhân",
+      "D. Thi đua thường tổ chức theo phong trào; khen thưởng thường gắn với quy chế đánh giá của nhà trường"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Thi đua tác động trước và trong quá trình nhằm tạo động lực phấn đấu vươn lên; còn khen thưởng tác động sau hoạt động nhằm ghi nhận, khẳng định và biểu dương những thành tích đã đạt được.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-131",
+    "type": "ly-thuyet",
+    "question": "Biện pháp đầu tiên để nâng cao kết quả học tập của lớp là gì?",
+    "options": [
+      "A. Xây dựng và thực hiện nề nếp, nội quy, yêu cầu học tập rõ ràng",
+      "B. Tổ chức phụ đạo học sinh yếu và bồi dưỡng học sinh giỏi",
+      "C. Tăng cường kiểm tra, xếp hạng và thông báo kết quả học tập",
+      "D. Phát động phong trào thi đua với nhiều hình thức khen thưởng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong 5 biện pháp tổ chức hoạt động học tập nâng cao kết quả cho lớp chủ nhiệm, biện pháp đầu tiên là tổ chức xây dựng và thực hiện nề nếp, nội quy, yêu cầu học tập rõ ràng với sự thống nhất giữa giáo viên và học sinh.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-d250-132",
+    "type": "ly-thuyet",
+    "question": "Khi văn bản giáo dục mô tả kiểu con người cần hình thành với phẩm chất, năng lực và sức khỏe hài hòa, nội dung đó đang tiếp cận mục đích giáo dục ở bình diện nào và nhấn mạnh điều gì?",
+    "options": [
+      "A. Tạo ra cơ cấu lao động phù hợp với nhu cầu phát triển kinh tế từng thời kì",
+      "B. Hình thành và phát triển toàn diện nhân cách với phẩm chất, năng lực và sức khỏe",
+      "C. Phát hiện, tuyển chọn và bồi dưỡng nhân tài cho các lĩnh vực ưu tiên",
+      "D. Nâng cao mặt bằng dân trí và chất lượng nguồn nhân lực của quốc gia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trên bình diện cá nhân, mục đích giáo dục nhằm hình thành và phát triển toàn diện nhân cách con người Việt Nam hài hòa về phẩm chất, năng lực và sức khỏe đáp ứng yêu cầu thời kì mới.",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-133",
+    "type": "ly-thuyet",
+    "question": "Tình huống nào thể hiện trực tiếp nguyên lí 'học đi đôi với hành'?",
+    "options": [
+      "A. Nhà trường điều chỉnh chương trình theo nhu cầu phát triển của địa phương",
+      "B. Học sinh phân tích mối quan hệ giữa lí luận khoa học và thực tiễn sản xuất",
+      "C. Học sinh học quy tắc sơ cứu rồi thực hành các thao tác trên tình huống mô phỏng",
+      "D. Giáo viên dùng một vấn đề thực tế để minh họa ý nghĩa của một học thuyết xã hội"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên lí 'học đi đôi với hành' đòi hỏi việc học tập lí thuyết phải đi liền với luyện tập, thực hành, vận dụng vào thực tế; việc học quy tắc sơ cứu rồi thực hành thao tác mô phỏng thể hiện trực tiếp nguyên lí này.",
+    "ref": "Mục 2.3.2"
+  },
+  {
+    "id": "gdh-d250-134",
+    "type": "ly-thuyet",
+    "question": "Giáo viên đặt học sinh vào tình huống có mâu thuẫn cần giải quyết, hướng dẫn các em đề xuất và lựa chọn phương án. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Phương pháp giải quyết vấn đề",
+      "B. Phương pháp tổ chức thi đua",
+      "C. Phương pháp thuyết trình và giảng giải",
+      "D. Phương pháp luyện tập hành vi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phương pháp giải quyết vấn đề đặt học sinh vào tình huống có mâu thuẫn nhận thức/thực tiễn cần giải quyết, hướng dẫn các em đề xuất giả thuyết, lựa chọn phương án tối ưu và rút ra kết luận.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-135",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên ở trường vùng xa gặp khó khi triển khai chương trình mới. Giải pháp nào nên được ưu tiên trước?",
+    "options": [
+      "A. Tự tìm tài liệu và hạn chế trao đổi để tránh phụ thuộc vào ý kiến chưa thống nhất",
+      "B. Lập nhóm học tập nghề nghiệp với đồng nghiệp để cùng phân tích khó khăn, thử nghiệm và hỗ trợ nhau",
+      "C. Tạm giữ nguyên cách dạy cũ cho đến khi điều kiện cơ sở vật chất được cải thiện",
+      "D. Chờ chuyên gia bên ngoài cung cấp một quy trình hoàn chỉnh rồi áp dụng thống nhất"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kết nối, hợp tác, chia sẻ và lập cộng đồng/nhóm học tập nghề nghiệp với đồng nghiệp giúp các giáo viên cùng phân tích khó khăn khi triển khai chương trình mới, thử nghiệm và hỗ trợ nhau hiệu quả hơn làm đơn lẻ.",
+    "ref": "Mục 1.2.3"
+  },
+  {
+    "id": "gdh-d250-136",
+    "type": "ly-thuyet",
+    "question": "Khi giáo viên, học sinh, cha mẹ và cộng đồng cùng cung cấp nhận xét để thống nhất đánh giá, đó là phương pháp nào?",
+    "options": [
+      "A. Khảo sát phản hồi của học sinh",
+      "B. Trao đổi ý kiến của các bên liên quan",
+      "C. Đánh giá hồ sơ hoạt động",
+      "D. Quan sát có sự tham gia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phương pháp trao đổi ý kiến của các bên liên quan đòi hỏi giáo viên, học sinh, cha mẹ học sinh và các lực lượng liên quan trực tiếp trao đổi, thảo luận để thống nhất đánh giá, nhận xét về học sinh.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-137",
+    "type": "ly-thuyet",
+    "question": "Nội dung nào thuộc mục đích giáo dục Việt Nam trên bình diện xã hội?",
+    "options": [
+      "A. Giúp học sinh hoàn thành học vấn phổ thông và lựa chọn nghề nghiệp",
+      "B. Hình thành phẩm chất, năng lực theo yêu cầu của từng chủ đề giáo dục",
+      "C. Phát triển động cơ, thái độ, tri thức và kĩ năng của từng cá nhân",
+      "D. Nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Luật Giáo dục 2019 khẳng định mục đích giáo dục Việt Nam trên bình diện xã hội gồm 3 mục tiêu thống nhất biện chứng: nâng cao dân trí, phát triển nguồn nhân lực (đào tạo nhân lực), bồi dưỡng nhân tài.",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-138",
+    "type": "ly-thuyet",
+    "question": "Điểm nào phân biệt phát triển nghề nghiệp với việc tham dự một đợt tập huấn đơn lẻ?",
+    "options": [
+      "A. Phát triển nghề nghiệp thường gắn với kế hoạch bồi dưỡng được cá nhân và đơn vị thống nhất",
+      "B. Phát triển nghề nghiệp là quá trình lâu dài, liên tục, gắn với tự đánh giá và cải thiện thực hành nghề",
+      "C. Phát triển nghề nghiệp thường được ghi nhận qua chứng chỉ, sản phẩm hoặc minh chứng học tập nghề nghiệp",
+      "D. Phát triển nghề nghiệp tập trung vào bổ sung kiến thức môn học hơn các năng lực khác"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Khác với một đợt tập huấn đơn lẻ, phát triển nghề nghiệp giáo viên là quá trình lâu dài, liên tục suốt quá trình công tác, gắn với tự đánh giá, vận dụng thực hành và cải thiện phẩm chất, năng lực nghề nghiệp.",
+    "ref": "Mục 1.2.3"
+  },
+  {
+    "id": "gdh-d250-139",
+    "type": "ly-thuyet",
+    "question": "Bước đầu tiên của quy trình thiết kế kế hoạch chủ đề HĐTN là gì?",
+    "options": [
+      "A. Lựa chọn hình thức, phương pháp và phương tiện",
+      "B. Thiết kế nội dung hoạt động của chủ đề",
+      "C. Chuẩn bị tổ chức hoạt động",
+      "D. Xác định chủ đề, mục tiêu và yêu cầu cần đạt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Quy trình thiết kế kế hoạch chủ đề HĐTN gồm 5 bước, trong đó Bước 1 là xác định chủ đề, mục tiêu và yêu cầu cần đạt của chủ đề căn cứ vào chương trình HĐTN từng lớp.",
+    "ref": "Mục 5.6.1"
+  },
+  {
+    "id": "gdh-d250-140",
+    "type": "ly-thuyet",
+    "question": "Học sinh thực hiện nhiệm vụ phức hợp gắn thực tiễn trong thời gian nhất định và công bố sản phẩm. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Phương pháp giải quyết vấn đề",
+      "B. Phương pháp tổ chức dự án",
+      "C. Hợp tác nhóm",
+      "D. Thực hành"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phương pháp tổ chức dự án hướng dẫn học sinh thực hiện một nhiệm vụ học tập phức hợp gắn với thực tiễn trong thời gian, điều kiện xác định, kết hợp lí thuyết – thực hành và công bố sản phẩm cụ thể.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-141",
+    "type": "ly-thuyet",
+    "question": "Yếu tố nào thuộc môi trường vật chất lớp học?",
+    "options": [
+      "A. Niềm tin, động cơ và mức độ an toàn tâm lí của học sinh",
+      "B. Truyền thống, dư luận và hệ thống chuẩn mực của tập thể lớp",
+      "C. Không gian, thiết bị, cách bố trí và đồ dùng phục vụ học tập, giáo dục",
+      "D. Bầu không khí giao tiếp, phong cách làm việc và quan hệ giữa các thành viên"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Môi trường vật chất lớp học gồm không gian lớp học, ánh sáng, bàn ghế, trang trí, trang thiết bị, đồ dùng và học liệu phục vụ các hoạt động học tập, rèn luyện của học sinh.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-d250-142",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu rõ ràng giúp học sinh và giáo viên nỗ lực, chủ động hơn. Điều này thể hiện ý nghĩa nào?",
+    "options": [
+      "A. Thống nhất toàn bộ các lực lượng xã hội thành một chủ thể giáo dục",
+      "B. Quy định nội dung bắt buộc và nội dung lựa chọn của chương trình",
+      "C. Kích thích tính tích cực và tạo động lực cho hoạt động giáo dục",
+      "D. Bảo đảm tính giai cấp của hệ thống giáo dục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Một trong ba ý nghĩa cơ bản của mục đích, mục tiêu giáo dục là kích thích tính tích cực, tạo ra nhu cầu và động lực thúc đẩy học sinh và giáo viên chủ động, nỗ lực hoạt động.",
+    "ref": "Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-143",
+    "type": "ly-thuyet",
+    "question": "Giáo viên muốn tìm hiểu mức độ hứng thú, động cơ và cảm nhận của học sinh sau hoạt động. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Khảo sát phản hồi",
+      "B. Đánh giá hồ sơ",
+      "C. Quan sát",
+      "D. Đánh giá sản phẩm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phương pháp khảo sát phản hồi của học sinh dùng bảng hỏi, bảng khảo sát, phiếu điều tra nhằm tìm hiểu thái độ tham gia, mức độ quan tâm, động cơ, hứng thú và cảm nhận của học sinh sau hoạt động.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-144",
+    "type": "ly-thuyet",
+    "question": "Trong tổ chức HĐTN và các hoạt động giáo dục, GVCN có vai trò phù hợp nhất là gì?",
+    "options": [
+      "A. Trực tiếp thực hiện phần lớn nhiệm vụ để bảo đảm sản phẩm đạt yêu cầu",
+      "B. Tập trung tổ chức hoạt động ngoại khóa tách biệt với dạy học và giáo dục trên lớp",
+      "C. Thiết kế, phối hợp và tổ chức hoạt động gắn mục tiêu giáo dục, tạo cơ hội học sinh trực tiếp tham gia",
+      "D. Chỉ quản lí thời gian và an toàn, còn nội dung do học sinh tự xác định hoàn toàn"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong tổ chức HĐTN và các hoạt động giáo dục, GVCN có nhiệm vụ thiết kế, phối hợp và tổ chức đa dạng các hoạt động (Sinh hoạt dưới cờ, chủ đề, Sinh hoạt lớp, ngoại khóa) bám sát mục tiêu giáo dục để học sinh trực tiếp tham gia.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-d250-145",
+    "type": "ly-thuyet",
+    "question": "Khi sử dụng trách phạt, yêu cầu nào quan trọng nhất để vẫn bảo đảm ý nghĩa giáo dục?",
+    "options": [
+      "A. Khách quan, công bằng, tôn trọng nhân cách và tạo cơ hội sửa lỗi",
+      "B. Áp dụng thống nhất một hình thức cho mọi hành vi để tránh thiên vị",
+      "C. Ưu tiên hình thức mạnh để học sinh ghi nhớ hậu quả của hành vi",
+      "D. Tiến hành ngay trước tập thể để tăng sức răn đe và tính công khai"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Để trách phạt mang tính giáo dục, cần đảm bảo khách quan, công bằng, đúng mức, tôn trọng nhân cách học sinh, không trách phạt cả tập thể và sau trách phạt cần theo dõi, tạo cơ hội cho học sinh sửa lỗi.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-146",
+    "type": "ly-thuyet",
+    "question": "Giáo viên xây dựng hệ thống câu hỏi để học sinh trao đổi, suy nghĩ và tự rút ra kết luận. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "A. Giảng giải",
+      "B. Phương pháp đàm thoại",
+      "C. Phương pháp nêu gương",
+      "D. Kể chuyện"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phương pháp đàm thoại tổ chức trao đổi hai chiều thông qua hệ thống câu hỏi định hướng để học sinh suy nghĩ, bày tỏ quan điểm và tự rút ra kết luận, qua đó củng cố nhận thức, tình cảm và niềm tin.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-147",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên tạo ra quy trình hỗ trợ mới cho học sinh gặp khó khăn, sau đó tiếp tục điều chỉnh dựa trên phản hồi. Dấu hiệu nào được thể hiện rõ hơn?",
+    "options": [
+      "A. Tính sáng tạo",
+      "B. Tính nghệ thuật",
+      "C. Tính ổn định",
+      "D. Tính khoa học"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Việc chủ động kiến tạo một quy trình hỗ trợ mới và liên tục cải tiến dựa trên phản hồi thực tiễn thể hiện rõ tính sáng tạo của hoạt động sư phạm.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-148",
+    "type": "ly-thuyet",
+    "question": "Biện pháp tâm lí - giao tiếp của GVCN nhằm mục đích chủ yếu gì?",
+    "options": [
+      "A. Tạo bầu không khí dân chủ, cởi mở, động viên và thu hút học sinh tham gia tích cực",
+      "B. Thay thế các biện pháp tổ chức bằng quan hệ tình cảm giữa giáo viên và học sinh",
+      "C. Giảm yêu cầu học tập để hạn chế áp lực tâm lí cho học sinh",
+      "D. Thu thập thông tin cá nhân để kiểm soát chặt chẽ hành vi trong lớp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Biện pháp tâm lí – giao tiếp giúp GVCN xây dựng bầu không khí sư phạm dân chủ, cởi mở, động viên tinh thần, khích lệ đối thoại và lôi cuốn học sinh tích cực tham gia học tập, rèn luyện.",
+    "ref": "Mục 4.2.4"
+  },
+  {
+    "id": "gdh-d250-149",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên chọn cách nói tế nhị để học sinh tiếp nhận góp ý nhưng không tạo ra phương pháp mới. Dấu hiệu nào được thể hiện rõ hơn?",
+    "options": [
+      "A. Tính sáng tạo",
+      "B. Tính khoa học",
+      "C. Tính nghệ thuật",
+      "D. Tính độc lập"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tính nghệ thuật của hoạt động sư phạm thể hiện ở sự khéo léo, tế nhị trong giao tiếp, ứng xử để học sinh sẵn sàng tiếp nhận góp ý, dù giáo viên chưa sáng tạo ra phương pháp mới.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-150",
+    "type": "ly-thuyet",
+    "question": "Trong quy trình dự án, sau khi thực hiện dự án, bước tiếp theo là gì?",
+    "options": [
+      "A. Điều chỉnh lại chủ đề và mục đích dự án",
+      "B. Tổng hợp kết quả và công bố sản phẩm",
+      "C. Đánh giá dự án và rút kinh nghiệm",
+      "D. Xây dựng kế hoạch dự án chi tiết"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo quy trình 5 bước của phương pháp tổ chức dự án trong HĐTN: (1) Chọn chủ đề, mục đích -> (2) Xây dựng kế hoạch -> (3) Thực hiện dự án -> (4) Tổng hợp kết quả và công bố sản phẩm -> (5) Đánh giá dự án.",
+    "ref": "Mục 5.3.4"
+  },
+  {
+    "id": "gdh-d250-151",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên xử lí tình huống rất khéo nhưng chỉ lặp lại máy móc cách làm quen thuộc dù bối cảnh đã thay đổi. Nhận xét nào phù hợp nhất?",
+    "options": [
+      "A. Có tính độc lập nhưng thiếu môi trường sư phạm",
+      "B. Có tính nghệ thuật nhưng chưa thể hiện rõ tính sáng tạo",
+      "C. Có tính sáng tạo nhưng chưa thể hiện rõ tính khoa học",
+      "D. Có tính khoa học nhưng thiếu mục đích sư phạm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ứng xử khéo léo cho thấy giáo viên có tính nghệ thuật, nhưng việc lặp lại máy móc cách làm cũ bất chấp bối cảnh đã thay đổi cho thấy giáo viên chưa thể hiện rõ tính sáng tạo sư phạm.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-152",
+    "type": "ly-thuyet",
+    "question": "Quan hệ đúng giữa mục đích, nhiệm vụ và nội dung giáo dục là gì?",
+    "options": [
+      "A. Nội dung xác định mục đích, còn nhiệm vụ chỉ dùng để đánh giá kết quả cuối cùng",
+      "B. Mục đích và nội dung đồng nhất, còn nhiệm vụ là cách thức tổ chức hoạt động",
+      "C. Nhiệm vụ tạo nên nội dung hoạt động, còn nội dung quyết định toàn bộ mục đích giáo dục",
+      "D. Mục đích, nhiệm vụ định hướng; nội dung là hệ thống kinh nghiệm được lựa chọn để thực hiện định hướng đó"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Trong cấu trúc thành tố của hoạt động giáo dục, mục đích và nhiệm vụ giữ vai trò định hướng, quy định nội dung; còn nội dung là hệ thống kinh nghiệm, giá trị xã hội được chọn lọc, gia công sư phạm để thực hiện định hướng đó.",
+    "ref": "Mục 3.3.2"
+  },
+  {
+    "id": "gdh-d250-153",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên giao nhiệm vụ quá dễ so với năng lực của học sinh. Nguyên tắc nào bị xem nhẹ rõ nhất?",
+    "options": [
+      "A. Nguyên tắc giáo dục trong tập thể và bằng tập thể",
+      "B. Gắn hoạt động giáo dục với thực tiễn đời sống",
+      "C. Phù hợp đặc điểm lứa tuổi và cá nhân, bảo đảm tính vừa sức",
+      "D. Tôn trọng nhân cách kết hợp yêu cầu hợp lí"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên tắc phù hợp đặc điểm lứa tuổi và cá nhân yêu cầu đảm bảo tính vừa sức (cả vừa sức chung và vừa sức riêng); giao nhiệm vụ quá dễ không tạo động lực phát triển và dễ khiến học sinh sao nhãng, mất trật tự.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-154",
+    "type": "ly-thuyet",
+    "question": "Yêu cầu cần đạt 'nhận diện được dấu hiệu căng thẳng' thuộc mức nào và vì sao?",
+    "options": [
+      "A. Mức đánh giá, vì học sinh phải nhận xét hiệu quả của cách ứng phó",
+      "B. Mức vận dụng, vì học sinh phải lựa chọn và thực hiện cách ứng phó",
+      "C. Mức biết, vì học sinh cần nhận ra và gọi đúng dấu hiệu trong tình huống",
+      "D. Mức hiểu, vì học sinh phải giải thích nguyên nhân và hậu quả của căng thẳng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo bảng Từ ngữ thể hiện mức độ đáp ứng yêu cầu cần đạt của CT HĐTN, HN (2018), động từ 'nhận diện được' thuộc mức độ Biết vì học sinh cần nhận ra và gọi đúng dấu hiệu trong tình huống.",
+    "ref": "Mục 5.6.1 (CT HĐTN-HN 2018)"
+  },
+  {
+    "id": "gdh-d250-155",
+    "type": "ly-thuyet",
+    "question": "Nhận định nào thể hiện đầy đủ nhất ý nghĩa xã hội của mục đích lao động sư phạm?",
+    "options": [
+      "A. Cung cấp cho xã hội lực lượng có kiến thức chuyên môn ở từng lĩnh vực cụ thể",
+      "B. Góp phần hình thành con người, tái sản xuất sức lao động xã hội và thúc đẩy phát triển",
+      "C. Duy trì kỉ luật học đường và bảo đảm hoạt động nhà trường diễn ra ổn định",
+      "D. Bảo đảm người học hoàn thành chương trình và đạt kết quả đánh giá theo quy định"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xét trên bình diện xã hội, mục đích của hoạt động sư phạm là hình thành và phát triển toàn diện nhân cách con người, qua đó góp phần 'sáng tạo ra con người', tái sản xuất sức lao động xã hội và thúc đẩy xã hội phát triển.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-156",
+    "type": "ly-thuyet",
+    "question": "Yêu cầu cần đạt 'đề xuất và thực hiện được giải pháp bảo vệ môi trường' thuộc mức nào?",
+    "options": [
+      "A. Mức biết, vì học sinh nhận diện được các hành vi ảnh hưởng đến môi trường",
+      "B. Mức hiểu, vì học sinh giải thích được ý nghĩa của hoạt động bảo vệ môi trường",
+      "C. Mức vận dụng, vì học sinh dùng hiểu biết để tạo và thực hiện phương án thực tế",
+      "D. Mức phản hồi, vì học sinh bày tỏ thái độ với kết quả của hoạt động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo bảng Từ ngữ thể hiện mức độ đáp ứng yêu cầu cần đạt của CT HĐTN, HN (2018), các động từ 'đề xuất được' và 'thực hiện được' thuộc mức độ Vận dụng vì học sinh dùng hiểu biết để xây dựng và thực thi phương án thực tế.",
+    "ref": "Mục 5.6.1 (CT HĐTN-HN 2018)"
+  },
+  {
+    "id": "gdh-d250-157",
+    "type": "ly-thuyet",
+    "question": "Sau khi đã nêu các phương án xử lí tình huống, bước tiếp theo hợp lí nhất là gì?",
+    "options": [
+      "A. Phân tích, lựa chọn phương án tối ưu và dự kiến hệ quả",
+      "B. Rút kết luận sư phạm trước khi kiểm chứng phương án",
+      "C. Chuyển tình huống cho lực lượng khác để bảo đảm khách quan",
+      "D. Thực hiện đồng thời các phương án để so sánh hiệu quả"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong Bước 3 của quy trình giải quyết tình huống giáo dục, sau khi nêu các giả thuyết về phương án giải quyết, nhà giáo dục cần phân tích, dự kiến hệ quả để lựa chọn phương án tối ưu trước khi chứng minh giả thuyết.",
+    "ref": "Mục 3.3.6"
+  },
+  {
+    "id": "gdh-d250-158",
+    "type": "ly-thuyet",
+    "question": "Trình tự tổ chức một nhiệm vụ trong HĐTN phù hợp nhất là gì?",
+    "options": [
+      "A. Nêu mục tiêu - cung cấp kết luận - thực hiện - kiểm tra sản phẩm",
+      "B. Chia nhóm - báo cáo - thực hiện - nhận xét, đánh giá",
+      "C. Chuyển giao nhiệm vụ - thực hiện - báo cáo, thảo luận - nhận xét, đánh giá, kết luận",
+      "D. Chuyển giao - nhận xét - thực hiện - tổng hợp sản phẩm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong Mục 5.6.5, tiến trình tổ chức mỗi hoạt động học tập/trải nghiệm cụ thể gồm 4 bước: (1) Chuyển giao nhiệm vụ; (2) Thực hiện nhiệm vụ; (3) Báo cáo, thảo luận; (4) Nhận xét, kết luận, đánh giá.",
+    "ref": "Mục 5.6.5"
+  },
+  {
+    "id": "gdh-d250-159",
+    "type": "ly-thuyet",
+    "question": "Giáo viên muốn biết học sinh có chủ động hợp tác trong quá trình hoạt động hay không. Phương pháp đánh giá nào phù hợp nhất?",
+    "options": [
+      "A. Đánh giá hồ sơ hoạt động",
+      "B. Quan sát bằng phiếu ghi chép hoặc bảng kiểm",
+      "C. Đánh giá sản phẩm bằng rubric",
+      "D. Khảo sát phản hồi bằng bảng hỏi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Để biết học sinh có chủ động hợp tác trong quá trình hoạt động hay không (hành vi, thái độ đang diễn ra), phương pháp phù hợp nhất là quan sát kết hợp phiếu ghi chép sự kiện thường nhật hoặc bảng kiểm.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-160",
+    "type": "ly-thuyet",
+    "question": "Đánh giá kết quả giáo dục học sinh cần tập trung nhất vào nội dung nào?",
+    "options": [
+      "A. Mức độ tuân thủ nội quy và thái độ đối với giáo viên chủ nhiệm",
+      "B. Số lượng hoạt động tập thể và phong trào học sinh đã tham gia",
+      "C. Thành tích học tập và thứ hạng của học sinh trong tập thể lớp",
+      "D. Sự hình thành, phát triển phẩm chất, năng lực và tiến bộ của học sinh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nội dung đánh giá kết quả giáo dục theo CT GDPT 2018 tập trung vào quá trình học tập, sự tiến bộ và mức độ hình thành, phát triển các phẩm chất chủ yếu và năng lực cốt lõi đáp ứng yêu cầu cần đạt.",
+    "ref": "Mục 3.3.4"
+  },
+  {
+    "id": "gdh-d250-161",
+    "type": "ly-thuyet",
+    "question": "Yêu cầu phẩm chất nào giúp GVCN xây dựng quan hệ giáo dục tích cực với học sinh?",
+    "options": [
+      "A. Đặt yêu cầu đồng đều để mọi học sinh được đối xử hoàn toàn giống nhau",
+      "B. Yêu thương học sinh, tôn trọng và tin tưởng vào khả năng phát triển của các em",
+      "C. Giữ khoảng cách nghiêm khắc để bảo đảm tính khách quan trong quản lí",
+      "D. Ưu tiên kết quả chung của lớp hơn nhu cầu riêng của từng học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong 6 yêu cầu về phẩm chất và năng lực của GVCN, tình yêu thương học sinh, sự tôn trọng và tin tưởng vào khả năng phát triển của các em là nền tảng xây dựng quan hệ giáo dục tích cực, thân thiện.",
+    "ref": "Mục 4.3"
+  },
+  {
+    "id": "gdh-d250-162",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một phụ huynh yêu cầu GVCN công khai lỗi của học sinh khác để bảo vệ con mình. Cách xử lí phù hợp nhất là gì?",
+    "options": [
+      "A. Cung cấp thông tin cần thiết để phụ huynh hiểu đầy đủ nguyên nhân và trách nhiệm từng em",
+      "B. Chuyển toàn bộ vụ việc cho ban giám hiệu để tránh ảnh hưởng quan hệ với phụ huynh",
+      "C. Trao đổi trên cơ sở dữ kiện, bảo mật thông tin cá nhân và tập trung giải pháp bảo đảm quyền lợi các học sinh",
+      "D. Từ chối trao đổi mọi nội dung vì phụ huynh không có quyền tham gia giải quyết"
+    ],
+    "correctAnswer": 2,
+    "explanation": "GVCN cần trao đổi trên cơ sở dữ kiện khách quan, đồng thời tuân thủ nguyên tắc bảo vệ phẩm giá, quyền riêng tư của mọi học sinh (không công khai bêu lỗi học sinh khác) và tập trung vào giải pháp giáo dục bảo đảm quyền lợi các em.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-d250-163",
+    "type": "ly-thuyet",
+    "question": "Năm hoạt động trong tiến trình chủ đề HĐTN được sắp xếp theo trình tự nào?",
+    "options": [
+      "A. Khởi động - cung cấp kiến thức - luyện tập - kiểm tra - tổng kết hoạt động",
+      "B. Kết nối kinh nghiệm - khám phá, chiêm nghiệm - thực hành - vận dụng - đánh giá, kết thúc",
+      "C. Kết nối kinh nghiệm - thực hành - khám phá - vận dụng - đánh giá, kết thúc",
+      "D. Khám phá - kết nối kinh nghiệm - thực hành - đánh giá - vận dụng, mở rộng"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tiến trình tổ chức một chủ đề HĐTN được thiết kế theo chuỗi 5 hoạt động: (1) Khởi động, kết nối kinh nghiệm; (2) Khám phá, chiêm nghiệm; (3) Thực hành/luyện tập; (4) Vận dụng/mở rộng; (5) Đánh giá và kết thúc chủ đề.",
+    "ref": "Mục 5.6.5"
+  },
+  {
+    "id": "gdh-d250-164",
+    "type": "ly-thuyet",
+    "question": "Cách nào phân biệt chức năng giáo dục với mục đích giáo dục chính xác nhất?",
+    "options": [
+      "A. Chức năng nói giáo dục tác động gì đến xã hội; mục đích nói giáo dục hướng tới kết quả nào",
+      "B. Chức năng áp dụng ở cấp độ cá nhân; mục đích chỉ áp dụng ở cấp độ xã hội",
+      "C. Chức năng được quy định bởi nội dung; mục đích được quy định bởi phương pháp",
+      "D. Chức năng là kết quả ngắn hạn; mục đích là hình thức tổ chức lâu dài"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chức năng xã hội của giáo dục trả lời giáo dục tác động gì tới xã hội (kinh tế – sản xuất, chính trị – tư tưởng, văn hóa – xã hội); còn mục đích giáo dục xác định kết quả/mô hình nhân cách mà giáo dục hướng tới.",
+    "ref": "Mục 2.1.3 & Mục 2.3.1"
+  },
+  {
+    "id": "gdh-d250-165",
+    "type": "ly-thuyet",
+    "question": "Phát biểu nào phân biệt đúng nội dung và phương pháp giáo dục?",
+    "options": [
+      "A. Nội dung là cách tổ chức hoạt động; phương pháp là hệ thống kinh nghiệm xã hội được lựa chọn",
+      "B. Nội dung trả lời giáo dục cái gì; phương pháp trả lời nhà giáo dục và người học phối hợp bằng cách nào",
+      "C. Nội dung do người học tự lựa chọn; phương pháp do chương trình quy định cố định",
+      "D. Nội dung xác định kết quả cần đạt; phương pháp xác định tiêu chuẩn đánh giá kết quả"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nội dung giáo dục trả lời câu hỏi 'giáo dục cái gì' (hệ thống kinh nghiệm, giá trị, tri thức được chọn lọc); còn phương pháp giáo dục trả lời 'giáo dục bằng cách nào' (cách thức hoạt động phối hợp giữa nhà giáo dục và người học).",
+    "ref": "Mục 3.3.2 & Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-166",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một chủ đề có mục tiêu hình thành năng lực hợp tác nhưng sản phẩm chỉ yêu cầu từng cá nhân viết bài thu hoạch riêng. Hạn chế chính là gì?",
+    "options": [
+      "A. Nội dung chưa bao quát đầy đủ bốn mạch hoạt động của chương trình",
+      "B. Phương pháp chưa có sự tham gia của các lực lượng ngoài nhà trường",
+      "C. Sản phẩm chưa tạo được minh chứng phù hợp với năng lực cần đánh giá",
+      "D. Hình thức chưa bảo đảm đủ thời lượng ba tiết mỗi tuần"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Công cụ và sản phẩm đánh giá phải tương thích với mục tiêu năng lực cần đo; nếu mục tiêu là năng lực hợp tác nhưng chỉ thu bài thu hoạch cá nhân riêng lẻ thì sản phẩm chưa tạo minh chứng phù hợp để đánh giá năng lực hợp tác.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-167",
+    "type": "ly-thuyet",
+    "question": "Khi xây dựng lớp học an toàn, biện pháp nào toàn diện nhất?",
+    "options": [
+      "A. Tăng cường nội quy, kiểm tra và xử lí nghiêm những học sinh vi phạm",
+      "B. Kết hợp bảo đảm điều kiện vật chất với môi trường tâm lí thân thiện, tôn trọng và phòng ngừa bạo lực",
+      "C. Tổ chức nhiều hoạt động tập thể để giảm thời gian học sinh tương tác tự phát",
+      "D. Cải thiện trang thiết bị để học sinh có không gian học tập hiện đại"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Môi trường giáo dục lớp học an toàn gồm hai bộ phận thống nhất là môi trường vật chất an toàn, thẩm mĩ và môi trường tâm lí – xã hội thân thiện, tôn trọng, dân chủ, phòng ngừa bạo lực học đường.",
+    "ref": "Mục 4.2.5"
+  },
+  {
+    "id": "gdh-d250-168",
+    "type": "xu-ly-tinh-huong",
+    "question": "Cha mẹ phản ánh rằng yêu cầu của giáo viên khiến con căng thẳng. GVCN nên làm gì trước tiên?",
+    "options": [
+      "A. Đề nghị cha mẹ trực tiếp trao đổi với giáo viên bộ môn, GVCN không can thiệp",
+      "B. Tạm thời giảm toàn bộ yêu cầu đối với học sinh để tránh mâu thuẫn kéo dài",
+      "C. Bảo vệ yêu cầu của giáo viên để duy trì tính thống nhất và uy tín nhà trường",
+      "D. Lắng nghe, làm rõ dữ kiện từ các bên và thống nhất mục tiêu hỗ trợ học sinh trước khi chọn biện pháp"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo quy trình xử lí tình huống và vai trò cầu nối/phối hợp của GVCN, bước đầu tiên là bình tĩnh lắng nghe, phân tích làm rõ dữ kiện từ các bên và thống nhất mục tiêu hỗ trợ học sinh trước khi lựa chọn biện pháp.",
+    "ref": "Mục 3.3.6"
+  },
+  {
+    "id": "gdh-d250-169",
+    "type": "ly-thuyet",
+    "question": "Trong quy trình xử lí tình huống giáo dục, việc nào cần thực hiện trước khi đề xuất phương án?",
+    "options": [
+      "A. Phân tích dữ liệu và xác định vấn đề cần giải quyết",
+      "B. Lựa chọn ngay biện pháp ít gây phản ứng nhất",
+      "C. Chứng minh giả thuyết bằng kết quả xử lí thực tế",
+      "D. Rút ra kết luận sư phạm và phổ biến cho tập thể"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo quy trình 5 bước xử lí tình huống giáo dục, trước Bước 3 (nêu giả thuyết các phương án giải quyết), giáo viên phải thực hiện Bước 1 (phân tích dữ kiện tình huống) và Bước 2 (biểu đạt vấn đề cần giải quyết).",
+    "ref": "Mục 3.3.6"
+  },
+  {
+    "id": "gdh-d250-170",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên dễ dãi, nuông chiều và không đặt yêu cầu rèn luyện cần thiết. Nguyên tắc nào bị vi phạm rõ nhất?",
+    "options": [
+      "A. Nguyên tắc tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh",
+      "B. Nguyên tắc bảo đảm tính hệ thống và liên tục trong giáo dục",
+      "C. Phù hợp đặc điểm lứa tuổi và đặc điểm cá nhân",
+      "D. Nguyên tắc giáo dục trong tập thể và bằng tập thể"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nguyên tắc tôn trọng nhân cách kết hợp yêu cầu hợp lí đòi hỏi tránh cả hai thái cực: thô bạo, khắt khe thiếu tôn trọng lẫn dễ dãi, nuông chiều quá mức mà không đặt yêu cầu rèn luyện cần thiết.",
+    "ref": "Mục 3.2.3"
+  },
+  {
+    "id": "gdh-d250-171",
+    "type": "xu-ly-tinh-huong",
+    "question": "GVCN phát hiện học sinh gian lận trong kiểm tra. Việc nào nên làm trước tiên?",
+    "options": [
+      "A. Thông báo ngay trước lớp để bảo đảm tính răn đe và công bằng",
+      "B. Mời cha mẹ đến trường trước khi trao đổi trực tiếp với học sinh",
+      "C. Hủy toàn bộ kết quả học tập của học sinh trong giai đoạn đó",
+      "D. Xác minh sự việc, bảo đảm quy định đánh giá và trao đổi để hiểu nguyên nhân trước khi giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Khi phát hiện học sinh gian lận, tuân theo quy trình xử lí tình huống giáo dục và nguyên tắc tôn trọng nhân cách, GVCN cần xác minh dữ kiện, bảo đảm quy định đánh giá khách quan và trao đổi riêng để hiểu nguyên nhân trước khi chọn biện pháp giáo dục.",
+    "ref": "Mục 3.3.6"
+  },
+  {
+    "id": "gdh-d250-172",
+    "type": "ly-thuyet",
+    "question": "Trong xử lí một học sinh vi phạm, vì sao cần phân tích dữ kiện trước khi kết luận?",
+    "options": [
+      "A. Để nhận diện đúng vấn đề, nguyên nhân và tránh lựa chọn biện pháp dựa trên phán đoán chủ quan",
+      "B. Để xác định lực lượng nào chịu trách nhiệm thay giáo viên giải quyết tình huống",
+      "C. Để ưu tiên bảo vệ uy tín của giáo viên trước khi trao đổi với học sinh",
+      "D. Để có đủ cơ sở áp dụng một hình thức xử lí thống nhất với mọi học sinh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phân tích dữ kiện ở Bước 1 quy trình xử lí tình huống giúp giáo viên nắm chắc các yếu tố quan trọng, nhận diện đúng bản chất vấn đề và nguyên nhân vi phạm, tránh phán đoán cảm tính, chủ quan.",
+    "ref": "Mục 3.3.6"
+  },
+  {
+    "id": "gdh-d250-173",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên có kiến thức môn học vững nhưng thiếu hiểu biết về tâm lí và khoa học giáo dục. Hạn chế này trực tiếp ảnh hưởng nhất đến mặt nào?",
+    "options": [
+      "A. Quyền hạn nghề nghiệp trong tổ chức và quản lí lớp học",
+      "B. Mức độ độc lập của giáo viên khi xây dựng kế hoạch cá nhân",
+      "C. Khả năng tạo ra sản phẩm vật chất phục vụ hoạt động dạy học",
+      "D. Cơ sở khoa học để lựa chọn tác động phù hợp với quy luật phát triển của người học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sự phát triển của người học tuân theo các quy luật tâm lí, nhận thức và phát triển nhân cách; nếu giáo viên chỉ vững kiến thức môn học mà thiếu hiểu biết tâm lí và khoa học giáo dục thì sẽ thiếu cơ sở khoa học để chọn tác động sư phạm phù hợp.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-174",
+    "type": "xu-ly-tinh-huong",
+    "question": "Giáo viên thiết kế hoạt động nhưng học sinh chỉ nghe, không được lựa chọn, hành động hay phản hồi. Hạn chế nổi bật nhất là gì?",
+    "options": [
+      "A. Chưa phát huy vai trò chủ thể tích cực của học sinh",
+      "B. Chưa sử dụng phương tiện hiện đại để tăng mức độ tương tác",
+      "C. Chưa bảo đảm đầy đủ nội dung giáo dục theo chương trình",
+      "D. Chưa kết hợp đủ các lực lượng giáo dục ngoài nhà trường"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Học sinh vừa là đối tượng vừa là chủ thể tích cực của hoạt động giáo dục; nếu giáo viên tổ chức hoạt động mà học sinh chỉ thụ động nghe, không được lựa chọn, hành động hay phản hồi thì chưa phát huy vai trò chủ thể tích cực của các em.",
+    "ref": "Mục 3.2.1"
+  },
+  {
+    "id": "gdh-d250-175",
+    "type": "ly-thuyet",
+    "question": "Vì sao nói lao động sư phạm không chỉ là lao động trí óc thuần túy?",
+    "options": [
+      "A. Vì giáo viên chủ yếu tạo ra các sản phẩm vật chất phục vụ người học và nhà trường",
+      "B. Vì nhiệm vụ quan trọng nhất của giáo viên là thực hiện các hoạt động hành chính",
+      "C. Vì giáo viên còn phải tổ chức, quản lí, giao tiếp và phối hợp xã hội trong quá trình giáo dục",
+      "D. Vì hoạt động sư phạm không cần dựa trên kiến thức khoa học chuyên ngành"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hoạt động sư phạm không đơn thuần là lao động trí óc vì người giáo viên còn phải thực hiện vai trò nhà quản lí, người tổ chức hoạt động, giao tiếp sư phạm và phối hợp xã hội trong quá trình giáo dục.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-176",
+    "type": "ly-thuyet",
+    "question": "Trong mỗi hoạt động nhỏ của tiến trình, bốn thành phần cần xác định là gì?",
+    "options": [
+      "A. Mục tiêu, nội dung, sản phẩm học tập và cách tổ chức hoạt động",
+      "B. Nội dung, thời lượng, lực lượng tham gia và nguồn kinh phí",
+      "C. Mục đích, hình thức, kết quả và nhận xét của giáo viên",
+      "D. Yêu cầu cần đạt, phương pháp, phương tiện và tiêu chí xếp loại"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Khi thiết kế tiến trình tổ chức chủ đề HĐTN, trong mỗi hoạt động nhỏ giáo viên cần xác định rõ 4 thành phần cơ bản: mục tiêu (yêu cầu cần đạt), nội dung, sản phẩm học tập dự kiến và cách thức tổ chức hoạt động.",
+    "ref": "Mục 5.6.5"
+  },
+  {
+    "id": "gdh-d250-177",
+    "type": "ly-thuyet",
+    "question": "GVCN hướng dẫn lớp tự đề xuất quy tắc, phân công thực hiện và tự đánh giá, nhưng vẫn theo dõi để điều chỉnh. Chức năng nào nổi bật nhất?",
+    "options": [
+      "A. Phối hợp lực lượng ngoài trường",
+      "B. Chức năng cầu nối giữa tập thể lớp với các lực lượng trong nhà trường",
+      "C. Chức năng cố vấn cho hoạt động tự quản của tập thể học sinh",
+      "D. Quản lí - giáo dục toàn diện"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hướng dẫn lớp tự đề xuất quy tắc, tự phân công thực hiện và tự đánh giá dưới sự theo dõi, hỗ trợ điều chỉnh của GVCN thể hiện rõ chức năng cố vấn cho hoạt động tự quản của tập thể học sinh.",
+    "ref": "Mục 4.1.1"
+  },
+  {
+    "id": "gdh-d250-178",
+    "type": "ly-thuyet",
+    "question": "Trong quy trình thiết kế, việc lựa chọn hình thức, phương pháp và phương tiện diễn ra khi nào?",
+    "options": [
+      "A. Đồng thời với bước đánh giá và kết thúc chủ đề",
+      "B. Sau bước chuẩn bị tổ chức và trước khi thiết kế tiến trình",
+      "C. Trước khi xác định yêu cầu cần đạt để dự kiến khả năng tổ chức",
+      "D. Sau khi đã xác định chủ đề, mục tiêu và thiết kế nội dung hoạt động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Trong quy trình 5 bước thiết kế kế hoạch chủ đề HĐTN, Bước 3 (lựa chọn hình thức, phương pháp, phương tiện tổ chức) được thực hiện ngay sau Bước 1 (xác định chủ đề, mục tiêu, YCCĐ) và Bước 2 (thiết kế nội dung hoạt động).",
+    "ref": "Mục 5.6.3"
+  },
+  {
+    "id": "gdh-d250-179",
+    "type": "ly-thuyet",
+    "question": "Khi viết YCCĐ, câu nào phù hợp nhất?",
+    "options": [
+      "A. Học sinh đề xuất được ít nhất một cách ứng xử phù hợp trong tình huống mâu thuẫn với bạn",
+      "B. Giáo viên giúp học sinh hiểu cách ứng xử phù hợp với bạn bè",
+      "C. Tổ chức hoạt động nhằm nâng cao kĩ năng giải quyết mâu thuẫn cho học sinh",
+      "D. Học sinh được trang bị đầy đủ kiến thức và thái độ đúng về giao tiếp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Khi diễn đạt yêu cầu cần đạt của chủ đề HĐTN cần bảo đảm: chủ thể là học sinh (không phải giáo viên), cụ thể về phẩm chất/năng lực, ngắn gọn, rõ ràng, khả thi và có thể quan sát, đo lường, đánh giá được.",
+    "ref": "Mục 5.6.1"
+  },
+  {
+    "id": "gdh-d250-180",
+    "type": "ly-thuyet",
+    "question": "Trong hoạt động giáo dục, học sinh được xem là gì?",
+    "options": [
+      "A. Chủ yếu là đối tượng thực hiện yêu cầu đã được nhà giáo dục xác định",
+      "B. Đối tượng trung gian giúp nhà giáo dục tác động đến tập thể và cộng đồng",
+      "C. Chủ thể độc lập hoàn toàn, không cần sự định hướng của nhà giáo dục",
+      "D. Vừa là đối tượng nhận tác động, vừa là chủ thể tích cực của hoạt động và tự giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bản chất hai mặt của hoạt động giáo dục khẳng định học sinh vừa là đối tượng tiếp nhận tác động sư phạm của nhà giáo dục, vừa là chủ thể tích cực, chủ động của hoạt động và tự giáo dục.",
+    "ref": "Mục 3.2.1"
+  },
+  {
+    "id": "gdh-d250-181",
+    "type": "ly-thuyet",
+    "question": "Đặc điểm nào giải thích vì sao kết quả lao động sư phạm thường khó đo ngay sau một tác động?",
+    "options": [
+      "A. Mục tiêu giáo dục thường không được xác định trước khi tổ chức hoạt động",
+      "B. Phương tiện sư phạm chủ yếu là những yếu tố phi vật chất khó quan sát",
+      "C. Sản phẩm là sự chuyển biến sâu xa về nhân cách, cần thời gian để hình thành và bộc lộ",
+      "D. Môi trường giáo dục thay đổi liên tục nên không thể sử dụng bất kì tiêu chí nào"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sản phẩm của lao động sư phạm là sự chuyển biến sâu xa về chất trong nhân cách người học — một sản phẩm tinh thần đòi hỏi thời gian dài để hình thành và bộc lộ, nên không thể đo lường ngay lập tức sau một tác động đơn lẻ.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-182",
+    "type": "ly-thuyet",
+    "question": "Khi phối hợp với giáo viên bộ môn, mục tiêu quan trọng nhất của GVCN là gì?",
+    "options": [
+      "A. Đề nghị giáo viên bộ môn ưu tiên xử lí các vấn đề kỉ luật của lớp",
+      "B. Thống nhất yêu cầu và tác động sư phạm, theo dõi để hỗ trợ sự phát triển của học sinh",
+      "C. Thay mặt học sinh thương lượng để điều chỉnh yêu cầu học tập của từng môn",
+      "D. Kiểm soát tiến độ dạy học và đánh giá chuyên môn của giáo viên bộ môn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "GVCN là hạt nhân tập hợp các giáo viên bộ môn nhằm thống nhất yêu cầu và tác động sư phạm đồng bộ, thường xuyên trao đổi thông tin về học tập, khó khăn để kịp thời hỗ trợ sự phát triển của học sinh.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-d250-183",
+    "type": "ly-thuyet",
+    "question": "Nhà trường phối hợp gia đình và cộng đồng để cùng thực hiện một mục tiêu giáo dục. Nội dung này thuộc nguyên lí nào?",
+    "options": [
+      "A. Nguyên lí lí luận gắn liền với thực tiễn",
+      "B. Nguyên tắc giáo dục trong tập thể và bằng tập thể",
+      "C. Nguyên lí kết hợp giáo dục nhà trường, gia đình và xã hội",
+      "D. Nguyên lí học đi đôi với hành"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nguyên lí giáo dục thứ ba trong Luật Giáo dục 2019 là giáo dục nhà trường kết hợp với giáo dục gia đình và giáo dục xã hội, trong đó nhà trường giữ vai trò chủ đạo để tạo sức mạnh giáo dục thống nhất.",
+    "ref": "Mục 2.3.2"
+  },
+  {
+    "id": "gdh-d250-184",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một giáo viên vận dụng đúng quy luật tâm lí nhưng cách nói khiến học sinh tổn thương. Nhận xét nào phù hợp nhất?",
+    "options": [
+      "A. Có cơ sở khoa học nhưng thiếu tính nghệ thuật trong ứng xử sư phạm",
+      "B. Có mục đích đúng nhưng sản phẩm sư phạm không thuộc lĩnh vực tinh thần",
+      "C. Có tính nghệ thuật nhưng thiếu tính khoa học trong lựa chọn tác động",
+      "D. Có tính sáng tạo nhưng chưa thể hiện được tính độc lập nghề nghiệp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vận dụng đúng quy luật tâm lí cho thấy có cơ sở khoa học, nhưng cách nói làm tổn thương học sinh cho thấy giáo viên thiếu sự khéo léo, tế nhị — tức thiếu tính nghệ thuật trong ứng xử sư phạm.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-185",
+    "type": "ly-thuyet",
+    "question": "Việc mục tiêu giáo dục ở thời đại công nghiệp khác với thời đại kinh tế tri thức phản ánh tính chất nào?",
+    "options": [
+      "A. Tính phổ biến và vĩnh hằng của giáo dục",
+      "B. Tính xã hội - lịch sử của giáo dục",
+      "C. Tính giai cấp của giáo dục",
+      "D. Tính nhân văn của giáo dục"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sự khác biệt về mục tiêu giáo dục giữa thời đại công nghiệp và thời đại kinh tế tri thức chứng minh giáo dục chịu sự quy định của điều kiện kinh tế – xã hội từng thời kì, phản ánh tính xã hội – lịch sử của giáo dục.",
+    "ref": "Mục 2.1.2"
+  },
+  {
+    "id": "gdh-d250-186",
+    "type": "xu-ly-tinh-huong",
+    "question": "Trong giờ học, một học sinh làm việc riêng. Cách xử lí nào phù hợp nhất?",
+    "options": [
+      "A. Yêu cầu học sinh đứng lên giải thích ngay để cả lớp rút kinh nghiệm",
+      "B. Tạm bỏ qua để không làm gián đoạn bài dạy, cuối giờ trừ điểm thi đua",
+      "C. Thu giữ đồ dùng, ghi tên và chuyển vấn đề cho GVCN sau tiết học",
+      "D. Tiếp cận kín đáo, nhắc nhở vừa đủ để học sinh trở lại nhiệm vụ và trao đổi thêm nếu cần"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Khi học sinh làm việc riêng trong giờ học, tiếp cận kín đáo và nhắc nhở vừa đủ giúp học sinh quay lại nhiệm vụ mà không làm gián đoạn tiết học hay xúc phạm thể diện của em, sau đó trao đổi thêm nếu cần.",
+    "ref": "Mục 3.3.6"
+  },
+  {
+    "id": "gdh-d250-187",
+    "type": "xu-ly-tinh-huong",
+    "question": "Một GVCN rất yêu học sinh nhưng thiếu kiến thức chuyên môn và kĩ năng xử lí tình huống. Nhận xét nào phù hợp nhất?",
+    "options": [
+      "A. Kĩ năng xử lí tình huống quan trọng hơn kiến thức chuyên môn trong công tác chủ nhiệm",
+      "B. Tình cảm nghề nghiệp cần đi cùng chuyên môn sâu và năng lực sư phạm",
+      "C. Tình cảm nghề nghiệp là nền tảng, còn năng lực có thể phát triển dần qua thực tiễn chủ nhiệm",
+      "D. GVCN có thể bù đắp hạn chế chuyên môn bằng phối hợp chặt chẽ với giáo viên bộ môn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Mục 4.3, yêu cầu đối với GVCN gồm cả phẩm chất (yêu thương HS, yêu nghề, gương mẫu, lối sống) lẫn năng lực (chuyên môn sâu và năng lực sư phạm); tình cảm nghề nghiệp cần đi liền với chuyên môn và năng lực xử lí tình huống.",
+    "ref": "Mục 4.3"
+  },
+  {
+    "id": "gdh-d250-188",
+    "type": "ly-thuyet",
+    "question": "Đánh giá thường xuyên khác đánh giá định kì chủ yếu ở điểm nào?",
+    "options": [
+      "A. Tập trung vào thái độ thay vì đánh giá phẩm chất, năng lực và kết quả hoạt động",
+      "B. Dùng nhận xét định tính thay vì dùng bất kì dữ liệu định lượng nào",
+      "C. Theo dõi và phản hồi trong quá trình để điều chỉnh, thay vì chủ yếu xác định mức độ hoàn thành sau một giai đoạn",
+      "D. Do giáo viên thực hiện thay vì có sự tham gia của học sinh và các bên liên quan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đánh giá thường xuyên (đánh giá quá trình) diễn ra liên tục trong tiến trình hoạt động để cung cấp phản hồi, kịp thời điều chỉnh và hỗ trợ; còn đánh giá định kì diễn ra sau một giai đoạn (giữa kì, cuối kì) nhằm xác định mức độ hoàn thành so với YCCĐ.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-189",
+    "type": "ly-thuyet",
+    "question": "Hoạt động bảo tồn tiếng nói, nghệ thuật và truyền thống dân tộc trước hết phản ánh chức năng nào?",
+    "options": [
+      "A. Kinh tế - sản xuất",
+      "B. Chính trị - tư tưởng",
+      "C. Văn hóa - xã hội",
+      "D. Định hướng nghề nghiệp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng văn hóa – xã hội của giáo dục bao gồm bảo tồn, truyền bá và phát triển tiếng nói, nghệ thuật, đạo đức, lối sống và truyền thống văn hóa dân tộc qua các thế hệ.",
+    "ref": "Mục 2.1.3"
+  },
+  {
+    "id": "gdh-d250-190",
+    "type": "ly-thuyet",
+    "question": "Vì sao đánh giá HĐTN cần kết hợp nhiều chủ thể?",
+    "options": [
+      "A. Để thay thế tiêu chí chung bằng nhận xét linh hoạt của từng lực lượng giáo dục",
+      "B. Để tăng độ tin cậy và có cái nhìn đa chiều về quá trình, sản phẩm và sự tiến bộ của học sinh",
+      "C. Để bảo đảm mỗi chủ thể đánh giá một loại năng lực riêng biệt và không trùng lặp",
+      "D. Để phân chia trách nhiệm đánh giá, giảm khối lượng công việc của giáo viên chủ nhiệm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kết hợp nhiều chủ thể đánh giá HĐTN (giáo viên, học sinh tự đánh giá và đánh giá đồng đẳng, cha mẹ học sinh, cộng đồng) giúp tối đa hóa độ tin cậy của thông tin và mang lại cái nhìn đa chiều về quá trình, sản phẩm và tiến bộ của học sinh.",
+    "ref": "Mục 5.4"
+  },
+  {
+    "id": "gdh-d250-191",
+    "type": "ly-thuyet",
+    "question": "Điểm khác nhau phù hợp nhất giữa 'học đi đôi với hành' và 'lí luận gắn liền với thực tiễn' là gì?",
+    "options": [
+      "A. Học đi đôi với hành tập trung vào học tập - rèn luyện; lí luận gắn thực tiễn là nguyên lí phương pháp luận rộng hơn",
+      "B. Học đi đôi với hành là mục đích giáo dục; lí luận gắn thực tiễn là nội dung giáo dục",
+      "C. Học đi đôi với hành nhấn mạnh nhận thức; lí luận gắn thực tiễn nhấn mạnh thao tác cá nhân",
+      "D. Học đi đôi với hành chỉ áp dụng trong lao động; lí luận gắn thực tiễn chỉ áp dụng trong nhà trường"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo bảng phân biệt hai nguyên lí giáo dục, 'học đi đôi với hành' có phạm vi hẹp hơn, tập trung vào hoạt động học tập – rèn luyện của học sinh; còn 'lí luận gắn liền với thực tiễn' là nguyên lí phương pháp luận chung rộng hơn, áp dụng cho mọi lĩnh vực đời sống.",
+    "ref": "Mục 2.3.2"
+  },
+  {
+    "id": "gdh-d250-192",
+    "type": "ly-thuyet",
+    "question": "Ở cấp THPT, cụm 'khả năng tự học và ý thức học tập suốt đời' được hiểu là gì trong hệ thống mục tiêu?",
+    "options": [
+      "A. Một mục tiêu cụ thể của cấp học, góp phần thực hiện mục đích giáo dục chung",
+      "B. Một chức năng xã hội riêng của giáo dục phổ thông đối với kinh tế",
+      "C. Một nguyên lí phương pháp luận chi phối toàn bộ hoạt động xã hội",
+      "D. Một nội dung giáo dục tự chọn chỉ dành cho học sinh có định hướng học tiếp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong hệ thống mục tiêu giáo dục, 'khả năng tự học và ý thức học tập suốt đời' được quy định là một mục tiêu cụ thể của cấp THPT (cấp độ vi mô), góp phần thực hiện mục đích giáo dục chung của hệ thống.",
+    "ref": "Mục 3.3.1"
+  },
+  {
+    "id": "gdh-d250-193",
+    "type": "ly-thuyet",
+    "question": "Chính sách hạn chế cơ hội học tập của một nhóm xã hội nhằm duy trì ưu thế của nhóm thống trị phản ánh tính chất nào rõ nhất?",
+    "options": [
+      "A. Tính nhân văn của giáo dục",
+      "B. Tính xã hội - lịch sử của giáo dục",
+      "C. Tính phổ biến và vĩnh hằng của giáo dục",
+      "D. Tính giai cấp của giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chính sách hạn chế cơ hội học tập của một nhóm xã hội nhằm duy trì quyền lực và ưu thế của giai cấp thống trị (như chính sách 'ngu dân' trong xã hội có giai cấp đối kháng) phản ánh rõ nhất tính giai cấp của giáo dục.",
+    "ref": "Mục 2.1.2"
+  },
+  {
+    "id": "gdh-d250-194",
+    "type": "ly-thuyet",
+    "question": "Khi lựa chọn phương thức tổ chức HĐTN, căn cứ quan trọng nhất là gì?",
+    "options": [
+      "A. Mục tiêu, nội dung, đặc điểm học sinh và điều kiện tổ chức cụ thể",
+      "B. Số lượng phương tiện có thể sử dụng và thời gian chuẩn bị của giáo viên",
+      "C. Mức độ mới lạ của phương thức và khả năng tạo không khí sôi nổi",
+      "D. Kinh nghiệm quen thuộc của giáo viên với một phương thức nhất định"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Khi lựa chọn hình thức, phương thức và phương pháp tổ chức HĐTN, giáo viên phải căn cứ trước hết vào mục tiêu (YCCĐ), nội dung hoạt động, đặc điểm tâm sinh lí học sinh và điều kiện tổ chức cụ thể của nhà trường, địa phương.",
+    "ref": "Mục 5.6.3"
+  },
+  {
+    "id": "gdh-d250-195",
+    "type": "xu-ly-tinh-huong",
+    "question": "Lớp xuất hiện các nhóm chia bè phái và xung đột. GVCN nên ưu tiên hành động nào?",
+    "options": [
+      "A. Giải tán các nhóm hiện có và sắp xếp lại toàn bộ chỗ ngồi trong lớp",
+      "B. Tìm hiểu nguyên nhân, quan hệ nhóm và tạo hoạt động chung có mục tiêu để tái kết nối tập thể",
+      "C. Chọn nhóm tích cực làm nòng cốt và yêu cầu các nhóm khác tuân theo",
+      "D. Tổ chức phê bình công khai những học sinh khởi xướng để lập lại kỉ luật"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Khi lớp xuất hiện nhóm tự phát chia bè phái, xung đột, GVCN cần tìm hiểu kĩ nguyên nhân và cấu trúc quan hệ nhóm (Mục 4.2.1), đồng thời tổ chức các hoạt động chung có mục tiêu hấp dẫn để gắn kết, chuyển hóa quan hệ tập thể.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-196",
+    "type": "ly-thuyet",
+    "question": "Mục tiêu cốt lõi khi phối hợp với cha mẹ học sinh là gì?",
+    "options": [
+      "A. Cung cấp thường xuyên mọi thông tin về hành vi và kết quả của học sinh",
+      "B. Bảo đảm cha mẹ thực hiện đầy đủ những nhiệm vụ do nhà trường giao",
+      "C. Huy động nguồn lực gia đình để hỗ trợ các hoạt động của lớp",
+      "D. Thống nhất nhận thức, yêu cầu và biện pháp giáo dục giữa gia đình và nhà trường"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mục tiêu cốt lõi của việc phối hợp giữa nhà trường/GVCN với cha mẹ học sinh là thống nhất nhận thức, yêu cầu và biện pháp giáo dục giữa gia đình và nhà trường nhằm tạo sức mạnh tổng hợp phát triển nhân cách học sinh.",
+    "ref": "Mục 4.2.6"
+  },
+  {
+    "id": "gdh-d250-197",
+    "type": "ly-thuyet",
+    "question": "Một chủ đề yêu cầu học sinh tìm hiểu nghề, phỏng vấn người lao động và xây dựng kế hoạch rèn luyện. Cách tổ chức nào phù hợp nhất?",
+    "options": [
+      "A. Tổ chức lao động công ích tại một cơ sở sản xuất địa phương",
+      "B. Tổ chức trò chơi để học sinh ghi nhớ tên và đặc điểm các nghề",
+      "C. Tổ chức hội thi kiến thức nghề nghiệp làm hoạt động duy nhất",
+      "D. Kết hợp khám phá nghề nghiệp với nhiệm vụ nghiên cứu hoặc dự án nhỏ"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Với chủ đề yêu cầu tìm hiểu nghề thực tế, phỏng vấn người lao động và lập kế hoạch rèn luyện, cách tổ chức tối ưu là kết hợp hình thức khám phá (trải nghiệm nghề nghiệp) với hình thức nghiên cứu (nhiệm vụ nghiên cứu hoặc dự án nhỏ).",
+    "ref": "Mục 5.6.3"
+  },
+  {
+    "id": "gdh-d250-198",
+    "type": "ly-thuyet",
+    "question": "Khi nhiều lực lượng tác động đến học sinh theo các hướng khác nhau, nhiệm vụ đặc thù của giáo viên là gì?",
+    "options": [
+      "A. Điều chỉnh và thống nhất các tác động theo mục đích, phương hướng giáo dục đúng đắn",
+      "B. Thay thế các lực lượng khác để bảo đảm giáo dục diễn ra trong phạm vi nhà trường",
+      "C. Giảm số lượng tác động bằng cách chỉ duy trì những hoạt động có kết quả đo được",
+      "D. Ưu tiên tác động của gia đình vì đây là môi trường gần gũi nhất với học sinh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vì học sinh chịu tác động nhiều chiều từ nhiều lực lượng giáo dục có thể mâu thuẫn nhau ('lực nhiễu'), hoạt động sư phạm của giáo viên có nhiệm vụ đặc thù là điều chỉnh và thống nhất các tác động đó theo mục đích, phương hướng giáo dục đúng đắn.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-199",
+    "type": "ly-thuyet",
+    "question": "Yêu cầu cần đạt 'phân tích được nguyên nhân của mâu thuẫn' thuộc mức nào?",
+    "options": [
+      "A. Mức tổ chức, vì học sinh phải huy động người khác cùng giải quyết",
+      "B. Mức hiểu, vì học sinh phải làm rõ các yếu tố và mối quan hệ trong tình huống",
+      "C. Mức vận dụng, vì học sinh đã trực tiếp thực hiện cách giải quyết mâu thuẫn",
+      "D. Mức biết, vì học sinh chỉ cần nhận diện đối tượng và gọi tên nguyên nhân"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo bảng Từ ngữ thể hiện mức độ đáp ứng yêu cầu cần đạt của CT HĐTN, HN (2018), động từ 'phân tích được' thuộc mức độ Hiểu vì đòi hỏi học sinh làm rõ các yếu tố và mối quan hệ trong tình huống.",
+    "ref": "Mục 5.6.1 (CT HĐTN-HN 2018)"
+  },
+  {
+    "id": "gdh-d250-200",
+    "type": "ly-thuyet",
+    "question": "Vì sao sự gương mẫu của giáo viên có sức tác động giáo dục đặc biệt?",
+    "options": [
+      "A. Vì sự gương mẫu làm tăng tính thuyết phục của các yêu cầu giáo dục mà giáo viên đặt ra",
+      "B. Vì học sinh thường ghi nhớ hành vi thực tế của giáo viên sâu hơn những lời nhắc nhở riêng lẻ",
+      "C. Vì sự gương mẫu tạo thuận lợi cho việc duy trì nề nếp và chuẩn mực trong tập thể lớp",
+      "D. Vì học sinh tiếp nhận không chỉ lời dạy mà cả phẩm chất, cách sống và hành vi hiện thực của giáo viên"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nhân cách của giáo viên là công cụ chủ yếu nhất của hoạt động sư phạm; sự gương mẫu có sức tác động đặc biệt vì học sinh không chỉ tiếp nhận lời dạy mà còn chịu ảnh hưởng trực tiếp từ phẩm chất, lối sống và hành vi hiện thực của giáo viên.",
+    "ref": "Mục 1.1.3"
+  },
+  {
+    "id": "gdh-d250-201",
+    "type": "ly-thuyet",
+    "question": "Đâu KHÔNG PHẢI là một thành tố thuộc Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh của giáo viên phổ thông?",
+    "options": [
+      "A. Xác định nội dung tìm hiểu học sinh và tập thể học sinh",
+      "B. Xác định mục tiêu tìm hiểu học sinh và tập thể học sinh",
+      "C. Lập kế hoạch cụ thể để tìm hiểu học sinh",
+      "D. Vận dụng các phương pháp tác động phù hợp đối với học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh gồm 5 thành tố: (1) Xác định nội dung tìm hiểu; (2) Xác định cách thức tìm hiểu; (3) Lập kế hoạch cụ thể; (4) Thu thập và xử lí thông tin; (5) Vận dụng phương pháp tác động phù hợp — KHÔNG có 'Xác định mục tiêu tìm hiểu học sinh'.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-202",
+    "type": "ly-thuyet",
+    "question": "Nội dung nào sau đây KHÔNG THUỘC Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng của giáo viên phổ thông?",
+    "options": [
+      "A. Phát hiện vấn đề nghiên cứu",
+      "B. Lập đề cương, kế hoạch nghiên cứu",
+      "C. Thiết kế kế hoạch dạy học và giáo dục học sinh",
+      "D. Trình bày, công bố, đánh giá kết quả nghiên cứu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nhóm năng lực NCKH sư phạm ứng dụng gồm 4 thành tố: phát hiện vấn đề; lập đề cương, kế hoạch; tổ chức nghiên cứu; trình bày, công bố, đánh giá kết quả. 'Thiết kế kế hoạch dạy học và giáo dục học sinh' thuộc Nhóm năng lực tổ chức dạy học và giáo dục.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-203",
+    "type": "ly-thuyet",
+    "question": "Tổ hợp nào sau đây liệt kê CHÍNH XÁC các năng lực chung cốt lõi được quy định trong Chương trình GDPT 2018?",
+    "options": [
+      "A. Tư duy phản biện; tự chủ và tự học; giải quyết vấn đề và sáng tạo",
+      "B. Tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo",
+      "C. Tự chủ và tự học; giao tiếp và hợp tác; thích ứng với cuộc sống",
+      "D. Giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo; thiết kế và tổ chức hoạt động"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Bảng 3.1 (CT GDPT 2018), 3 năng lực chung cốt lõi được hình thành qua tất cả các môn học và hoạt động giáo dục gồm: tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo.",
+    "ref": "Mục 3.3.1"
+  },
+  {
+    "id": "gdh-d250-204",
+    "type": "ly-thuyet",
+    "question": "Năng lực nào dưới đây KHÔNG PHẢI là năng lực đặc thù của Chương trình Hoạt động trải nghiệm, hướng nghiệp (2018)?",
+    "options": [
+      "A. Năng lực thích ứng với cuộc sống",
+      "B. Năng lực thiết kế và tổ chức hoạt động",
+      "C. Năng lực định hướng nghề nghiệp",
+      "D. Năng lực giải quyết vấn đề và sáng tạo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "CT HĐTN, HN (2018) quy định 3 năng lực đặc thù gồm: thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp. 'Giải quyết vấn đề và sáng tạo' là năng lực chung cốt lõi, không phải năng lực đặc thù của HĐTN.",
+    "ref": "Mục 5.2.1"
+  },
+  {
+    "id": "gdh-d250-205",
+    "type": "ly-thuyet",
+    "question": "Yếu tố nào dưới đây KHÔNG THUỘC 4 đặc điểm của hoạt động giáo dục ở nhà trường phổ thông?",
+    "options": [
+      "A. Tính mục đích",
+      "B. Tính cá biệt",
+      "C. Tính lịch sử – xã hội",
+      "D. Tính phức hợp, lâu dài và liên tục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bốn đặc điểm của hoạt động giáo dục ở Mục 3.2.2 gồm: tính mục đích; tính phức hợp, lâu dài và liên tục; tính cá biệt; tính thống nhất giữa dạy học, giáo dục, trải nghiệm và tự giáo dục. 'Tính lịch sử – xã hội' là tính chất của hiện tượng giáo dục ở Chương 2.",
+    "ref": "Mục 3.2.2"
+  },
+  {
+    "id": "gdh-d250-206",
+    "type": "ly-thuyet",
+    "question": "Phương pháp nào sau đây KHÔNG CÙNG NHÓM với các phương pháp giáo dục còn lại (theo phân loại 3 nhóm phương pháp giáo dục ở Chương 3)?",
+    "options": [
+      "A. Phương pháp giải quyết vấn đề",
+      "B. Phương pháp hợp tác nhóm",
+      "C. Phương pháp tổ chức dự án",
+      "D. Phương pháp đàm thoại"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo phân loại 3 nhóm phương pháp giáo dục ở Chương 3: giải quyết vấn đề, hợp tác nhóm và tổ chức dự án thuộc nhóm khám phá, thực hành, trải nghiệm; còn đàm thoại thuộc nhóm phương pháp sử dụng ngôn ngữ.",
+    "ref": "Mục 3.3.3"
+  },
+  {
+    "id": "gdh-d250-207",
+    "type": "ly-thuyet",
+    "question": "Phương pháp tổ chức hoạt động trải nghiệm nào dưới đây KHÔNG THUỘC hình thức Thể nghiệm, tương tác?",
+    "options": [
+      "A. Phương pháp tổ chức sân khấu tương tác",
+      "B. Phương pháp tổ chức tọa đàm, hội nghị, hội thảo chuyên đề",
+      "C. Phương pháp tổ chức câu lạc bộ",
+      "D. Phương pháp tổ chức diễn đàn, giao lưu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong phân loại 4 hình thức tổ chức HĐTN, sân khấu tương tác, tọa đàm/hội thảo và diễn đàn/giao lưu thuộc hình thức Thể nghiệm, tương tác; còn phương pháp tổ chức câu lạc bộ thuộc hình thức Nghiên cứu (Mục 5.6.3 và tài liệu ôn tập).",
+    "ref": "Mục 5.3.1 & Mục 5.6.3"
+  },
+  {
+    "id": "gdh-d250-208",
+    "type": "ly-thuyet",
+    "question": "Loại hình tổ chức nào dưới đây KHÔNG THUỘC nhóm loại hình tổ chức Hoạt động trải nghiệm, hướng nghiệp bắt buộc trong nhà trường phổ thông?",
+    "options": [
+      "A. Sinh hoạt dưới cờ",
+      "B. Sinh hoạt lớp",
+      "C. Hoạt động giáo dục theo chủ đề",
+      "D. Hoạt động câu lạc bộ"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Trong 4 loại hình tổ chức HĐTN ở trường phổ thông, 3 loại hình bắt buộc là Sinh hoạt dưới cờ, Sinh hoạt lớp và Hoạt động giáo dục theo chủ đề; riêng Hoạt động câu lạc bộ được tổ chức ngoài giờ chính khóa, mang tính tự chọn, không bắt buộc.",
+    "ref": "Mục 5.3.5"
+  },
+  {
+    "id": "gdh-d250-209",
+    "type": "ly-thuyet",
+    "question": "Hoạt động nào dưới đây KHÔNG THUỘC mạch nội dung Hoạt động hướng nghiệp trong Chương trình Hoạt động trải nghiệm, hướng nghiệp (2018)?",
+    "options": [
+      "A. Hoạt động tìm hiểu về nghề nghiệp",
+      "B. Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp",
+      "C. Hoạt động rèn luyện bản thân",
+      "D. Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mạch nội dung Hoạt động hướng nghiệp gồm 3 hoạt động (tìm hiểu nghề; rèn phẩm chất, năng lực phù hợp định hướng nghề; lựa chọn hướng nghề và lập kế hoạch học tập). 'Hoạt động rèn luyện bản thân' thuộc mạch Hoạt động hướng vào bản thân.",
+    "ref": "Mục 5.2.2"
+  },
+  {
+    "id": "gdh-d250-210",
+    "type": "ly-thuyet",
+    "question": "Ý nào dưới đây KHÔNG PHẢI là một trong 4 đặc trưng cơ bản của tập thể học sinh lớp chủ nhiệm?",
+    "options": [
+      "A. Có mục đích chung là học tập và rèn luyện",
+      "B. Có hoạt động chung",
+      "C. Có đội ngũ cán bộ tự quản do nhà trường chỉ định",
+      "D. Có hệ thống các quan hệ phức hợp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Một trong 4 đặc trưng cơ bản của tập thể học sinh là có đội ngũ cán bộ tự quản do TẬP THỂ BẦU CHỌN (không phải do nhà trường chỉ định) để tổ chức và lãnh đạo tập thể học sinh.",
+    "ref": "Mục 4.2.3"
+  },
+  {
+    "id": "gdh-d250-211",
+    "type": "ly-thuyet",
+    "question": "Theo Thông tư số 20/2018/TT-BGDĐT, Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông bao gồm:",
+    "options": [
+      "A. 4 tiêu chuẩn và 12 tiêu chí",
+      "B. 5 tiêu chuẩn và 15 tiêu chí",
+      "C. 5 tiêu chuẩn và 16 tiêu chí",
+      "D. 6 tiêu chuẩn và 15 tiêu chí"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Thông tư số 20/2018/TT-BGDĐT quy định Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm 5 tiêu chuẩn và 15 tiêu chí (phân bố lần lượt là 2 – 5 – 3 – 3 – 2 tiêu chí).",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-212",
+    "type": "ly-thuyet",
+    "question": "Trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông (Thông tư 20/2018), Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ) gồm bao nhiêu tiêu chí?",
+    "options": [
+      "A. 2 tiêu chí",
+      "B. 3 tiêu chí",
+      "C. 4 tiêu chí",
+      "D. 5 tiêu chí"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Trong Thông tư 20/2018/TT-BGDĐT, Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ) gồm 5 tiêu chí từ Tiêu chí 3 đến Tiêu chí 7: phát triển chuyên môn bản thân; xây dựng kế hoạch; sử dụng phương pháp; kiểm tra đánh giá; tư vấn và hỗ trợ học sinh.",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-213",
+    "type": "ly-thuyet",
+    "question": "Tiêu chí \"Tư vấn và hỗ trợ học sinh\" (Tiêu chí 7) thuộc tiêu chuẩn nào trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông?",
+    "options": [
+      "A. Tiêu chuẩn 1: Phẩm chất nhà giáo",
+      "B. Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ",
+      "C. Tiêu chuẩn 3: Xây dựng môi trường giáo dục",
+      "D. Tiêu chuẩn 4: Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Thông tư 20/2018/TT-BGDĐT, Tiêu chí 7 'Tư vấn và hỗ trợ học sinh' thuộc Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ.",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-214",
+    "type": "ly-thuyet",
+    "question": "Tiêu chí nào sau đây KHÔNG THUỘC Tiêu chuẩn 3 (Xây dựng môi trường giáo dục) trong Thông tư 20/2018/TT-BGDĐT?",
+    "options": [
+      "A. Xây dựng văn hóa nhà trường",
+      "B. Thực hiện quyền dân chủ trong nhà trường",
+      "C. Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường",
+      "D. Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tiêu chuẩn 3 (Xây dựng môi trường giáo dục) gồm 3 tiêu chí: Tiêu chí 8 (văn hóa nhà trường), Tiêu chí 9 (quyền dân chủ), Tiêu chí 10 (trường học an toàn, phòng chống bạo lực học đường). 'Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh...' là Tiêu chí 11 thuộc Tiêu chuẩn 4.",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-215",
+    "type": "ly-thuyet",
+    "question": "Trong Chuẩn nghề nghiệp giáo viên (Thông tư 20/2018), Tiêu chuẩn 4 quy định sự phối hợp giữa nhà trường, gia đình và xã hội trong hai lĩnh vực nào (tương ứng Tiêu chí 12 và Tiêu chí 13)?",
+    "options": [
+      "A. Quản lí hành chính lớp học và tổ chức thi đua khen thưởng",
+      "B. Hoạt động dạy học và giáo dục đạo đức, lối sống cho học sinh",
+      "C. Hoạt động hướng nghiệp và nghiên cứu khoa học của học sinh",
+      "D. Xây dựng cơ sở vật chất và thực hiện quyền dân chủ trong nhà trường"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong Tiêu chuẩn 4 của Thông tư 20/2018/TT-BGDĐT, Tiêu chí 12 quy định phối hợp nhà trường – gia đình – xã hội để thực hiện hoạt động dạy học và Tiêu chí 13 quy định phối hợp để thực hiện giáo dục đạo đức, lối sống cho học sinh.",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-216",
+    "type": "xu-ly-tinh-huong",
+    "question": "Cô M luôn giữ gìn đạo đức, phong cách mẫu mực, đổi mới phương pháp và kiểm tra đánh giá tốt, tích cực phối hợp với phụ huynh xây dựng lớp học an toàn, thân thiện; tuy nhiên cô vẫn lúng túng khi khai thác phần mềm dạy học và đọc tài liệu chuyên môn bằng tiếng Anh. Đối chiếu Thông tư 20/2018/TT-BGDĐT, cô M đang thiếu hụt trực tiếp ở tiêu chuẩn nào?",
+    "options": [
+      "A. Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ",
+      "B. Tiêu chuẩn 3: Xây dựng môi trường giáo dục",
+      "C. Tiêu chuẩn 4: Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
+      "D. Tiêu chuẩn 5: Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng CNTT, khai thác và sử dụng thiết bị công nghệ trong dạy học và giáo dục"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cô M lúng túng khi khai thác phần mềm dạy học (Tiêu chí 15: Ứng dụng CNTT) và đọc tài liệu tiếng Anh (Tiêu chí 14: Sử dụng ngoại ngữ), tức đang thiếu hụt trực tiếp ở Tiêu chuẩn 5 trong Thông tư 20/2018/TT-BGDĐT.",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-217",
+    "type": "ly-thuyet",
+    "question": "Hai tiêu chí thuộc Tiêu chuẩn 1 (Phẩm chất nhà giáo) trong Thông tư 20/2018/TT-BGDĐT lần lượt là:",
+    "options": [
+      "A. Đạo đức nhà giáo và Phong cách nhà giáo",
+      "B. Đạo đức nhà giáo và Lập trường tư tưởng chính trị",
+      "C. Phong cách nhà giáo và Tinh thần trách nhiệm nghề nghiệp",
+      "D. Đạo đức nhà giáo và Xây dựng văn hóa nhà trường"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo Thông tư 20/2018/TT-BGDĐT, Tiêu chuẩn 1 (Phẩm chất nhà giáo) gồm 2 tiêu chí: Tiêu chí 1 là Đạo đức nhà giáo và Tiêu chí 2 là Phong cách nhà giáo.",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-218",
+    "type": "ly-thuyet",
+    "question": "Nội dung nào sau đây KHÔNG PHẢI là tiêu chuẩn chung của nhà giáo được quy định tại Điều 67, Luật Giáo dục 2019?",
+    "options": [
+      "A. Có phẩm chất, tư tưởng, đạo đức tốt",
+      "B. Đáp ứng chuẩn nghề nghiệp theo vị trí việc làm",
+      "C. Có trình độ từ thạc sĩ trở lên đối với bậc trung học phổ thông",
+      "D. Có kĩ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Điều 67 Luật Giáo dục 2019 quy định 4 tiêu chuẩn chung của nhà giáo: có phẩm chất, tư tưởng, đạo đức tốt; đáp ứng chuẩn nghề nghiệp theo vị trí việc làm; có kĩ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ; bảo đảm sức khỏe theo yêu cầu nghề nghiệp — KHÔNG yêu cầu trình độ thạc sĩ đối với bậc THPT.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-219",
+    "type": "ly-thuyet",
+    "question": "Theo Điều lệ trường THCS, trường THPT và trường phổ thông có nhiều cấp học (2020), trình độ chuẩn được đào tạo của giáo viên trung học là:",
+    "options": [
+      "A. Có bằng cao đẳng sư phạm trở lên hoặc bằng cử nhân chuyên ngành phù hợp",
+      "B. Có bằng cử nhân ngành đào tạo giáo viên trung học hoặc bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
+      "C. Có bằng cử nhân thuộc bất kì chuyên ngành nào và có ít nhất 2 năm kinh nghiệm giảng dạy",
+      "D. Bắt buộc có bằng cử nhân ngành đào tạo giáo viên trung học, không chấp nhận chuyên ngành khác"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Điều lệ trường THCS, THPT và trường phổ thông có nhiều cấp học (2020) quy định trình độ chuẩn của giáo viên trung học là bằng cử nhân ngành đào tạo giáo viên trung học hoặc bằng cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học.",
+    "ref": "Mục 1.2.2"
+  },
+  {
+    "id": "gdh-d250-220",
+    "type": "ly-thuyet",
+    "question": "Theo Luật Giáo dục 2019 và Điều lệ trường trung học (2020), nội dung nào dưới đây là quyền hạn (chứ KHÔNG PHẢI nhiệm vụ) của giáo viên?",
+    "options": [
+      "A. Tham gia công tác phổ cập giáo dục ở địa phương",
+      "B. Giảng dạy, giáo dục theo mục tiêu, nguyên lí giáo dục và thực hiện đầy đủ chương trình giáo dục",
+      "C. Được hợp đồng thỉnh giảng, nghiên cứu khoa học tại cơ sở giáo dục khác hoặc cơ sở nghiên cứu khoa học khi bảo đảm hoàn thành nhiệm vụ nơi công tác",
+      "D. Thực hiện nghĩa vụ công dân, các quy định của pháp luật, của ngành giáo dục và các quyết định của hiệu trưởng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo Luật Giáo dục 2019 và Điều lệ trường trung học (2020), 'được hợp đồng thỉnh giảng, nghiên cứu khoa học tại cơ sở giáo dục/nghiên cứu khác khi bảo đảm hoàn thành nhiệm vụ nơi công tác' là quyền hạn của giáo viên; 3 phương án còn lại đều là nhiệm vụ.",
+    "ref": "Mục 1.1.2"
+  },
+  {
+    "id": "gdh-d250-221",
+    "type": "ly-thuyet",
+    "question": "Trong cơ cấu tổ chức nhà trường phổ thông, chủ thể nào chịu trách nhiệm cao nhất về tổ chức, quản lí các hoạt động và chất lượng giáo dục của nhà trường?",
+    "options": [
+      "A. Chủ tịch Hội đồng trường",
+      "B. Hiệu trưởng",
+      "C. Bí thư Chi bộ Đảng",
+      "D. Tổ trưởng tổ chuyên môn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Điều lệ trường tiểu học và trung học (2020), Hiệu trưởng là người chịu trách nhiệm cao nhất trong việc tổ chức, quản lí các hoạt động và chất lượng giáo dục của nhà trường.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-222",
+    "type": "ly-thuyet",
+    "question": "Điền cụm từ thích hợp vào chỗ trống theo Điều lệ trường phổ thông (2020): \"________ thực hiện và chịu trách nhiệm trước hiệu trưởng về nhiệm vụ được hiệu trưởng phân công, cùng với hiệu trưởng chịu trách nhiệm trước cấp trên về phần việc được giao.\"",
+    "options": [
+      "A. Phó hiệu trưởng",
+      "B. Chủ tịch Hội đồng trường",
+      "C. Tổ trưởng tổ chuyên môn",
+      "D. Giáo viên chủ nhiệm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Điều lệ trường phổ thông (2020) quy định nguyên văn: 'Phó hiệu trưởng thực hiện và chịu trách nhiệm trước hiệu trưởng về nhiệm vụ được hiệu trưởng phân công, cùng với hiệu trưởng chịu trách nhiệm trước cấp trên về phần việc được giao.'",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-223",
+    "type": "ly-thuyet",
+    "question": "Đối với trường tiểu học, trung học tư thục, tổ chức thực hiện chức năng tương đương với Hội đồng trường ở trường công lập được gọi là gì?",
+    "options": [
+      "A. Ban giám hiệu điều hành",
+      "B. Hội đồng quản trị",
+      "C. Hội đồng cố vấn nhà trường",
+      "D. Ban đại diện chủ đầu tư"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Điều lệ trường phổ thông (2020), Hội đồng trường được thành lập ở trường công lập, còn tổ chức tương đương ở trường tiểu học, trung học tư thục được gọi là Hội đồng quản trị.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-224",
+    "type": "ly-thuyet",
+    "question": "Theo quy định về cơ cấu tổ chức Hội đồng trường trung học công lập, tổng số thành viên của Hội đồng trường là bao nhiêu người?",
+    "options": [
+      "A. Từ 5 đến 9 người",
+      "B. Từ 7 đến 11 người",
+      "C. Từ 9 đến 13 người",
+      "D. Từ 11 đến 15 người"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo quy định về cơ cấu tổ chức Hội đồng trường trung học công lập (Điều lệ 2020), Hội đồng trường có chủ tịch, 1 thư kí và các thành viên khác với tổng số thành viên từ 9 đến 13 người.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-225",
+    "type": "ly-thuyet",
+    "question": "Thành phần nào sau đây KHÔNG thuộc cơ cấu tổ chức của Tổ chuyên môn trong trường phổ thông?",
+    "options": [
+      "A. Hiệu trưởng, các phó hiệu trưởng và giáo viên",
+      "B. Viên chức làm công tác thư viện, thiết bị giáo dục",
+      "C. Cán bộ làm công tác tư vấn cho học sinh",
+      "D. Viên chức làm công tác văn thư, kế toán, thủ quỹ, y tế trường học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tổ chuyên môn gồm hiệu trưởng, các phó hiệu trưởng, giáo viên, viên chức thư viện, thiết bị giáo dục và cán bộ tư vấn học sinh. Viên chức làm công tác văn thư, kế toán, thủ quỹ, y tế trường học thuộc cơ cấu của Tổ văn phòng.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-226",
+    "type": "ly-thuyet",
+    "question": "Quy định nào sau đây là ĐÚNG về nhân sự quản lí của Tổ chuyên môn trong trường phổ thông?",
+    "options": [
+      "A. Mỗi tổ chuyên môn có tổ trưởng và từ 1 đến 2 tổ phó, do Hiệu trưởng bổ nhiệm trên cơ sở giới thiệu của tổ chuyên môn vào đầu năm học",
+      "B. Mỗi tổ chuyên môn chỉ có 1 tổ trưởng và 1 tổ phó, do tập thể giáo viên toàn trường bầu trực tiếp",
+      "C. Tổ trưởng tổ chuyên môn do Hội đồng trường bổ nhiệm và chịu sự chỉ đạo trực tiếp của Công đoàn",
+      "D. Tổ chuyên môn tự luân phiên tổ trưởng theo từng học kì mà không cần quyết định của Hiệu trưởng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo Điều lệ trường phổ thông (2020), mỗi tổ chuyên môn có tổ trưởng và từ 1 đến 2 tổ phó chịu sự quản lí, chỉ đạo của hiệu trưởng, do hiệu trưởng bổ nhiệm trên cơ sở giới thiệu của tổ chuyên môn và giao nhiệm vụ vào đầu năm học.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-227",
+    "type": "ly-thuyet",
+    "question": "Tổ văn phòng trong trường tiểu học, trung học tổ chức sinh hoạt định kì với tần suất nào sau đây?",
+    "options": [
+      "A. Một tuần một lần",
+      "B. Hai tuần một lần",
+      "C. Một tháng một lần",
+      "D. Một học kì hai lần"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Điều lệ trường phổ thông (2020), Tổ văn phòng tổ chức sinh hoạt định kì hai tuần một lần và các sinh hoạt khác khi có nhu cầu công việc hoặc khi hiệu trưởng yêu cầu.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-228",
+    "type": "ly-thuyet",
+    "question": "Phát biểu nào sau đây là ĐÚNG về Hội đồng thi đua khen thưởng trong trường phổ thông?",
+    "options": [
+      "A. Được thành lập vào cuối mỗi năm học để tổng kết danh sách khen thưởng",
+      "B. Được thành lập theo từng vụ việc khi có phong trào thi đua lớn",
+      "C. Được thành lập vào đầu mỗi năm học, do Hiệu trưởng thành lập và làm chủ tịch",
+      "D. Do Chủ tịch Công đoàn thành lập và làm chủ tịch, không gồm giáo viên chủ nhiệm lớp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hội đồng thi đua khen thưởng được thành lập vào đầu mỗi năm học, do Hiệu trưởng thành lập và làm chủ tịch, để giúp hiệu trưởng tổ chức phong trào thi đua và đề nghị danh sách khen thưởng.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-229",
+    "type": "ly-thuyet",
+    "question": "Thành phần nào dưới đây có mặt trong Hội đồng kỉ luật học sinh (thành lập theo từng vụ việc) nhưng KHÔNG có mặt trong Hội đồng thi đua khen thưởng của trường phổ thông?",
+    "options": [
+      "A. Phó hiệu trưởng",
+      "B. Giáo viên chủ nhiệm lớp",
+      "C. Bí thư Đoàn Thanh niên Cộng sản Hồ Chí Minh (nếu có)",
+      "D. Trưởng ban đại diện cha mẹ học sinh của trường"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo Điều lệ 2020, Hội đồng kỉ luật học sinh (thành lập theo từng vụ việc) có thành viên là Trưởng ban đại diện cha mẹ học sinh của trường; thành phần này không có mặt trong Hội đồng thi đua khen thưởng.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-230",
+    "type": "ly-thuyet",
+    "question": "Theo Điều lệ trường phổ thông (2020), sĩ số tối đa của một lớp học ở bậc tiểu học, bậc trung học và đơn vị cơ sở của lớp học lần lượt là:",
+    "options": [
+      "A. Không quá 30 học sinh (tiểu học), 40 học sinh (trung học); đơn vị cơ sở là nhóm học tập",
+      "B. Không quá 35 học sinh (tiểu học), 45 học sinh (trung học); đơn vị cơ sở là tổ học sinh",
+      "C. Không quá 35 học sinh (tiểu học), 45 học sinh (trung học); đơn vị cơ sở là khối lớp",
+      "D. Không quá 40 học sinh (tiểu học), 50 học sinh (trung học); đơn vị cơ sở là tổ học sinh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Điều lệ trường phổ thông (2020) quy định sĩ số tối đa mỗi lớp không quá 35 học sinh ở tiểu học và 45 học sinh ở trung học; mỗi lớp chia thành nhiều tổ học sinh — tổ là đơn vị cơ sở của lớp.",
+    "ref": "Mục 3.1.4"
+  },
+  {
+    "id": "gdh-d250-231",
+    "type": "ly-thuyet",
+    "question": "Theo Điều 4, Luật Giáo dục 2019, hệ thống giáo dục quốc dân Việt Nam bao gồm hai hình thức giáo dục nào?",
+    "options": [
+      "A. Giáo dục phổ thông và giáo dục đại học",
+      "B. Giáo dục chính quy và giáo dục thường xuyên",
+      "C. Giáo dục công lập và giáo dục tư thục",
+      "D. Giáo dục cơ bản và giáo dục nghề nghiệp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Điều 4, Luật Giáo dục (2019), hệ thống giáo dục quốc dân Việt Nam gồm hai hình thức giáo dục là giáo dục chính quy và giáo dục thường xuyên.",
+    "ref": "Mục 3.1.1"
+  },
+  {
+    "id": "gdh-d250-232",
+    "type": "ly-thuyet",
+    "question": "Theo Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam (2016), thời gian đào tạo chuẩn của trình độ Thạc sĩ và Tiến sĩ lần lượt là:",
+    "options": [
+      "A. 1–2 năm và 3–4 năm",
+      "B. 2–3 năm và 3–5 năm",
+      "C. 1–2 năm và 2–3 năm",
+      "D. 2–3 năm và 4–5 năm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo Sơ đồ 1 Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam (Quyết định 1981/QĐ-TTg năm 2016), thời gian đào tạo chuẩn của trình độ Thạc sĩ (định hướng nghiên cứu/ứng dụng) là 1–2 năm và Tiến sĩ là 3–4 năm.",
+    "ref": "Mục 3.1.1"
+  },
+  {
+    "id": "gdh-d250-233",
+    "type": "ly-thuyet",
+    "question": "Trong Chương trình GDPT 2018 cấp Trung học phổ thông, danh sách nào sau đây chỉ bao gồm các môn học bắt buộc?",
+    "options": [
+      "A. Ngữ văn, Toán, Ngoại ngữ 1, Lịch sử, Giáo dục thể chất, Giáo dục quốc phòng và an ninh",
+      "B. Ngữ văn, Toán, Ngoại ngữ 1, Lịch sử, Địa lí, Giáo dục kinh tế và pháp luật",
+      "C. Ngữ văn, Toán, Ngoại ngữ 1, Vật lí, Hóa học, Sinh học",
+      "D. Ngữ văn, Toán, Ngoại ngữ 1, Tin học, Công nghệ, Giáo dục thể chất"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo Bảng 3.4 Kế hoạch giáo dục cấp THPT (CT GDPT 2018), 6 môn học bắt buộc gồm: Ngữ văn, Toán, Ngoại ngữ 1, Lịch sử, Giáo dục thể chất, Giáo dục quốc phòng và an ninh.",
+    "ref": "Mục 3.3.2"
+  },
+  {
+    "id": "gdh-d250-234",
+    "type": "ly-thuyet",
+    "question": "Trong Kế hoạch giáo dục cấp Trung học phổ thông (Chương trình GDPT 2018), nhận định nào sau đây là KHÔNG ĐÚNG?",
+    "options": [
+      "A. Thời gian thực học trong một năm học tương đương 35 tuần",
+      "B. Hoạt động trải nghiệm, hướng nghiệp là một môn học bắt buộc với thời lượng 105 tiết/năm",
+      "C. Nội dung giáo dục của địa phương có thời lượng 35 tiết/năm",
+      "D. Tiếng dân tộc thiểu số và Ngoại ngữ 2 thuộc nhóm môn học tự chọn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Bảng 3.4 Kế hoạch giáo dục cấp THPT (CT GDPT 2018), Hoạt động trải nghiệm, hướng nghiệp (105 tiết/năm) là HOẠT ĐỘNG GIÁO DỤC bắt buộc, không phải 'môn học bắt buộc'.",
+    "ref": "Mục 3.3.2"
+  },
+  {
+    "id": "gdh-d250-235",
+    "type": "ly-thuyet",
+    "question": "Thời lượng thực hiện Chương trình Hoạt động trải nghiệm, hướng nghiệp trong một tuần và một năm học (35 tuần thực học) lần lượt là:",
+    "options": [
+      "A. 2 tiết/tuần và 70 tiết/năm học",
+      "B. 3 tiết/tuần và 105 tiết/năm học",
+      "C. 4 tiết/tuần và 140 tiết/năm học",
+      "D. 1 tiết/tuần và 35 tiết/năm học"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chương trình Hoạt động trải nghiệm và Hoạt động trải nghiệm, hướng nghiệp có thời lượng thực hiện là 3 tiết/tuần, tương đương 105 tiết/năm học (35 tuần thực học).",
+    "ref": "Mục 3.3.2 & Mục 5.2.2"
+  },
+  {
+    "id": "gdh-d250-236",
+    "type": "ly-thuyet",
+    "question": "Tỉ lệ phân bổ thời lượng 4 mạch nội dung (Hướng vào bản thân – Hướng đến xã hội – Hướng đến tự nhiên – Hướng nghiệp) của Chương trình Hoạt động trải nghiệm ở cấp Tiểu học lần lượt là:",
+    "options": [
+      "A. 60% – 20% – 10% – 10%",
+      "B. 40% – 25% – 15% – 20%",
+      "C. 30% – 25% – 15% – 30%",
+      "D. 50% – 20% – 15% – 15%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo bảng phân bổ thời lượng 4 mạch nội dung của CT HĐTN, HN (2018), cấp Tiểu học có tỉ lệ lần lượt: Hướng vào bản thân 60% – Hướng đến xã hội 20% – Hướng đến tự nhiên 10% – Hướng nghiệp 10%.",
+    "ref": "Mục 5.2.2 (CT HĐTN-HN 2018)"
+  },
+  {
+    "id": "gdh-d250-237",
+    "type": "ly-thuyet",
+    "question": "Ở cấp THCS và cấp THPT, tỉ trọng thời lượng dành cho mạch nội dung Hoạt động hướng nghiệp trong Chương trình HĐTN, HN (2018) lần lượt là:",
+    "options": [
+      "A. 10% và 20%",
+      "B. 15% và 25%",
+      "C. 20% và 30%",
+      "D. 25% và 30%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo bảng phân bổ thời lượng CT HĐTN, HN (2018), tỉ trọng mạch nội dung Hoạt động hướng nghiệp tăng dần theo cấp học: Tiểu học 10%, THCS 20% và THPT 30%.",
+    "ref": "Mục 5.2.2 (CT HĐTN-HN 2018)"
+  },
+  {
+    "id": "gdh-d250-238",
+    "type": "ly-thuyet",
+    "question": "Trong các loại hình tổ chức Hoạt động trải nghiệm ở trường phổ thông, loại hình nào giữ vai trò chủ đạo và chịu trách nhiệm chính trong việc đánh giá học sinh theo yêu cầu cần đạt của chương trình?",
+    "options": [
+      "A. Sinh hoạt dưới cờ",
+      "B. Sinh hoạt lớp",
+      "C. Hoạt động giáo dục theo chủ đề",
+      "D. Hoạt động câu lạc bộ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hoạt động giáo dục theo chủ đề là loại hình bắt buộc, giữ vai trò chủ đạo trong 4 loại hình tổ chức HĐTN và chịu trách nhiệm chính trong đánh giá kết quả học sinh theo yêu cầu cần đạt của chương trình.",
+    "ref": "Mục 5.3.5"
+  },
+  {
+    "id": "gdh-d250-239",
+    "type": "ly-thuyet",
+    "question": "Một chủ đề Hoạt động giáo dục theo chủ đề thường xuyên thường kéo dài trong bao lâu, và Hoạt động giáo dục theo chủ đề định kì thường tổ chức với tần suất bao nhiêu?",
+    "options": [
+      "A. 1–2 tuần; 3–4 hoạt động/học kì",
+      "B. 3–4 tuần; 1–2 hoạt động/học kì",
+      "C. 4–6 tuần; 2–3 hoạt động/học kì",
+      "D. 2–3 tuần; 1 hoạt động/năm học"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Mục 5.3.5, mỗi chủ đề Hoạt động giáo dục theo chủ đề thường xuyên thường diễn ra trong 3–4 tuần (xếp tiết hằng tuần theo quy mô lớp); còn hoạt động theo chủ đề định kì thường tổ chức 1–2 hoạt động/học kì theo quy mô khối/trường.",
+    "ref": "Mục 5.3.5"
+  },
+  {
+    "id": "gdh-d250-240",
+    "type": "ly-thuyet",
+    "question": "Theo Thông tư số 22/2021/TT-BGDĐT, kết quả học tập của Hoạt động trải nghiệm, hướng nghiệp (cùng Giáo dục thể chất, Nghệ thuật, Nội dung giáo dục của địa phương) ở cấp THCS, THPT được đánh giá bằng hình thức nào?",
+    "options": [
+      "A. Đánh giá bằng điểm số theo thang điểm 10",
+      "B. Đánh giá bằng nhận xét kết hợp điểm số theo thang điểm 10",
+      "C. Đánh giá bằng nhận xét theo một trong hai mức: Đạt hoặc Chưa đạt",
+      "D. Đánh giá bằng nhận xét theo bốn mức: Tốt, Khá, Đạt, Chưa đạt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo Thông tư số 22/2021/TT-BGDĐT, kết quả học tập của Hoạt động trải nghiệm, hướng nghiệp (cùng GDTC, Nghệ thuật, Nội dung giáo dục của địa phương) được đánh giá bằng nhận xét theo một trong hai mức: Đạt hoặc Chưa đạt.",
+    "ref": "Mục 4.2.7 (Thông tư 22/2021)"
+  },
+  {
+    "id": "gdh-d250-241",
+    "type": "ly-thuyet",
+    "question": "Công cụ nào sau đây KHÔNG THUỘC Phương pháp trắc nghiệm trong đánh giá kết quả Hoạt động trải nghiệm, hướng nghiệp?",
+    "options": [
+      "A. Bảng hỏi tự luận ngắn",
+      "B. Bảng KWLH",
+      "C. Bảng câu hỏi trắc nghiệm khách quan",
+      "D. Phiếu ghi chép các sự kiện thường nhật"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương pháp trắc nghiệm sử dụng các công cụ: bảng hỏi tự luận ngắn, bảng KWLH, bảng câu hỏi trắc nghiệm khách quan. 'Phiếu ghi chép các sự kiện thường nhật' là công cụ của Phương pháp quan sát.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-242",
+    "type": "ly-thuyet",
+    "question": "Công cụ nào sau đây KHÔNG THUỘC Phương pháp quan sát trong đánh giá kết quả Hoạt động trải nghiệm, hướng nghiệp?",
+    "options": [
+      "A. Phiếu ghi chép các sự kiện thường nhật",
+      "B. Thang đo",
+      "C. Bảng kiểm tra (bảng kiểm)",
+      "D. Hồ sơ học tập"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương pháp quan sát sử dụng 3 công cụ thu thập thông tin: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm). 'Hồ sơ học tập' thuộc Phương pháp đánh giá hồ sơ hoạt động trải nghiệm.",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-243",
+    "type": "ly-thuyet",
+    "question": "Công cụ nào sau đây KHÔNG THUỘC Phương pháp đánh giá sản phẩm của học sinh trong Hoạt động trải nghiệm, hướng nghiệp?",
+    "options": [
+      "A. Bảng khảo sát",
+      "B. Bảng kiểm",
+      "C. Thang đánh giá",
+      "D. Phiếu đánh giá theo tiêu chí (rubric)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phương pháp đánh giá sản phẩm của học sinh sử dụng các công cụ: bảng kiểm, thang đánh giá và phiếu đánh giá theo tiêu chí (rubric). 'Bảng khảo sát' thuộc Phương pháp khảo sát phản hồi của học sinh (hoặc trao đổi ý kiến các bên).",
+    "ref": "Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-244",
+    "type": "ly-thuyet",
+    "question": "Trong Chương trình Hoạt động trải nghiệm, hướng nghiệp (2018), khi kết hợp đánh giá của nhiều chủ thể (giáo viên, học sinh, cha mẹ học sinh, cộng đồng), ai là người chịu trách nhiệm tổng hợp kết quả đánh giá của học sinh?",
+    "options": [
+      "A. Phó hiệu trưởng phụ trách chuyên môn",
+      "B. Tổng phụ trách Đội hoặc Bí thư Đoàn trường",
+      "C. Giáo viên chủ nhiệm lớp",
+      "D. Tổ trưởng tổ chuyên môn"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Khi kết hợp đánh giá của nhiều chủ thể (giáo viên, học sinh, cha mẹ học sinh, cộng đồng), giáo viên chủ nhiệm lớp là người chịu trách nhiệm tổng hợp nhận xét, kết quả đánh giá của học sinh.",
+    "ref": "Mục 4.1.2 & Mục 5.4.3"
+  },
+  {
+    "id": "gdh-d250-245",
+    "type": "ly-thuyet",
+    "question": "Theo bảng Từ ngữ thể hiện mức độ đáp ứng yêu cầu cần đạt của Chương trình HĐTN, HN (2018), động từ \"đánh giá được\" (giá trị xã hội, hiệu quả hoạt động...) thuộc cấp độ nhận thức nào?",
+    "options": [
+      "A. Biết",
+      "B. Hiểu",
+      "C. Vận dụng",
+      "D. Sáng tạo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo bảng Từ ngữ thể hiện mức độ đáp ứng yêu cầu cần đạt của CT HĐTN, HN (2018), động từ 'đánh giá được (giá trị xã hội, hiệu quả hoạt động...)' được xếp ở cấp độ nhận thức Hiểu.",
+    "ref": "Mục 5.6.1 (CT HĐTN-HN 2018)"
+  },
+  {
+    "id": "gdh-d250-246",
+    "type": "ly-thuyet",
+    "question": "Theo bảng Từ ngữ thể hiện mức độ đáp ứng yêu cầu cần đạt của Chương trình HĐTN, HN (2018), động từ nào dưới đây mô tả cấp độ nhận thức \"Vận dụng\"?",
+    "options": [
+      "A. Nhận diện được",
+      "B. Có ý thức",
+      "C. Đánh giá được",
+      "D. Làm quen được"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo bảng Từ ngữ thể hiện mức độ đáp ứng yêu cầu cần đạt của CT HĐTN, HN (2018), 'làm quen được (với bạn mới, hàng xóm...)' thuộc cấp độ Vận dụng; trong khi 'nhận diện được', 'có ý thức' thuộc mức Biết và 'đánh giá được' thuộc mức Hiểu.",
+    "ref": "Mục 5.6.1 (CT HĐTN-HN 2018)"
+  },
+  {
+    "id": "gdh-d250-247",
+    "type": "ly-thuyet",
+    "question": "Định nghĩa nào dưới đây diễn đạt chính xác nguyên văn khái niệm Năng lực nghề nghiệp của giáo viên phổ thông trong giáo trình?",
+    "options": [
+      "A. Khả năng hoàn thành công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kĩ năng sư phạm cần thiết",
+      "B. Khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kĩ năng sư phạm cần thiết",
+      "C. Khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kĩ năng đời sống cần thiết",
+      "D. Khả năng thực hiện công việc, nhiệm vụ giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kĩ năng sư phạm cần thiết"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giáo trình định nghĩa nguyên văn năng lực nghề nghiệp của giáo viên phổ thông là: 'khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục của giáo viên, được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kĩ năng sư phạm cần thiết'.",
+    "ref": "Mục 1.2.1"
+  },
+  {
+    "id": "gdh-d250-248",
+    "type": "ly-thuyet",
+    "question": "Sắp xếp đúng trình tự 5 bước của quy trình xử lí tình huống giáo dục: (1) Nêu giả thuyết về các phương án giải quyết và lựa chọn phương án tối ưu; (2) Phân tích dữ liệu đã cho trong tình huống và xác định dữ kiện quan trọng; (3) Rút ra kết luận sư phạm; (4) Biểu đạt vấn đề cần giải quyết; (5) Chứng minh giả thuyết.",
+    "options": [
+      "A. (2) → (4) → (1) → (5) → (3)",
+      "B. (4) → (2) → (1) → (5) → (3)",
+      "C. (2) → (1) → (4) → (5) → (3)",
+      "D. (2) → (4) → (5) → (1) → (3)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trình tự 5 bước của quy trình giải quyết tình huống giáo dục là: (2) Phân tích dữ liệu, xác định dữ kiện quan trọng -> (4) Biểu đạt vấn đề cần giải quyết -> (1) Nêu giả thuyết về các phương án và chọn phương án tối ưu -> (5) Chứng minh giả thuyết -> (3) Rút ra kết luận sư phạm.",
+    "ref": "Mục 3.3.6"
+  },
+  {
+    "id": "gdh-d250-249",
+    "type": "ly-thuyet",
+    "question": "Sắp xếp đúng trình tự 6 khâu của phương thức trải nghiệm trong Hoạt động trải nghiệm ở nhà trường phổ thông:",
+    "options": [
+      "A. Kinh nghiệm sẵn có → Thao tác → Tiếp xúc → Suy ngẫm → Xúc cảm, tình cảm → Kinh nghiệm mới",
+      "B. Kinh nghiệm sẵn có → Tiếp xúc → Thao tác → Suy ngẫm → Xúc cảm, tình cảm → Kinh nghiệm mới",
+      "C. Kinh nghiệm sẵn có → Tiếp xúc → Suy ngẫm → Thao tác → Xúc cảm, tình cảm → Kinh nghiệm mới",
+      "D. Kinh nghiệm sẵn có → Tiếp xúc → Thao tác → Xúc cảm, tình cảm → Suy ngẫm → Kinh nghiệm mới"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theo Mục 5.1, phương thức trải nghiệm diễn ra theo trình tự 6 khâu: huy động kinh nghiệm sẵn có -> tiếp xúc (qua giác quan) -> thực hiện thao tác -> suy ngẫm -> hình thành xúc cảm, tình cảm -> đúc kết kinh nghiệm mới.",
+    "ref": "Mục 5.1"
+  },
+  {
+    "id": "gdh-d250-250",
+    "type": "ly-thuyet",
+    "question": "Điền chính xác lần lượt hai cụm từ còn thiếu trong hai nhận định kinh điển sau: (1) F. Đixtecvec: \"...người giáo viên giỏi biết dạy cho trò ________ chân lí.\" và (2) R. Tagore: \"...Giáo dục một người thầy được cả một ________.\"",
+    "options": [
+      "A. tìm kiếm / gia đình",
+      "B. khám phá / thế hệ",
+      "C. đi tìm / xã hội",
+      "D. nghiên cứu / đất nước"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mục 1.1.1 trích dẫn hai nhận định kinh điển: A. F. Đixtecvec viết '...người giáo viên giỏi biết dạy cho trò đi tìm chân lí' và nhà thơ Ấn Độ R. Tagore viết '...giáo dục một người thầy được cả một xã hội'.",
+    "ref": "Mục 1.1.1"
+  }
+]

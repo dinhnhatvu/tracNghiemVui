@@ -141,5 +141,18 @@
     ],
     "examSize": 50,
     "file": "data/giao-duc-hoc/exams/de-3.json"
+  },
+  {
+    "id": "gdh-de-250",
+    "title": "Đề ôn tập tổng hợp Giáo dục học 250 câu",
+    "subject": "Giáo dục học",
+    "tag": "Đề 250",
+    "duration": 60,
+    "mode": "single",
+    "modes": [
+      "exam"
+    ],
+    "examSize": 50,
+    "file": "data/giao-duc-hoc/exams/de-250.json"
   }
 ]

@@ -15,10 +15,14 @@ window.APP_CONFIG = {
   STRIP_DIACRITICS: false,
 
   RESULT_MESSAGES: [
-    { min: 9, text: "Chúc mừng thắng lớn! 🎉" },
-    { min: 8, text: "Giỏi lắm, gần tuyệt đối rồi! 👏" },
-    { min: 6.5, text: "Khá tốt, cố thêm chút nữa nhé! 👍" },
-    { min: 5, text: "Qua rồi! Xem lại các câu sai để chắc hơn nhé." },
-    { min: 0, text: "Đừng nản, xem lại giải thích rồi làm lại nhé! 💪" },
+    {
+      min: 10,
+      text: "Bạn đã rất cố gắng, chúc bạn thi tốt. Mùa đông đến rồi nhớ giữ gìn sức khỏe nha!",
+    },
+    { min: 9, text: "Chuc mung thang lon 🎉" },
+    { min: 8, text: "Chưa tài đâu!" },
+    { min: 6.5, text: "Khá tốt, cố thêm chút nữa là trên trung bình!" },
+    { min: 5, text: "Làm tốt lắm, đã được trung bình!" },
+    { min: 0, text: "Chúc mừng bạn, bạn rất ngoo! 🎉" },
   ],
 };

@@ -537,7 +537,7 @@
     "question": "Đâu KHÔNG là mục tiêu Chương trình Hoạt động trải nghiệm, hướng nghiệp 2018 đối với cấp THCS?",
     "options": [
       "A. Hình thành các giá trị của cá nhân theo chuẩn mực chung của xã hội",
-      "B. Hình thành những hành vi giao tiếp, ứng xử có văn hóa",
+      "B. Củng cố những hành vi giao tiếp, ứng xử có văn hóa",
       "C. Xây dựng được kế hoạch rèn luyện đáp ứng yêu cầu nghề nghiệp và trở thành người công dân có ích",
       "D. Biết tổ chức công việc một cách khoa học"
     ],
@@ -718,13 +718,13 @@
     "type": "ly-thuyet",
     "question": "Công cụ đánh giá kết quả hoạt động trải nghiệm, hướng nghiệp nào sau đây thuộc phương pháp trao đổi ý kiến của các bên liên quan?",
     "options": [
-      "A. Bảng khảo sát",
-      "B. Thang đo",
+      "A. Bảng kiểm",
+      "B. Phiếu phỏng vấn",
       "C. Hồ sơ học tập",
-      "D. Phiếu đánh giá theo tiêu chí"
+      "D. Phiếu ghi chép"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án theo đề gốc và bảng tóm tắt trong tài liệu ôn tập (thang đo ý kiến → trao đổi các bên). Lưu ý: giáo trình cũng liệt kê bảng khảo sát và phiếu đánh giá theo tiêu chí, nên câu này có hơn một phương án đúng.",
+    "explanation": "Trao đổi các bên → thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí.",
     "ref": "Mục 5.4"
   }
 ]

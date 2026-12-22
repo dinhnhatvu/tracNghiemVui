@@ -137,7 +137,9 @@
     "duration": 60,
     "mode": "single",
     "modes": [
+      "study",
       "exam"
+
     ],
     "examSize": 50,
     "file": "data/giao-duc-hoc/exams/de-3.json"

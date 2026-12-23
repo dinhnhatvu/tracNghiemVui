@@ -160,6 +160,36 @@
     "file": "data/giao-duc-hoc/exams/de-4.json"
   },
   {
+    "id": "gdh-de-5",
+    "title": "Đề của Đạt 1",
+    "subject": "Giáo dục học",
+    "tag": "Đề 5",
+    "duration": 60,
+    "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+
+    ],
+    "examSize": 50,
+    "file": "data/giao-duc-hoc/exams/de-5.json"
+  },
+  {
+    "id": "gdh-de-6",
+    "title": "Đề thi của Đạt 2",
+    "subject": "Giáo dục học",
+    "tag": "Đề 6",
+    "duration": 60,
+    "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+
+    ],
+    "examSize": 50,
+    "file": "data/giao-duc-hoc/exams/de-6.json"
+  },
+  {
     "id": "gdh-de-250",
     "title": "Đề ôn tập tổng hợp Giáo dục học 250 câu",
     "subject": "Giáo dục học",

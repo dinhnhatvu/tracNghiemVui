@@ -145,6 +145,21 @@
     "file": "data/giao-duc-hoc/exams/de-3.json"
   },
   {
+    "id": "gdh-de-4",
+    "title": "Đề thi thử mức độ khó",
+    "subject": "Giáo dục học",
+    "tag": "Đề 4",
+    "duration": 60,
+    "mode": "single",
+    "modes": [
+      "study",
+      "exam"
+
+    ],
+    "examSize": 50,
+    "file": "data/giao-duc-hoc/exams/de-4.json"
+  },
+  {
     "id": "gdh-de-250",
     "title": "Đề ôn tập tổng hợp Giáo dục học 250 câu",
     "subject": "Giáo dục học",

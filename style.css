@@ -565,3 +565,55 @@ html.dark body {
 .dark .pod-3 .pod-step {
     color: #14532d;
 }
+
+/* ===== Đánh dấu câu xem lại ===== */
+.flag-btn {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.2rem 0.65rem;
+    border: 1px solid #d1d5db;
+    border-radius: 9999px;
+    color: #6b7280;
+}
+
+.flag-btn:hover {
+    border-color: #f97316;
+}
+
+.flag-btn.on {
+    background: #fff7ed;
+    border-color: #f97316;
+    color: #c2410c;
+}
+
+.dark .flag-btn {
+    border-color: #475569;
+    color: #94a3b8;
+}
+
+.dark .flag-btn.on {
+    background: rgba(249, 115, 22, 0.15);
+    border-color: #f97316;
+    color: #fdba74;
+}
+
+/* chấm cam ở góc ô số câu: không đè lên màu đã làm / đúng / sai */
+.nav-btn {
+    position: relative;
+}
+
+.nav-btn.flagged::after {
+    content: "";
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 11px;
+    height: 11px;
+    border-radius: 9999px;
+    background: #f97316;
+    border: 2px solid #fff;
+}
+
+.dark .nav-btn.flagged::after {
+    border-color: #1e293b;
+}

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trắc nghiệm - BaiTapVui</title>
+    <title>Trắc nghiệm - TracNghiemVui</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -60,6 +60,8 @@
                     <span id="round-badge"
                         class="hidden bg-amber-100 text-amber-700 px-2 py-0.5 rounded font-bold"></span>
                     <span id="live-stats" class="hidden"></span>
+                    <button type="button" id="flag-filter" onclick="toggleFlagFilter()" aria-pressed="false"
+                        class="flag-btn hidden"></button>
                 </div>
 
                 <p id="mode-hint" class="mt-4 text-sm rounded-lg px-3 py-2"></p>
@@ -194,6 +196,8 @@
         let allQuestions = [];      // bộ câu của lượt làm hiện tại
         let quizData = [];          // câu của vòng hiện tại (vòng 2+ chỉ gồm câu sai)
         let userAnswers = {};       // { questionId: optionIndex }
+        let flagged = new Set();    // id các câu đánh dấu xem lại
+        let onlyFlagged = false;    // đang lọc chỉ xem câu đánh dấu
         let mode = null;            // 'study' | 'exam'
         let modes = ['study', 'exam'];   // các chế độ đề này cho phép
         let studyPending = { answered: 0, correct: 0 };   // số câu Học chưa gửi lên bảng xếp hạng
@@ -350,6 +354,7 @@
         function startQuiz(m) {
             mode = m;
             round = 1;
+            flagged.clear();
             allQuestions = pickSet(m, false);   // lần đầu: Học theo thứ tự gốc, Thi random
             quizData = allQuestions.slice();
             resetRound();
@@ -364,6 +369,8 @@
             updateModeUI();
             renderQuestions();
             renderSidebar();
+            onlyFlagged = false;
+            paintFlags();
             updateStats();
 
             // Đồng hồ chỉ chạy ở chế độ Thi, vòng đầu tiên
@@ -516,6 +523,7 @@
                         <h3 class="text-base font-bold text-gray-900 mb-3 leading-relaxed">
                             Câu ${qi + 1}: ${typeBadge(q)}<span class="font-normal text-gray-800">${q.questionText || q.question}</span>
                         </h3>
+                        <button type="button" class="flag-btn mb-3 ml-2" data-flag="${q.id}"></button>
                         <div class="space-y-1.5 pl-2">${opts}</div>
                         <div id="expl-${q.id}" class="explain hidden"></div>
                     </div>`;
@@ -531,7 +539,43 @@
             `).join('');
         }
 
+        /* ---- Đánh dấu câu cần xem lại ---- */
+        function paintFlags() {
+            // bỏ lọc khi không còn câu nào được đánh dấu
+            const count = quizData.filter(q => flagged.has(String(q.id))).length;
+            if (!count) onlyFlagged = false;
+
+            quizData.forEach(q => {
+                const on = flagged.has(String(q.id));
+                const card = $(`q-${q.id}`);
+                card.classList.toggle('hidden', onlyFlagged && !on);
+                const btn = card.querySelector('[data-flag]');
+                btn.textContent = on ? '🚩 Đã đánh dấu' : '⚐ Đánh dấu xem lại';
+                btn.classList.toggle('on', on);
+                btn.setAttribute('aria-pressed', on);
+                $(`nav-btn-${q.id}`).classList.toggle('flagged', on);
+            });
+
+            const filter = $('flag-filter');
+            filter.classList.toggle('hidden', !count);
+            filter.classList.toggle('on', onlyFlagged);
+            filter.setAttribute('aria-pressed', onlyFlagged);
+            filter.textContent = onlyFlagged ? 'Hiện tất cả câu' : `🚩 Xem ${count} câu đánh dấu`;
+        }
+
+        function toggleFlag(id) {
+            if (!flagged.delete(id)) flagged.add(id);
+            paintFlags();
+        }
+
+        function toggleFlagFilter() {
+            onlyFlagged = !onlyFlagged;
+            paintFlags();
+        }
+
         function scrollToQuestion(id) {
+            // câu đang bị ẩn do lọc -> bỏ lọc rồi mới cuộn tới
+            if (onlyFlagged && !flagged.has(String(id))) toggleFlagFilter();
             const el = $(`q-${id}`);
             if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
@@ -584,6 +628,9 @@
          * CHỌN ĐÁP ÁN
          * ============================================================ */
         $('questions-container').addEventListener('click', e => {
+            const flag = e.target.closest('[data-flag]');
+            if (flag) { toggleFlag(flag.dataset.flag); return; }
+
             const btn = e.target.closest('.opt');
             if (!btn || isSubmitted) return;
 
@@ -643,8 +690,10 @@
             if (isSubmitted) return;
 
             const unanswered = quizData.length - Object.keys(userAnswers).length;
-            if (!force && unanswered > 0 &&
-                !confirm(`Bạn còn ${unanswered} câu chưa trả lời. Vẫn nộp bài?`)) return;
+            const notes = [];
+            if (unanswered > 0) notes.push(`${unanswered} câu chưa trả lời`);
+            if (mode === 'exam' && flagged.size) notes.push(`${flagged.size} câu đánh dấu xem lại`);
+            if (!force && notes.length && !confirm(`Bạn còn ${notes.join(' và ')}. Vẫn nộp bài?`)) return;
 
             isSubmitted = true;
             clearInterval(timerInterval);
@@ -721,6 +770,7 @@
         function restartAll() {
             closeModal(true);
             round = 1;
+            flagged.clear();
             // Học: xáo trộn toàn bộ câu | Thi: bốc lại 50 câu ngẫu nhiên mới
             allQuestions = pickSet(mode, true);
             quizData = allQuestions.slice();

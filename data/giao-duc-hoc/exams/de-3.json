@@ -4706,10 +4706,10 @@
   {
     "id": "gdh-d3-337",
     "type": "ly-thuyet",
-    "question": "Nguồn tài nguyên, nguồn vốn sản xuất và nguồn vốn khoa học- công nghệ. Đâu là nguồn vốn được coi là quan trọng nhất?",
+    "question": "Đâu là nguồn vốn được coi là quan trọng nhất?",
     "options": [
       "A. Nguồn vốn tài nguyên.",
-      "B. Nguồn vốn khoa học- công nghệ.",
+      "B. Nguồn vốn khoa học - công nghệ.",
       "C. Nguồn vốn sản xuất .",
       "D. Nguồn vốn nhân lực."
     ],
@@ -4766,7 +4766,7 @@
     "options": [
       "A. Chủ đạo, tích cực .",
       "B. Tích cực, chủ đạo.",
-      "C. Chủ đạo, chủ động, tích cực.",
+      "C. Chủ đạo; chủ động, tích cực.",
       "D. Không có đáp án nào đúng."
     ],
     "correctAnswer": 2,
@@ -4905,7 +4905,7 @@
     "question": "Tài có cấu trúc gồm :",
     "options": [
       "A. Trí lực-tài năng-thiên tài.",
-      "B. Khiếu-năng lực-thiên tài-tài năng.",
+      "B. Khiếu-năng lực-tài năng-thiên tài.",
       "C. Khiếu-năng lực-thiên tài.",
       "D. Trí thức-năng lực-thiên tài-tài năng."
     ],
@@ -6307,7 +6307,7 @@
       "A. THPT.",
       "B. THCS.",
       "C. Trung cấp nghề.",
-      "D. TH."
+      "D. A và B"
     ],
     "correctAnswer": 0,
     "explanation": "Chọn theo đáp án đề (THPT). Lưu ý: THCS cũng có “Hoạt động trải nghiệm, hướng nghiệp”, nên câu này có hai phương án đúng.",
